@@ -3,19 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diploman Stacked Ticker Studio (9:16 Mobile)</title>
+  <title>Diploman News Card Ticker Studio (9:16)</title>
   <style>
     :root {
-      --bg: #f4f6f9;
+      --bg: #f1f5f9;
       --panel: #ffffff;
-      --panel-2: #eef2f7;
-      --border: #d5dde8;
+      --panel-2: #e2e8f0;
+      --border: #cbd5e1;
       --text: #0f172a;
       --muted: #475569;
-      --gov: #15803d;
-      --pol: #b91c1c;
-      --fut: #1d4ed8;
-      --gen: #475569;
     }
     * { box-sizing: border-box; }
     body {
@@ -25,7 +21,7 @@
       color: var(--text);
     }
     .wrap {
-      max-width: 1280px;
+      max-width: 1320px;
       margin: 0 auto;
       padding: 16px;
       display: grid;
@@ -40,7 +36,6 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 12px 14px;
-      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
     }
     .bar h1 { margin: 0; font-size: 17px; margin-right: auto; }
     button, input, select, textarea {
@@ -53,8 +48,8 @@
       padding: 8px 10px;
     }
     button { cursor: pointer; font-weight: 700; }
-    button.primary { background: #1d4ed8; border-color: #1d4ed8; color: #ffffff; }
-    button.rec { background: #dc2626; border-color: #dc2626; color: #ffffff; }
+    button.primary { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+    button.rec { background: #dc2626; border-color: #dc2626; color: #fff; }
     button:disabled { opacity: 0.45; cursor: not-allowed; }
 
     .grid-2 {
@@ -64,29 +59,26 @@
       align-items: start;
     }
     @media (max-width: 980px) { .grid-2 { grid-template-columns: 1fr; } }
+
     .panel {
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 14px;
-      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+      display: grid;
+      gap: 10px;
     }
-    .editor-grid { display: grid; gap: 10px; }
-    textarea {
-      width: 100%;
-      min-height: 160px;
-      background: #ffffff;
-      font-family: ui-monospace, Consolas, monospace;
-      line-height: 1.45;
-    }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    label { display: grid; gap: 4px; font-size: 11px; color: var(--muted); font-weight: 700; }
+    textarea { width: 100%; min-height: 96px; background: #fff; font-family: ui-monospace, Consolas, monospace; }
     .canvas-box {
       width: 100%;
       aspect-ratio: 9 / 16;
-      background: #ffffff;
+      background: #fff;
       border-radius: 16px;
       overflow: hidden;
       border: 1px solid var(--border);
-      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
+      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.12);
     }
     canvas { width: 100%; height: 100%; display: block; }
     .status { font-size: 12px; color: var(--muted); min-height: 18px; }
@@ -107,40 +99,62 @@
     <div id="errBox" class="err-box"></div>
 
     <div class="bar">
-      <h1>Diploman Stacked Ticker Studio</h1>
-      <input id="blogIdInput" type="text" value="2452807267339252153" aria-label="Blogger Blog ID" style="width:175px;" />
-      <select id="recSecs" aria-label="Duration">
-        <option value="12">12s</option>
-        <option value="18" selected>18s</option>
-        <option value="30">30s</option>
-        <option value="45">45s</option>
+      <h1>Diploman News Card Ticker Studio</h1>
+      <input id="blogIdInput" type="text" value="2452807267339252153" style="width:170px;" aria-label="Blogger ID" />
+      <select id="modeSelect" aria-label="Feed Mode">
+        <option value="auto" selected>Auto (Blogger / JSON)</option>
+        <option value="manual">Manual Override</option>
       </select>
       <select id="recFps" aria-label="FPS">
         <option value="30" selected>30 FPS</option>
         <option value="60">60 FPS</option>
       </select>
-      <button id="reloadBtn" type="button" class="primary">Sync Feeds</button>
+      <button id="syncBtn" type="button" class="primary">Sync Feeds</button>
       <button id="toggleBtn" type="button">Pause</button>
-      <button id="recordBtn" type="button" class="rec">Export 9:16 Video</button>
+      <button id="recordBtn" type="button" class="rec">Export MP4</button>
       <button id="stopBtn" type="button" disabled>Stop</button>
     </div>
 
     <div class="grid-2">
-      <div class="panel editor-grid">
-        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-          <strong style="font-size:13px;">Stack Override</strong>
-          <select id="stackSelect"></select>
-          <select id="dirSelect" aria-label="Scroll Direction">
-            <option value="-1">Right \u2190 Left</option>
-            <option value="1">Left \u2192 Right</option>
-          </select>
-          <button id="applyBtn" type="button">Apply</button>
+      <div class="panel">
+        <div class="row-2">
+          <label>Card Slot
+            <select id="cardSelect"></select>
+          </label>
+          <label>Ticker Direction
+            <select id="dirSelect">
+              <option value="-1">Right ← Left</option>
+              <option value="1">Left → Right</option>
+            </select>
+          </label>
         </div>
-        <textarea id="manualArea"></textarea>
+
+        <div class="row-2">
+          <label>Headline
+            <input id="headlineInput" type="text" />
+          </label>
+          <label>Image URL (optional)
+            <input id="imageInput" type="url" placeholder="https://..." />
+          </label>
+        </div>
+
+        <label>News Body Text (feeds the card's ticker & sets dynamic video length)
+          <textarea id="bodyInput"></textarea>
+        </label>
+
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <button id="applyCardBtn" type="button" class="primary">Save Card</button>
+          <label style="display:flex;align-items:center;gap:6px;margin:0;">
+            <input id="autoDurCheck" type="checkbox" checked />
+            Auto duration from longest body
+          </label>
+          <input id="manualDurInput" type="number" min="8" max="120" value="20" style="width:76px;" title="Fallback seconds" />
+        </div>
+
         <div id="statusText" class="status">Ready.</div>
       </div>
 
-      <div class="panel">
+      <div class="panel" style="padding:10px;">
         <div class="canvas-box">
           <canvas id="stageCanvas" width="1080" height="1920"></canvas>
         </div>
@@ -154,287 +168,354 @@
 
     var DEFAULT_BLOG_ID = "2452807267339252153";
     var LOCAL_FEED_URL = "./data/social-ticker-feed.json";
-    var STORAGE_KEY = "diploman_stacked_studio_light_v2";
-    var MAX_FEED_ITEMS = 30;
+    var STORAGE_KEY = "diploman_news_card_studio_v1";
 
-    // dir: -1 = scrolls left (right-to-left wire), +1 = scrolls right (left-to-right)
-    var STACK_META = [
-      { key: "governance", label: "GOVERNANCE", color: "#15803d", bg: "#f0fdf4", speed: 92,  dir: -1, fallback: ["Tracking governance across Nigeria 36 states and FCT", "Subnational budget and service delivery telemetry"] },
-      { key: "policing",   label: "POLICING",   color: "#b91c1c", bg: "#fef2f2", speed: 106, dir: -1, fallback: ["Active command intelligence and security dispatches", "Filtered to exclude baseline or low-SPS entries"] },
-      { key: "football",   label: "FOOTBALL",   color: "#1d4ed8", bg: "#eff6ff", speed: 118, dir: -1, fallback: ["Matchday tallies, standings, and DFT form rankings", "Multi-league fixtures and goalscorer updates"] },
-      { key: "dispatch",   label: "DISPATCH",   color: "#475569", bg: "#f8fafc", speed: 84,  dir: -1, fallback: ["Cross-vertical briefs and portal updates", "Diploman Times live wire"] }
+    var CARDS = [
+      { key: "governance", label: "GOVERNANCE", color: "#15803d", dir: -1, speed: 88, headline: "Subnational Executive Standings & Fiscal Execution Watch", body: "State commissioners report updated capital release milestones across infrastructure, primary healthcare, and digital revenue portals as Q4 audits close.", image: "" },
+      { key: "policing",   label: "POLICING",   color: "#b91c1c", dir: -1, speed: 94, headline: "Active Command Intelligence & Corridor Security Brief", body: "Operational units maintain elevated patrol readiness along highway transit nodes while baseline low-SPS entries remain filtered from live wire.", image: "" },
+      { key: "football",   label: "FOOTBALL",   color: "#1d4ed8", dir: -1, speed: 100, headline: "Matchday Form Index, Table Splits & Goalscorer Ledger", body: "Title contenders tighten goal-difference margins in second-half fixtures as squad rotation reshapes continental qualification slots.", image: "" },
+      { key: "dispatch",   label: "DISPATCH",   color: "#334155", dir: -1, speed: 84, headline: "Cross-Vertical Policy Wire & Market Briefing", body: "Trade desks monitor FX liquidity, port turnaround times, and regional energy interconnect updates ahead of next week's briefings.", image: "" }
     ];
 
-    var state = loadSavedState();
+    var state = loadState();
+    var activeIdx = 0;
+    var playing = true;
+    var offsets = [0, 0, 0, 0];
+    var imgCache = new Map();
 
-    var errBox = document.getElementById("errBox");
-    var statusText = document.getElementById("statusText");
-    var stackSelect = document.getElementById("stackSelect");
-    var dirSelect = document.getElementById("dirSelect");
-    var manualArea = document.getElementById("manualArea");
-    var blogIdInput = document.getElementById("blogIdInput");
     var canvas = document.getElementById("stageCanvas");
     var ctx = canvas.getContext("2d");
+    var statusText = document.getElementById("statusText");
+    var errBox = document.getElementById("errBox");
 
-    function showError(msg) {
-      errBox.style.display = "block";
-      errBox.textContent = String(msg || "Unknown error");
-    }
+    function showErr(m) { errBox.style.display = "block"; errBox.textContent = String(m || "Error"); }
+    window.addEventListener("error", function (e) { showErr(e.message); });
+    window.addEventListener("unhandledrejection", function (e) { showErr(e.reason && e.reason.message ? e.reason.message : e.reason); });
 
-    window.addEventListener("error", function (e) { showError(e.message || e.error); });
-    window.addEventListener("unhandledrejection", function (e) { showError(e.reason && e.reason.message ? e.reason.message : e.reason); });
+    function clean(v) { return String(v || "").replace(/\s+/g, " ").trim(); }
 
-    function cleanText(v) {
-      return String(v || "").replace(/\s+/g, " ").trim();
-    }
-
-    function seedDefaults() {
-      var manual = {};
-      var items = {};
-      var dirs = {};
-      STACK_META.forEach(function (m) {
-        manual[m.key] = m.fallback.join("\n");
-        items[m.key] = m.fallback.map(function (t) { return { title: t, href: "#" }; });
-        dirs[m.key] = m.dir;
-      });
-      return { blogId: DEFAULT_BLOG_ID, playing: true, activeKey: "governance", items: items, manual: manual, dirs: dirs };
-    }
-
-    function loadSavedState() {
-      var base = seedDefaults();
+    function loadState() {
+      var fallback = {
+        blogId: DEFAULT_BLOG_ID,
+        mode: "auto",
+        autoDuration: true,
+        manualDuration: 20,
+        cards: CARDS.map(function (c) { return Object.assign({}, c); })
+      };
       try {
         var raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return base;
-        var parsed = JSON.parse(raw);
-        if (parsed.blogId) base.blogId = cleanText(parsed.blogId);
-        STACK_META.forEach(function (m) {
-          if (parsed.manual && typeof parsed.manual[m.key] === "string") base.manual[m.key] = parsed.manual[m.key];
-          if (parsed.dirs && (parsed.dirs[m.key] === 1 || parsed.dirs[m.key] === -1)) base.dirs[m.key] = parsed.dirs[m.key];
-        });
-      } catch (err) {}
-      return base;
+        if (!raw) return fallback;
+        var p = JSON.parse(raw);
+        fallback.blogId = clean(p.blogId) || DEFAULT_BLOG_ID;
+        fallback.mode = p.mode === "manual" ? "manual" : "auto";
+        fallback.autoDuration = p.autoDuration !== false;
+        fallback.manualDuration = Math.max(8, Math.min(120, Number(p.manualDuration) || 20));
+        if (Array.isArray(p.cards) && p.cards.length === 4) {
+          fallback.cards = CARDS.map(function (def, i) { return Object.assign({}, def, p.cards[i] || {}); });
+        }
+      } catch (e) {}
+      return fallback;
     }
 
     function saveState() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({
-          blogId: state.blogId,
-          manual: state.manual,
-          dirs: state.dirs
-        }));
-      } catch (err) {}
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
     }
 
-    function isDormantPolicing(entry) {
-      var text = typeof entry === "string" ? entry : cleanText(entry && (entry.text || entry.headline || entry.title));
-      var status = String((entry && (entry.clearanceStatus || entry.controlRating)) || "").toUpperCase();
-      if (status === "PROACTIVE_CONTAINMENT" || status === "BASIC CONTROL" || status === "DORMANT" || status === "BASELINE") return true;
-      if (/UNDER REGISTERED BASELINE TELEMETRY|NO QUALIFYING REPORT|BASIC CONTROL/i.test(text)) return true;
-      var m = text.match(/\bSPS\s*:\s*([0-9]+(?:\.[0-9]+)?)/i);
-      return !!(m && parseFloat(m[1]) <= 4.0);
+    function computeDynamicDurationSec() {
+      if (!state.autoDuration) return Math.max(8, Math.min(120, Number(state.manualDuration) || 20));
+      var maxLen = 0;
+      state.cards.forEach(function (c) {
+        var len = clean(c.body).length;
+        if (len > maxLen) maxLen = len;
+      });
+      // ~14 chars per second reading/scroll budget, clamped cleanly for social reels
+      return Math.max(12, Math.min(75, Math.round(maxLen / 14 + 6)));
     }
 
-    function classifyEntry(entry) {
-      var cats = Array.isArray(entry.category) ? entry.category.map(function (c) { return String(c.term || "").toLowerCase(); }).join(" ") : "";
-      var title = cleanText(entry.title && entry.title.$t).toLowerCase();
-      if (cats.indexOf("policing") !== -1 || cats.indexOf("police") !== -1 || title.indexOf("policing") !== -1 || title.indexOf("sps") !== -1) return "policing";
-      if (cats.indexOf("football") !== -1 || cats.indexOf("tally") !== -1 || title.indexOf("football") !== -1 || title.indexOf("matchday") !== -1) return "football";
-      if (cats.indexOf("governance") !== -1 || cats.indexOf("policy") !== -1 || title.indexOf("governance") !== -1) return "governance";
-      return "dispatch";
+    function getImg(url) {
+      if (!url) return null;
+      if (imgCache.has(url)) return imgCache.get(url);
+      var rec = { img: new Image(), ready: false };
+      rec.img.crossOrigin = "anonymous";
+      rec.img.onload = function () { rec.ready = true; };
+      rec.img.src = url;
+      imgCache.set(url, rec);
+      return rec;
     }
 
-    function applyManualStack(key) {
-      var lines = String(state.manual[key] || "").split(/\r?\n/).map(cleanText).filter(Boolean);
-      if (lines.length) {
-        state.items[key] = lines.map(function (t) { return { title: t, href: "#" }; });
+    function wrapLines(text, maxWidth, maxLines) {
+      var words = clean(text).split(" ").filter(Boolean);
+      var lines = [];
+      var cur = "";
+      for (var i = 0; i < words.length; i++) {
+        var test = cur ? cur + " " + words[i] : words[i];
+        if (ctx.measureText(test).width <= maxWidth) {
+          cur = test;
+        } else {
+          if (cur) lines.push(cur);
+          cur = words[i];
+          if (lines.length >= maxLines) break;
+        }
       }
-      state.dirs[key] = Number(dirSelect.value) === 1 ? 1 : -1;
-      saveState();
-      statusText.textContent = "Updated " + key.toUpperCase() + " (" + (state.dirs[key] < 0 ? "Right \u2190 Left" : "Left \u2192 Right") + ").";
+      if (cur && lines.length < maxLines) lines.push(cur);
+      return lines;
     }
 
-    window.dtStackedStudioCb = function (data) {
-      var entries = (data && data.feed && Array.isArray(data.feed.entry)) ? data.feed.entry.slice() : [];
-      if (!entries.length) return;
-      entries.sort(function (a, b) {
-        return (new Date((b.published && b.published.$t) || 0)) - (new Date((a.published && a.published.$t) || 0));
-      });
-      var buckets = { governance: [], policing: [], football: [], dispatch: [] };
-      entries.forEach(function (e) {
-        if (isDormantPolicing(e)) return;
-        var alt = Array.isArray(e.link) ? e.link.find(function (l) { return l.rel === "alternate"; }) : null;
-        var item = { title: cleanText(e.title && e.title.$t), href: alt ? alt.href : "#" };
-        if (!item.title) return;
-        buckets[classifyEntry(e)].push(item);
-        buckets.dispatch.push(item);
-      });
-      Object.keys(buckets).forEach(function (k) {
-        if (buckets[k].length) state.items[k] = buckets[k].slice(0, 12);
-      });
-      statusText.textContent = "Synced Blogger JSONP (" + entries.length + " entries) \u2022 All 4 stacks scrolling left.";
-    };
-
-    function fetchLocalGitHubJson() {
-      if (window.location.protocol === "file:") return Promise.resolve();
-      return fetch(LOCAL_FEED_URL + "?t=" + Date.now(), { cache: "no-store" })
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (json) {
-          var stacks = json && json.stacks;
-          if (!stacks) return;
-          var map = { governance: "states", policing: "nigeria", football: "sports", dispatch: "global" };
-          Object.keys(map).forEach(function (targetKey) {
-            var src = stacks[map[targetKey]];
-            if (!Array.isArray(src) || !src.length) return;
-            var filtered = src.filter(function (entry) { return targetKey !== "policing" || !isDormantPolicing(entry); });
-            if (filtered.length) {
-              state.items[targetKey] = filtered.slice(0, 12).map(function (entry) {
-                return { title: cleanText(typeof entry === "string" ? entry : (entry.text || entry.headline || entry.title)), href: (entry && entry.url) || "#" };
-              });
-            }
-          });
-          statusText.textContent = "Loaded GitHub feed fallback (data/social-ticker-feed.json).";
-        })
-        .catch(function () {});
-    }
-
-    function syncAll() {
-      state.blogId = cleanText(blogIdInput.value) || DEFAULT_BLOG_ID;
-      saveState();
-      var old = document.getElementById("dtJsonpScript");
-      if (old) old.remove();
-      var s = document.createElement("script");
-      s.id = "dtJsonpScript";
-      s.async = true;
-      s.src = "https://www.blogger.com/feeds/" + encodeURIComponent(state.blogId) + "/posts/default?alt=json-in-script&max-results=" + MAX_FEED_ITEMS + "&callback=dtStackedStudioCb&_=" + Date.now();
-      s.onerror = function () { fetchLocalGitHubJson(); };
-      document.body.appendChild(s);
-    }
-
-    function roundRectPath(x, y, w, h, r) {
+    function roundRect(x, y, w, h, r) {
       ctx.beginPath();
       if (typeof ctx.roundRect === "function") ctx.roundRect(x, y, w, h, r);
       else ctx.rect(x, y, w, h);
     }
 
-    function positiveMod(n, m) {
-      return ((n % m) + m) % m;
-    }
+    function posMod(n, m) { return ((n % m) + m) % m; }
 
-    var offsets = [0, 0, 0, 0];
     var lastTs = performance.now();
-
-    function drawCanvas(now) {
+    function draw(now) {
       var dt = Math.min(0.05, (now - lastTs) / 1000);
       lastTs = now;
       var W = canvas.width, H = canvas.height;
 
-      ctx.fillStyle = "#f8fafc";
+      ctx.fillStyle = "#f1f5f9";
       ctx.fillRect(0, 0, W, H);
 
-      ctx.fillStyle = "#ffffff";
-      ctx.fillRect(0, 0, W, 212);
-      ctx.fillStyle = "#dc2626";
-      ctx.fillRect(0, 206, W, 6);
-
+      // Masthead
       ctx.fillStyle = "#0f172a";
-      ctx.font = "900 54px system-ui, Arial, sans-serif";
+      ctx.fillRect(0, 0, W, 152);
+      ctx.fillStyle = "#dc2626";
+      ctx.fillRect(0, 146, W, 6);
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "900 44px system-ui, Arial, sans-serif";
       ctx.textBaseline = "alphabetic";
-      ctx.fillText("DIPLOMAN WIRE", 52, 98);
+      ctx.fillText("DIPLOMAN WIRE", 44, 78);
+      ctx.fillStyle = "#cbd5e1";
+      ctx.font = "700 22px system-ui, Arial, sans-serif";
+      ctx.fillText("4-CARD MOBILE BRIEF  \u2022  AUTO-LEN " + computeDynamicDurationSec() + "s", 44, 120);
 
-      var utcStamp = new Date().toISOString().replace("T", " ").slice(0, 16) + " UTC";
-      ctx.fillStyle = "#475569";
-      ctx.font = "700 28px system-ui, Arial, sans-serif";
-      ctx.fillText("4-STACK MOBILE TELEMETRY  \u2022  " + utcStamp, 52, 156);
+      var cardTop = 180;
+      var cardH = 398;
+      var gap = 26;
 
-      var padX = 42;
-      var bandTop = 252;
-      var bandH = 324;
-      var bandGap = 30;
-      var badgeW = 292;
-
-      STACK_META.forEach(function (meta, idx) {
-        var y = bandTop + idx * (bandH + bandGap);
-        var dir = state.dirs[meta.key] === 1 ? 1 : -1;
+      state.cards.forEach(function (card, idx) {
+        var y = cardTop + idx * (cardH + gap);
+        var pad = 36;
+        var cardW = W - pad * 2;
 
         ctx.save();
-        roundRectPath(padX, y, W - padX * 2, bandH, 24);
-        ctx.fillStyle = meta.bg;
+        roundRect(pad, y, cardW, cardH, 24);
+        ctx.fillStyle = "#ffffff";
         ctx.fill();
-        ctx.lineWidth = 3;
+        ctx.lineWidth = 2;
         ctx.strokeStyle = "#cbd5e1";
         ctx.stroke();
         ctx.clip();
 
-        ctx.fillStyle = meta.color;
-        ctx.fillRect(padX, y, badgeW, bandH);
-        ctx.fillStyle = "#ffffff";
-        ctx.font = "900 30px system-ui, Arial, sans-serif";
-        ctx.textAlign = "center";
-        ctx.textBaseline = "middle";
-        ctx.fillText(meta.label, padX + badgeW / 2, y + bandH / 2);
-        ctx.textAlign = "left";
+        // Top section: left image placeholder + compact badge + 3-line headline
+        var topH = 318;
+        var imgW = 248;
+        var imgPad = 18;
+        var imgX = pad + imgPad;
+        var imgY = y + imgPad;
+        var imgH = topH - imgPad * 2;
 
-        var trackX = padX + badgeW;
-        var trackW = W - padX * 2 - badgeW;
-        ctx.beginPath();
-        ctx.rect(trackX, y, trackW, bandH);
+        ctx.save();
+        roundRect(imgX, imgY, imgW, imgH, 16);
+        ctx.fillStyle = "#e2e8f0";
+        ctx.fill();
         ctx.clip();
-
-        var items = (state.items[meta.key] && state.items[meta.key].length) ? state.items[meta.key] : meta.fallback.map(function (t) { return { title: t }; });
-        var line = items.map(function (i) { return i.title; }).join("   \u2022   ");
-        ctx.font = "700 38px system-ui, Arial, sans-serif";
-        var sepW = 140;
-        var span = Math.max(500, ctx.measureText(line).width + sepW);
-
-        if (state.playing) {
-          offsets[idx] += dir * meta.speed * 1.65 * dt;
+        var cached = getImg(card.image);
+        if (cached && cached.ready) {
+          ctx.drawImage(cached.img, imgX, imgY, imgW, imgH);
+        } else {
+          ctx.fillStyle = card.color;
+          ctx.globalAlpha = 0.14;
+          ctx.fillRect(imgX, imgY, imgW, imgH);
+          ctx.globalAlpha = 1;
+          ctx.fillStyle = "#334155";
+          ctx.font = "800 22px system-ui, Arial, sans-serif";
+          ctx.textAlign = "center";
+          ctx.fillText("MEDIA", imgX + imgW / 2, imgY + imgH / 2 - 6);
+          ctx.font = "600 16px system-ui, Arial, sans-serif";
+          ctx.fillText("9:16 SLOT", imgX + imgW / 2, imgY + imgH / 2 + 20);
+          ctx.textAlign = "left";
         }
+        ctx.restore();
 
-        var mod = positiveMod(offsets[idx], span);
-        var baseX = (dir < 0) ? (trackX - span + mod) : (trackX - mod);
+        var textX = imgX + imgW + 22;
+        var textW = pad + cardW - textX - 20;
 
-        ctx.fillStyle = "#0f172a";
+        // Compact ticker label pill on top of headline
+        var pillH = 34;
+        ctx.font = "900 20px system-ui, Arial, sans-serif";
+        var pillW = Math.max(136, ctx.measureText(card.label).width + 32);
+        roundRect(textX, y + 20, pillW, pillH, 8);
+        ctx.fillStyle = card.color;
+        ctx.fill();
+        ctx.fillStyle = "#ffffff";
         ctx.textBaseline = "middle";
-        for (var k = -1; k <= Math.ceil(trackW / span) + 1; k++) {
-          ctx.fillText(line, baseX + k * span, y + bandH / 2);
+        ctx.fillText(card.label, textX + 16, y + 37);
+
+        // Multi-line headline (up to 3-4 lines)
+        ctx.fillStyle = "#0f172a";
+        ctx.font = "800 33px system-ui, Arial, sans-serif";
+        ctx.textBaseline = "top";
+        var lines = wrapLines(card.headline, textW, 4);
+        lines.forEach(function (ln, li) {
+          ctx.fillText(ln, textX, y + 68 + li * 43);
+        });
+
+        // Bottom ticker strip fed by news body text
+        var stripY = y + topH;
+        var stripH = cardH - topH;
+        ctx.fillStyle = "#0f172a";
+        ctx.fillRect(pad, stripY, cardW, stripH);
+        ctx.fillStyle = card.color;
+        ctx.fillRect(pad, stripY, 10, stripH);
+
+        var bodyText = clean(card.body) || card.headline;
+        ctx.font = "700 26px system-ui, Arial, sans-serif";
+        var span = Math.max(480, ctx.measureText(bodyText).width + 120);
+        if (playing) offsets[idx] += card.dir * card.speed * dt;
+        var mod = posMod(offsets[idx], span);
+        var baseX = card.dir < 0 ? (pad + 24 - span + mod) : (pad + 24 - mod);
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(pad + 14, stripY, cardW - 24, stripH);
+        ctx.clip();
+        ctx.fillStyle = "#f8fafc";
+        ctx.textBaseline = "middle";
+        for (var k = -1; k <= Math.ceil(cardW / span) + 1; k++) {
+          ctx.fillText(bodyText, baseX + k * span, stripY + stripH / 2);
         }
+        ctx.restore();
 
         ctx.restore();
       });
 
       ctx.fillStyle = "#475569";
-      ctx.font = "700 28px system-ui, Arial, sans-serif";
+      ctx.font = "700 22px system-ui, Arial, sans-serif";
       ctx.textBaseline = "alphabetic";
-      ctx.fillText("diplomantimes.com  \u2022  9:16 Mobile Wire", 52, H - 48);
+      ctx.fillText("diplomantimes.com  \u2022  Broadcast News Cards", 44, H - 30);
 
-      requestAnimationFrame(drawCanvas);
+      requestAnimationFrame(draw);
     }
 
+    function classify(entry) {
+      var cats = Array.isArray(entry.category) ? entry.category.map(function (c) { return String(c.term || "").toLowerCase(); }).join(" ") : "";
+      var t = clean(entry.title && entry.title.$t).toLowerCase();
+      if (cats.indexOf("policing") !== -1 || t.indexOf("policing") !== -1 || t.indexOf("sps") !== -1) return "policing";
+      if (cats.indexOf("football") !== -1 || t.indexOf("football") !== -1 || t.indexOf("matchday") !== -1) return "football";
+      if (cats.indexOf("governance") !== -1 || t.indexOf("governance") !== -1) return "governance";
+      return "dispatch";
+    }
+
+    function stripHtml(html) {
+      var tmp = document.createElement("div");
+      tmp.innerHTML = String(html || "");
+      return clean(tmp.textContent || tmp.innerText || "");
+    }
+
+    window.dtCardFeedCb = function (data) {
+      if (state.mode === "manual") return;
+      var entries = (data && data.feed && Array.isArray(data.feed.entry)) ? data.feed.entry : [];
+      if (!entries.length) return;
+      var buckets = { governance: null, policing: null, football: null, dispatch: null };
+      entries.forEach(function (e) {
+        var k = classify(e);
+        if (!buckets[k]) {
+          var summary = stripHtml((e.summary && e.summary.$t) || (e.content && e.content.$t) || "");
+          var title = clean(e.title && e.title.$t);
+          buckets[k] = { headline: title, body: summary || title };
+        }
+      });
+      state.cards.forEach(function (c) {
+        var hit = buckets[c.key] || buckets.dispatch;
+        if (hit) {
+          c.headline = hit.headline || c.headline;
+          c.body = hit.body || c.body;
+        }
+      });
+      loadForm(activeIdx);
+      statusText.textContent = "Synced Blogger feed \u2022 Auto duration: " + computeDynamicDurationSec() + "s.";
+    };
+
+    function syncFeeds() {
+      state.blogId = clean(document.getElementById("blogIdInput").value) || DEFAULT_BLOG_ID;
+      saveState();
+      if (state.mode === "manual") {
+        statusText.textContent = "Manual mode active (auto duration: " + computeDynamicDurationSec() + "s).";
+        return;
+      }
+      var old = document.getElementById("dtCardJsonp");
+      if (old) old.remove();
+      var s = document.createElement("script");
+      s.id = "dtCardJsonp";
+      s.async = true;
+      s.src = "https://www.blogger.com/feeds/" + encodeURIComponent(state.blogId) + "/posts/default?alt=json-in-script&max-results=30&callback=dtCardFeedCb&_=" + Date.now();
+      s.onerror = function () {
+        fetch(LOCAL_FEED_URL + "?t=" + Date.now(), { cache: "no-store" })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (j) {
+            if (!j || !j.stacks) return;
+            var map = { governance: "states", policing: "nigeria", football: "sports", dispatch: "global" };
+            state.cards.forEach(function (c) {
+              var arr = j.stacks[map[c.key]];
+              if (Array.isArray(arr) && arr.length) {
+                var first = arr[0];
+                var txt = clean(typeof first === "string" ? first : (first.text || first.headline || first.title));
+                if (txt) { c.headline = txt; c.body = arr.map(function (x) { return clean(typeof x === "string" ? x : (x.text || x.title)); }).join(" \u2022 "); }
+              }
+            });
+            loadForm(activeIdx);
+          })
+          .catch(function () {});
+      };
+      document.body.appendChild(s);
+    }
+
+    // MP4-first recording with dynamic duration
     var recorder = null, chunks = [], recTimer = null;
     var recordBtn = document.getElementById("recordBtn");
     var stopBtn = document.getElementById("stopBtn");
 
+    function pickMp4OrFallbackMime() {
+      if (typeof MediaRecorder === "undefined") return "";
+      var candidates = [
+        "video/mp4;codecs=avc1.42E01E,mp4a.40.2",
+        "video/mp4;codecs=h264",
+        "video/mp4",
+        "video/webm;codecs=vp9",
+        "video/webm;codecs=vp8",
+        "video/webm"
+      ];
+      for (var i = 0; i < candidates.length; i++) {
+        if (MediaRecorder.isTypeSupported(candidates[i])) return candidates[i];
+      }
+      return "";
+    }
+
     recordBtn.addEventListener("click", function () {
       if (recorder || typeof MediaRecorder === "undefined") return;
       var fps = Number(document.getElementById("recFps").value) || 30;
-      var secs = Number(document.getElementById("recSecs").value) || 18;
+      var durSec = computeDynamicDurationSec();
+      var mimeType = pickMp4OrFallbackMime();
       var stream = canvas.captureStream(fps);
-      var mimeCandidates = ["video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm", "video/mp4"];
-      var mimeType = mimeCandidates.find(function (m) { return MediaRecorder.isTypeSupported(m); }) || "";
 
       chunks = [];
-      recorder = new MediaRecorder(stream, mimeType ? { mimeType: mimeType, videoBitsPerSecond: 6000000 } : undefined);
+      recorder = new MediaRecorder(stream, mimeType ? { mimeType: mimeType, videoBitsPerSecond: 6500000 } : undefined);
       recorder.ondataavailable = function (e) { if (e.data && e.data.size) chunks.push(e.data); };
       recorder.onstop = function () {
-        var ext = (recorder.mimeType || "").indexOf("mp4") !== -1 ? "mp4" : "webm";
-        var blob = new Blob(chunks, { type: recorder.mimeType || ("video/" + ext) });
+        var resolvedMime = recorder.mimeType || mimeType || "video/webm";
+        var isMp4 = resolvedMime.indexOf("mp4") !== -1;
+        var ext = isMp4 ? "mp4" : "webm";
+        var blob = new Blob(chunks, { type: resolvedMime });
         var url = URL.createObjectURL(blob);
         var a = document.createElement("a");
         a.href = url;
-        a.download = "diploman-stacked-9x16-" + Date.now() + "." + ext;
+        a.download = "diploman-news-cards-9x16-" + Date.now() + "." + ext;
         a.click();
         setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
-        statusText.textContent = "Exported " + a.download;
+        statusText.textContent = "Exported " + a.download + (isMp4 ? "" : " (browser lacked MP4 encoder; used WebM fallback)");
         recorder = null;
         recordBtn.disabled = false;
         stopBtn.disabled = true;
@@ -442,8 +523,8 @@
       recorder.start(250);
       recordBtn.disabled = true;
       stopBtn.disabled = false;
-      statusText.textContent = "Recording " + secs + "s @ " + fps + "fps (9:16)...";
-      recTimer = setTimeout(function () { if (recorder && recorder.state !== "inactive") recorder.stop(); }, secs * 1000);
+      statusText.textContent = "Recording " + durSec + "s (auto-calculated) @ " + fps + "fps...";
+      recTimer = setTimeout(function () { if (recorder && recorder.state !== "inactive") recorder.stop(); }, durSec * 1000);
     });
 
     stopBtn.addEventListener("click", function () {
@@ -451,30 +532,52 @@
       if (recorder && recorder.state !== "inactive") recorder.stop();
     });
 
-    STACK_META.forEach(function (m) { stackSelect.appendChild(new Option(m.label, m.key)); });
-    stackSelect.value = state.activeKey;
-    dirSelect.value = String(state.dirs[state.activeKey] || -1);
-    blogIdInput.value = state.blogId;
+    var cardSelect = document.getElementById("cardSelect");
+    var dirSelect = document.getElementById("dirSelect");
+    var headlineInput = document.getElementById("headlineInput");
+    var imageInput = document.getElementById("imageInput");
+    var bodyInput = document.getElementById("bodyInput");
+    var autoDurCheck = document.getElementById("autoDurCheck");
+    var manualDurInput = document.getElementById("manualDurInput");
+    var modeSelect = document.getElementById("modeSelect");
 
-    stackSelect.addEventListener("change", function () {
-      state.activeKey = stackSelect.value;
-      manualArea.value = state.manual[state.activeKey] || "";
-      dirSelect.value = String(state.dirs[state.activeKey] || -1);
+    function loadForm(idx) {
+      var c = state.cards[idx];
+      cardSelect.value = String(idx);
+      dirSelect.value = String(c.dir);
+      headlineInput.value = c.headline;
+      imageInput.value = c.image;
+      bodyInput.value = c.body;
+    }
+
+    state.cards.forEach(function (c, i) { cardSelect.appendChild(new Option(c.label, String(i))); });
+    document.getElementById("blogIdInput").value = state.blogId;
+    modeSelect.value = state.mode;
+    autoDurCheck.checked = state.autoDuration;
+    manualDurInput.value = String(state.manualDuration);
+    loadForm(0);
+
+    cardSelect.addEventListener("change", function () { activeIdx = Number(cardSelect.value) || 0; loadForm(activeIdx); });
+    modeSelect.addEventListener("change", function () { state.mode = modeSelect.value; saveState(); syncFeeds(); });
+    autoDurCheck.addEventListener("change", function () { state.autoDuration = autoDurCheck.checked; saveState(); });
+    manualDurInput.addEventListener("change", function () { state.manualDuration = Math.max(8, Math.min(120, Number(manualDurInput.value) || 20)); saveState(); });
+
+    document.getElementById("applyCardBtn").addEventListener("click", function () {
+      var c = state.cards[activeIdx];
+      c.dir = Number(dirSelect.value) === 1 ? 1 : -1;
+      c.headline = clean(headlineInput.value) || c.headline;
+      c.image = clean(imageInput.value);
+      c.body = clean(bodyInput.value) || c.body;
+      saveState();
+      statusText.textContent = "Saved " + c.label + " \u2022 Auto duration: " + computeDynamicDurationSec() + "s.";
     });
-    document.getElementById("applyBtn").addEventListener("click", function () {
-      state.manual[state.activeKey] = manualArea.value;
-      applyManualStack(state.activeKey);
-    });
-    document.getElementById("reloadBtn").addEventListener("click", syncAll);
+
+    document.getElementById("syncBtn").addEventListener("click", syncFeeds);
     var toggleBtn = document.getElementById("toggleBtn");
-    toggleBtn.addEventListener("click", function () {
-      state.playing = !state.playing;
-      toggleBtn.textContent = state.playing ? "Pause" : "Play";
-    });
+    toggleBtn.addEventListener("click", function () { playing = !playing; toggleBtn.textContent = playing ? "Pause" : "Play"; });
 
-    manualArea.value = state.manual[state.activeKey] || "";
-    requestAnimationFrame(drawCanvas);
-    syncAll();
+    requestAnimationFrame(draw);
+    syncFeeds();
   })();
   </script>
 </body>
