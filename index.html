@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diploman Stacked Ticker Studio</title>
+  <title>Diploman Stacked Ticker Studio (9:16 Mobile)</title>
   <style>
     :root {
-      --bg: #0b1220;
-      --panel: #111827;
+      --bg: #070d19;
+      --panel: #0f172a;
       --panel-2: #1e293b;
       --border: #334155;
       --text: #f8fafc;
       --muted: #94a3b8;
       --gov: #15803d;
-      --pol: #991b1b;
-      --fut: #2563eb;
+      --pol: #b91c1c;
+      --fut: #1d4ed8;
       --gen: #475569;
     }
     * { box-sizing: border-box; }
@@ -25,7 +25,7 @@
       color: var(--text);
     }
     .wrap {
-      max-width: 1380px;
+      max-width: 1400px;
       margin: 0 auto;
       padding: 14px;
       display: grid;
@@ -38,7 +38,7 @@
       align-items: center;
       background: var(--panel);
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 12px;
       padding: 10px 12px;
     }
     .bar h1 { margin: 0; font-size: 16px; margin-right: auto; }
@@ -48,7 +48,7 @@
       color: var(--text);
       background: var(--panel-2);
       border: 1px solid var(--border);
-      border-radius: 7px;
+      border-radius: 8px;
       padding: 7px 10px;
     }
     button { cursor: pointer; font-weight: 700; }
@@ -59,7 +59,7 @@
     .stacks { display: grid; gap: 6px; }
     .stack-row {
       display: grid;
-      grid-template-columns: 124px 1fr;
+      grid-template-columns: 132px 1fr;
       align-items: stretch;
       background: var(--panel);
       border: 1px solid var(--border);
@@ -72,8 +72,8 @@
       justify-content: center;
       font-size: 11px;
       font-weight: 900;
-      letter-spacing: 0.6px;
-      padding: 8px;
+      letter-spacing: 0.7px;
+      padding: 9px 8px;
       text-transform: uppercase;
     }
     .tag-gov { background: var(--gov); }
@@ -108,24 +108,24 @@
 
     .grid-2 {
       display: grid;
-      grid-template-columns: 1fr 340px;
+      grid-template-columns: 1fr 380px;
       gap: 12px;
       align-items: start;
     }
-    @media (max-width: 960px) { .grid-2 { grid-template-columns: 1fr; } }
+    @media (max-width: 980px) { .grid-2 { grid-template-columns: 1fr; } }
     .panel {
       background: var(--panel);
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 12px;
       padding: 12px;
     }
     .editor-grid { display: grid; gap: 8px; }
-    textarea { width: 100%; min-height: 110px; font-family: ui-monospace, Consolas, monospace; }
+    textarea { width: 100%; min-height: 130px; font-family: ui-monospace, Consolas, monospace; }
     .canvas-box {
       width: 100%;
       aspect-ratio: 9 / 16;
-      background: #ffffff;
-      border-radius: 12px;
+      background: #070d19;
+      border-radius: 16px;
       overflow: hidden;
       border: 1px solid var(--border);
     }
@@ -149,7 +149,17 @@
 
     <div class="bar">
       <h1>Diploman Stacked Ticker Studio</h1>
-      <input id="blogIdInput" type="text" value="2452807267339252153" aria-label="Blogger Blog ID" style="width:180px;" />
+      <input id="blogIdInput" type="text" value="2452807267339252153" aria-label="Blogger Blog ID" style="width:170px;" />
+      <select id="recSecs" aria-label="Duration">
+        <option value="12">12s</option>
+        <option value="18" selected>18s</option>
+        <option value="30">30s</option>
+        <option value="45">45s</option>
+      </select>
+      <select id="recFps" aria-label="FPS">
+        <option value="30" selected>30 FPS</option>
+        <option value="60">60 FPS</option>
+      </select>
       <button id="reloadBtn" type="button" class="primary">Sync Feeds</button>
       <button id="toggleBtn" type="button">Pause</button>
       <button id="recordBtn" type="button" class="rec">Export 9:16 Video</button>
@@ -160,7 +170,7 @@
 
     <div class="grid-2">
       <div class="panel editor-grid">
-        <div style="display:flex;gap:8px;align-items:center;">
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
           <strong style="font-size:13px;">Manual / Fallback Override</strong>
           <select id="stackSelect"></select>
           <button id="applyBtn" type="button">Apply</button>
@@ -183,21 +193,18 @@
 
     var DEFAULT_BLOG_ID = "2452807267339252153";
     var LOCAL_FEED_URL = "./data/social-ticker-feed.json";
-    var MAX_FEED_ITEMS = 25;
+    var STORAGE_KEY = "diploman_stacked_studio_v1";
+    var MAX_FEED_ITEMS = 30;
+
+    // dir: -1 = right-to-left (standard broadcast wire), +1 = left-to-right
     var STACK_META = [
-      { key: "governance", label: "GOVERNANCE", cls: "tag-gov", speed: 62, rev: false, fallback: ["Tracking governance across Nigeria 36 states and FCT", "Subnational budget and service delivery telemetry"] },
-      { key: "policing",   label: "POLICING",   cls: "tag-pol", speed: 70, rev: true,  fallback: ["Active command intelligence and security dispatches", "Filtered to exclude baseline or low-SPS entries"] },
-      { key: "football",   label: "FOOTBALL",   cls: "tag-fut", speed: 76, rev: false, fallback: ["Matchday tallies, standings, and DFT form rankings", "Multi-league fixtures and goalscorer updates"] },
-      { key: "dispatch",   label: "DISPATCH",   cls: "tag-gen", speed: 56, rev: true,  fallback: ["Cross-vertical briefs and portal updates", "Diploman Times live wire"] }
+      { key: "governance", label: "GOVERNANCE", cls: "tag-gov", color: "#15803d", speed: 92,  dir: -1, fallback: ["Tracking governance across Nigeria 36 states and FCT", "Subnational budget and service delivery telemetry"] },
+      { key: "policing",   label: "POLICING",   cls: "tag-pol", color: "#b91c1c", speed: 104, dir: -1, fallback: ["Active command intelligence and security dispatches", "Filtered to exclude baseline or low-SPS entries"] },
+      { key: "football",   label: "FOOTBALL",   cls: "tag-fut", color: "#1d4ed8", speed: 112, dir: -1, fallback: ["Matchday tallies, standings, and DFT form rankings", "Multi-league fixtures and goalscorer updates"] },
+      { key: "dispatch",   label: "DISPATCH",   cls: "tag-gen", color: "#475569", speed: 84,  dir: -1, fallback: ["Cross-vertical briefs and portal updates", "Diploman Times live wire"] }
     ];
 
-    var state = {
-      blogId: DEFAULT_BLOG_ID,
-      playing: true,
-      activeKey: "governance",
-      items: {},
-      manual: {}
-    };
+    var state = loadSavedState();
 
     var errBox = document.getElementById("errBox");
     var statusText = document.getElementById("statusText");
@@ -220,6 +227,41 @@
       return String(v || "").replace(/\s+/g, " ").trim();
     }
 
+    function seedDefaults() {
+      var manual = {};
+      var items = {};
+      STACK_META.forEach(function (m) {
+        manual[m.key] = m.fallback.join("\n");
+        items[m.key] = m.fallback.map(function (t) { return { title: t, href: "#" }; });
+      });
+      return { blogId: DEFAULT_BLOG_ID, playing: true, activeKey: "governance", items: items, manual: manual };
+    }
+
+    function loadSavedState() {
+      var base = seedDefaults();
+      try {
+        var raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return base;
+        var parsed = JSON.parse(raw);
+        if (parsed.blogId) base.blogId = cleanText(parsed.blogId);
+        if (parsed.manual && typeof parsed.manual === "object") {
+          STACK_META.forEach(function (m) {
+            if (typeof parsed.manual[m.key] === "string") base.manual[m.key] = parsed.manual[m.key];
+          });
+        }
+      } catch (err) {}
+      return base;
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          blogId: state.blogId,
+          manual: state.manual
+        }));
+      } catch (err) {}
+    }
+
     function isDormantPolicing(entry) {
       var text = typeof entry === "string" ? entry : cleanText(entry && (entry.text || entry.headline || entry.title));
       var status = String((entry && (entry.clearanceStatus || entry.controlRating)) || "").toUpperCase();
@@ -238,13 +280,6 @@
       return "dispatch";
     }
 
-    function seedDefaults() {
-      STACK_META.forEach(function (m) {
-        state.manual[m.key] = m.fallback.join("\n");
-        state.items[m.key] = m.fallback.map(function (t) { return { title: t, href: "#" }; });
-      });
-    }
-
     function buildStackRows() {
       stacksRoot.innerHTML = "";
       STACK_META.forEach(function (meta) {
@@ -259,7 +294,7 @@
         viewport.className = "marquee-viewport";
 
         var track = document.createElement("div");
-        track.className = "marquee-track" + (meta.rev ? " rev" : "");
+        track.className = "marquee-track" + (meta.dir > 0 ? " rev" : "");
 
         var list = (state.items[meta.key] && state.items[meta.key].length) ? state.items[meta.key] : [];
         var doubled = list.concat(list);
@@ -276,8 +311,8 @@
           track.appendChild(a);
         });
 
-        var estWidth = Math.max(600, list.length * 320);
-        var dur = Math.max(18, Math.min(180, estWidth / meta.speed));
+        var estWidth = Math.max(600, list.length * 340);
+        var dur = Math.max(20, Math.min(180, estWidth / meta.speed));
         track.style.setProperty("--dur", dur.toFixed(1) + "s");
         track.style.animationPlayState = state.playing ? "running" : "paused";
 
@@ -292,6 +327,7 @@
       var lines = String(state.manual[key] || "").split(/\r?\n/).map(cleanText).filter(Boolean);
       if (!lines.length) return;
       state.items[key] = lines.map(function (t) { return { title: t, href: "#" }; });
+      saveState();
       buildStackRows();
     }
 
@@ -314,7 +350,7 @@
         if (buckets[k].length) state.items[k] = buckets[k].slice(0, 12);
       });
       buildStackRows();
-      statusText.textContent = "Synced Blogger JSONP feed (" + entries.length + " entries).";
+      statusText.textContent = "Synced Blogger JSONP (" + entries.length + " entries) • All 4 stacks scrolling left.";
     };
 
     function fetchLocalGitHubJson() {
@@ -343,6 +379,7 @@
 
     function syncAll() {
       state.blogId = cleanText(blogIdInput.value) || DEFAULT_BLOG_ID;
+      saveState();
       var old = document.getElementById("dtJsonpScript");
       if (old) old.remove();
       var s = document.createElement("script");
@@ -351,48 +388,106 @@
       s.src = "https://www.blogger.com/feeds/" + encodeURIComponent(state.blogId) + "/posts/default?alt=json-in-script&max-results=" + MAX_FEED_ITEMS + "&callback=dtStackedStudioCb&_=" + Date.now();
       s.onerror = function () { fetchLocalGitHubJson(); };
       document.body.appendChild(s);
-      setTimeout(function () {
-        if (!state.items.governance || state.items.governance === STACK_META[0].fallback) fetchLocalGitHubJson();
-      }, 2500);
+    }
+
+    function roundRectPath(x, y, w, h, r) {
+      ctx.beginPath();
+      if (typeof ctx.roundRect === "function") ctx.roundRect(x, y, w, h, r);
+      else ctx.rect(x, y, w, h);
+    }
+
+    function positiveMod(n, m) {
+      return ((n % m) + m) % m;
     }
 
     var offsets = [0, 0, 0, 0];
     var lastTs = performance.now();
+
     function drawCanvas(now) {
       var dt = Math.min(0.05, (now - lastTs) / 1000);
       lastTs = now;
       var W = canvas.width, H = canvas.height;
-      ctx.fillStyle = "#0b1220";
+
+      var grad = ctx.createLinearGradient(0, 0, 0, H);
+      grad.addColorStop(0, "#0b1324");
+      grad.addColorStop(1, "#050912");
+      ctx.fillStyle = grad;
       ctx.fillRect(0, 0, W, H);
+
+      ctx.fillStyle = "#111b33";
+      ctx.fillRect(0, 0, W, 212);
+      ctx.fillStyle = "#ef4444";
+      ctx.fillRect(0, 206, W, 6);
+
       ctx.fillStyle = "#f8fafc";
-      ctx.font = "800 44px system-ui, Arial, sans-serif";
-      ctx.fillText("DIPLOMAN STACKED WIRE", 44, 96);
+      ctx.font = "900 54px system-ui, Arial, sans-serif";
+      ctx.textBaseline = "alphabetic";
+      ctx.fillText("DIPLOMAN WIRE", 52, 98);
+
+      var utcStamp = new Date().toISOString().replace("T", " ").slice(0, 16) + " UTC";
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = "700 28px system-ui, Arial, sans-serif";
+      ctx.fillText("4-STACK MOBILE TELEMETRY  \u2022  " + utcStamp, 52, 156);
+
+      var padX = 42;
+      var bandTop = 252;
+      var bandH = 324;
+      var bandGap = 30;
+      var badgeW = 292;
 
       STACK_META.forEach(function (meta, idx) {
-        var y = 180 + idx * 390;
-        ctx.fillStyle = "#111827";
-        ctx.fillRect(36, y, W - 72, 320);
-        ctx.fillStyle = meta.key === "governance" ? "#15803d" : meta.key === "policing" ? "#991b1b" : meta.key === "football" ? "#2563eb" : "#475569";
-        ctx.fillRect(36, y, 250, 320);
-        ctx.fillStyle = "#ffffff";
-        ctx.font = "900 32px system-ui, Arial, sans-serif";
-        ctx.fillText(meta.label, 62, y + 172);
+        var y = bandTop + idx * (bandH + bandGap);
 
-        var items = state.items[meta.key] || [];
-        var line = items.map(function (i) { return i.title; }).join("  \u2022  ") || meta.label;
-        ctx.font = "700 36px system-ui, Arial, sans-serif";
-        var textW = Math.max(400, ctx.measureText(line).width + 120);
-        if (state.playing) offsets[idx] += (meta.rev ? 1 : -1) * meta.speed * 1.4 * dt;
-        var x = 306 + (offsets[idx] % textW);
         ctx.save();
-        ctx.beginPath();
-        ctx.rect(306, y, W - 342, 320);
+        roundRectPath(padX, y, W - padX * 2, bandH, 24);
+        ctx.fillStyle = "#0f172a";
+        ctx.fill();
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = "#243249";
+        ctx.stroke();
         ctx.clip();
+
+        ctx.fillStyle = meta.color;
+        ctx.fillRect(padX, y, badgeW, bandH);
+        ctx.fillStyle = "#ffffff";
+        ctx.font = "900 30px system-ui, Arial, sans-serif";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(meta.label, padX + badgeW / 2, y + bandH / 2);
+        ctx.textAlign = "left";
+
+        var trackX = padX + badgeW;
+        var trackW = W - padX * 2 - badgeW;
+        ctx.beginPath();
+        ctx.rect(trackX, y, trackW, bandH);
+        ctx.clip();
+
+        var items = (state.items[meta.key] && state.items[meta.key].length) ? state.items[meta.key] : meta.fallback.map(function (t) { return { title: t }; });
+        var line = items.map(function (i) { return i.title; }).join("   \u2022   ");
+        ctx.font = "700 38px system-ui, Arial, sans-serif";
+        var sepW = 140;
+        var span = Math.max(500, ctx.measureText(line).width + sepW);
+
+        if (state.playing) {
+          offsets[idx] += meta.dir * meta.speed * 1.65 * dt;
+        }
+
+        var mod = positiveMod(offsets[idx], span);
+        var baseX = trackX - mod;
+
         ctx.fillStyle = "#f8fafc";
-        ctx.fillText(line, x, y + 172);
-        ctx.fillText(line, x + textW, y + 172);
+        ctx.textBaseline = "middle";
+        for (var k = -1; k <= Math.ceil(trackW / span) + 1; k++) {
+          ctx.fillText(line, baseX + k * span, y + bandH / 2);
+        }
+
         ctx.restore();
       });
+
+      ctx.fillStyle = "#64748b";
+      ctx.font = "700 28px system-ui, Arial, sans-serif";
+      ctx.textBaseline = "alphabetic";
+      ctx.fillText("diplomantimes.com  \u2022  9:16 Mobile Wire", 52, H - 48);
 
       requestAnimationFrame(drawCanvas);
     }
@@ -400,20 +495,28 @@
     var recorder = null, chunks = [], recTimer = null;
     var recordBtn = document.getElementById("recordBtn");
     var stopBtn = document.getElementById("stopBtn");
+
     recordBtn.addEventListener("click", function () {
       if (recorder || typeof MediaRecorder === "undefined") return;
-      var stream = canvas.captureStream(30);
+      var fps = Number(document.getElementById("recFps").value) || 30;
+      var secs = Number(document.getElementById("recSecs").value) || 18;
+      var stream = canvas.captureStream(fps);
+      var mimeCandidates = ["video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm", "video/mp4"];
+      var mimeType = mimeCandidates.find(function (m) { return MediaRecorder.isTypeSupported(m); }) || "";
+
       chunks = [];
-      recorder = new MediaRecorder(stream);
+      recorder = new MediaRecorder(stream, mimeType ? { mimeType: mimeType, videoBitsPerSecond: 6000000 } : undefined);
       recorder.ondataavailable = function (e) { if (e.data && e.data.size) chunks.push(e.data); };
       recorder.onstop = function () {
-        var blob = new Blob(chunks, { type: recorder.mimeType || "video/webm" });
+        var ext = (recorder.mimeType || "").indexOf("mp4") !== -1 ? "mp4" : "webm";
+        var blob = new Blob(chunks, { type: recorder.mimeType || ("video/" + ext) });
         var url = URL.createObjectURL(blob);
         var a = document.createElement("a");
         a.href = url;
-        a.download = "diploman-stacked-9x16-" + Date.now() + ".webm";
+        a.download = "diploman-stacked-9x16-" + Date.now() + "." + ext;
         a.click();
         setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+        statusText.textContent = "Exported " + a.download;
         recorder = null;
         recordBtn.disabled = false;
         stopBtn.disabled = true;
@@ -421,14 +524,19 @@
       recorder.start(250);
       recordBtn.disabled = true;
       stopBtn.disabled = false;
-      recTimer = setTimeout(function () { if (recorder && recorder.state !== "inactive") recorder.stop(); }, 18000);
+      statusText.textContent = "Recording " + secs + "s @ " + fps + "fps (9:16)...";
+      recTimer = setTimeout(function () { if (recorder && recorder.state !== "inactive") recorder.stop(); }, secs * 1000);
     });
+
     stopBtn.addEventListener("click", function () {
       clearTimeout(recTimer);
       if (recorder && recorder.state !== "inactive") recorder.stop();
     });
 
     STACK_META.forEach(function (m) { stackSelect.appendChild(new Option(m.label, m.key)); });
+    stackSelect.value = state.activeKey;
+    blogIdInput.value = state.blogId;
+
     stackSelect.addEventListener("change", function () {
       state.activeKey = stackSelect.value;
       manualArea.value = state.manual[state.activeKey] || "";
@@ -445,8 +553,7 @@
       buildStackRows();
     });
 
-    seedDefaults();
-    manualArea.value = state.manual[state.activeKey];
+    manualArea.value = state.manual[state.activeKey] || "";
     buildStackRows();
     requestAnimationFrame(drawCanvas);
     syncAll();
