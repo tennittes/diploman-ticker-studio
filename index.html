@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diploman News Card Ticker Studio (9:16)</title>
+  <title>News Broadcast Card Ticker Studio (9:16)</title>
   <style>
     :root {
-      --bg: #f1f5f9;
+      --bg: #eef2f7;
       --panel: #ffffff;
-      --panel-2: #e2e8f0;
+      --panel-2: #f8fafc;
       --border: #cbd5e1;
       --text: #0f172a;
       --muted: #475569;
@@ -21,7 +21,7 @@
       color: var(--text);
     }
     .wrap {
-      max-width: 1320px;
+      max-width: 1360px;
       margin: 0 auto;
       padding: 16px;
       display: grid;
@@ -34,8 +34,9 @@
       align-items: center;
       background: var(--panel);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 14px;
       padding: 12px 14px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
     }
     .bar h1 { margin: 0; font-size: 17px; margin-right: auto; }
     button, input, select, textarea {
@@ -54,7 +55,7 @@
 
     .grid-2 {
       display: grid;
-      grid-template-columns: 1fr 410px;
+      grid-template-columns: 1fr 420px;
       gap: 16px;
       align-items: start;
     }
@@ -63,22 +64,27 @@
     .panel {
       background: var(--panel);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 14px;
       padding: 14px;
       display: grid;
       gap: 10px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
     }
     .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .row-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
     label { display: grid; gap: 4px; font-size: 11px; color: var(--muted); font-weight: 700; }
-    textarea { width: 100%; min-height: 96px; background: #fff; font-family: ui-monospace, Consolas, monospace; }
+    textarea { width: 100%; min-height: 98px; background: #fff; font-family: ui-monospace, Consolas, monospace; }
+    input[type="color"] { padding: 2px; height: 34px; width: 100%; }
+    input[type="file"] { display: none; }
+
     .canvas-box {
       width: 100%;
       aspect-ratio: 9 / 16;
       background: #fff;
-      border-radius: 16px;
+      border-radius: 18px;
       overflow: hidden;
       border: 1px solid var(--border);
-      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.12);
+      box-shadow: 0 16px 38px rgba(15, 23, 42, 0.14);
     }
     canvas { width: 100%; height: 100%; display: block; }
     .status { font-size: 12px; color: var(--muted); min-height: 18px; }
@@ -99,8 +105,13 @@
     <div id="errBox" class="err-box"></div>
 
     <div class="bar">
-      <h1>Diploman News Card Ticker Studio</h1>
-      <input id="blogIdInput" type="text" value="2452807267339252153" style="width:170px;" aria-label="Blogger ID" />
+      <h1>News Broadcast Card Studio</h1>
+      <select id="brandSwitch" aria-label="Brand Switch">
+        <option value="DIPLOMAN TIMES" selected>DIPLOMAN TIMES</option>
+        <option value="SOCIO MEMO">SOCIO MEMO</option>
+        <option value="OVO OMOGO">OVO OMOGO</option>
+      </select>
+      <input id="blogIdInput" type="text" value="2452807267339252153" style="width:165px;" aria-label="Blogger ID" />
       <select id="modeSelect" aria-label="Feed Mode">
         <option value="auto" selected>Auto (Blogger / JSON)</option>
         <option value="manual">Manual Override</option>
@@ -117,9 +128,12 @@
 
     <div class="grid-2">
       <div class="panel">
-        <div class="row-2">
+        <div class="row-3">
           <label>Card Slot
             <select id="cardSelect"></select>
+          </label>
+          <label>Card Badge Label
+            <input id="labelInput" type="text" maxlength="18" />
           </label>
           <label>Ticker Direction
             <select id="dirSelect">
@@ -129,14 +143,34 @@
           </label>
         </div>
 
-        <div class="row-2">
-          <label>Headline
-            <input id="headlineInput" type="text" />
+        <div class="row-3">
+          <label>Accent Color
+            <input id="accentInput" type="color" />
           </label>
+          <label>Ticker BG Color
+            <input id="tickerBgInput" type="color" />
+          </label>
+          <label>Local Image
+            <button id="uploadImgBtn" type="button">Upload Image</button>
+            <input id="imgFileInput" type="file" accept="image/*" />
+          </label>
+        </div>
+
+        <div class="row-3">
           <label>Image URL (optional)
             <input id="imageInput" type="url" placeholder="https://..." />
           </label>
+          <label>Headline Font (px)
+            <input id="headlineSizeInput" type="number" min="24" max="54" step="1" />
+          </label>
+          <label>Ticker Font (px)
+            <input id="tickerSizeInput" type="number" min="20" max="56" step="1" />
+          </label>
         </div>
+
+        <label>Headline (fits cleanly across 3–4 lines)
+          <input id="headlineInput" type="text" />
+        </label>
 
         <label>News Body Text (feeds the card's ticker & sets dynamic video length)
           <textarea id="bodyInput"></textarea>
@@ -168,13 +202,14 @@
 
     var DEFAULT_BLOG_ID = "2452807267339252153";
     var LOCAL_FEED_URL = "./data/social-ticker-feed.json";
-    var STORAGE_KEY = "diploman_news_card_studio_v1";
+    var STORAGE_KEY = "diploman_news_card_studio_v2";
+    var BRANDS = ["DIPLOMAN TIMES", "SOCIO MEMO", "OVO OMOGO"];
 
     var CARDS = [
-      { key: "governance", label: "GOVERNANCE", color: "#15803d", dir: -1, speed: 88, headline: "Subnational Executive Standings & Fiscal Execution Watch", body: "State commissioners report updated capital release milestones across infrastructure, primary healthcare, and digital revenue portals as Q4 audits close.", image: "" },
-      { key: "policing",   label: "POLICING",   color: "#b91c1c", dir: -1, speed: 94, headline: "Active Command Intelligence & Corridor Security Brief", body: "Operational units maintain elevated patrol readiness along highway transit nodes while baseline low-SPS entries remain filtered from live wire.", image: "" },
-      { key: "football",   label: "FOOTBALL",   color: "#1d4ed8", dir: -1, speed: 100, headline: "Matchday Form Index, Table Splits & Goalscorer Ledger", body: "Title contenders tighten goal-difference margins in second-half fixtures as squad rotation reshapes continental qualification slots.", image: "" },
-      { key: "dispatch",   label: "DISPATCH",   color: "#334155", dir: -1, speed: 84, headline: "Cross-Vertical Policy Wire & Market Briefing", body: "Trade desks monitor FX liquidity, port turnaround times, and regional energy interconnect updates ahead of next week's briefings.", image: "" }
+      { key: "governance", label: "GOVERNANCE", color: "#15803d", tickerBg: "#0f172a", dir: -1, speed: 90,  headlineSize: 34, tickerSize: 28, headline: "Subnational Executive Standings & Fiscal Execution Watch Across State Ministries", body: "State commissioners report updated capital release milestones across infrastructure, primary healthcare, and digital revenue portals as Q4 audits close.", image: "" },
+      { key: "policing",   label: "POLICING",   color: "#b91c1c", tickerBg: "#1e1b4b", dir: -1, speed: 96,  headlineSize: 34, tickerSize: 28, headline: "Active Command Intelligence & Corridor Security Brief for Regional Divisions", body: "Operational units maintain elevated patrol readiness along highway transit nodes while baseline low-SPS entries remain filtered from live wire.", image: "" },
+      { key: "football",   label: "FOOTBALL",   color: "#1d4ed8", tickerBg: "#0c4a6e", dir: -1, speed: 104, headlineSize: 34, tickerSize: 28, headline: "Matchday Form Index, Table Splits & Goalscorer Ledger Across Leagues", body: "Title contenders tighten goal-difference margins in second-half fixtures as squad rotation reshapes continental qualification slots.", image: "" },
+      { key: "dispatch",   label: "DISPATCH",   color: "#b45309", tickerBg: "#1f2937", dir: -1, speed: 86,  headlineSize: 34, tickerSize: 28, headline: "Cross-Vertical Policy Wire, Market Briefing & Special Slot Coverage", body: "Trade desks monitor FX liquidity, port turnaround times, and regional energy interconnect updates ahead of next week's briefings.", image: "" }
     ];
 
     var state = loadState();
@@ -196,6 +231,7 @@
 
     function loadState() {
       var fallback = {
+        brand: "DIPLOMAN TIMES",
         blogId: DEFAULT_BLOG_ID,
         mode: "auto",
         autoDuration: true,
@@ -206,6 +242,7 @@
         var raw = localStorage.getItem(STORAGE_KEY);
         if (!raw) return fallback;
         var p = JSON.parse(raw);
+        if (BRANDS.indexOf(p.brand) !== -1) fallback.brand = p.brand;
         fallback.blogId = clean(p.blogId) || DEFAULT_BLOG_ID;
         fallback.mode = p.mode === "manual" ? "manual" : "auto";
         fallback.autoDuration = p.autoDuration !== false;
@@ -228,18 +265,17 @@
         var len = clean(c.body).length;
         if (len > maxLen) maxLen = len;
       });
-      // ~14 chars per second reading/scroll budget, clamped cleanly for social reels
       return Math.max(12, Math.min(75, Math.round(maxLen / 14 + 6)));
     }
 
-    function getImg(url) {
-      if (!url) return null;
-      if (imgCache.has(url)) return imgCache.get(url);
+    function getImg(src) {
+      if (!src) return null;
+      if (imgCache.has(src)) return imgCache.get(src);
       var rec = { img: new Image(), ready: false };
-      rec.img.crossOrigin = "anonymous";
+      if (!/^data:/i.test(src)) rec.img.crossOrigin = "anonymous";
       rec.img.onload = function () { rec.ready = true; };
-      rec.img.src = url;
-      imgCache.set(url, rec);
+      rec.img.src = src;
+      imgCache.set(src, rec);
       return rec;
     }
 
@@ -269,54 +305,90 @@
 
     function posMod(n, m) { return ((n % m) + m) % m; }
 
+    function isLightHex(hex) {
+      var h = String(hex || "#0f172a").replace("#", "");
+      if (h.length !== 6) return false;
+      var r = parseInt(h.slice(0, 2), 16);
+      var g = parseInt(h.slice(2, 4), 16);
+      var b = parseInt(h.slice(4, 6), 16);
+      return (r * 0.299 + g * 0.587 + b * 0.114) > 155;
+    }
+
     var lastTs = performance.now();
     function draw(now) {
       var dt = Math.min(0.05, (now - lastTs) / 1000);
       lastTs = now;
       var W = canvas.width, H = canvas.height;
 
-      ctx.fillStyle = "#f1f5f9";
+      var bgGrad = ctx.createLinearGradient(0, 0, 0, H);
+      bgGrad.addColorStop(0, "#e2e8f0");
+      bgGrad.addColorStop(0.5, "#f8fafc");
+      bgGrad.addColorStop(1, "#e2e8f0");
+      ctx.fillStyle = bgGrad;
       ctx.fillRect(0, 0, W, H);
 
       // Masthead
       ctx.fillStyle = "#0f172a";
-      ctx.fillRect(0, 0, W, 152);
-      ctx.fillStyle = "#dc2626";
-      ctx.fillRect(0, 146, W, 6);
-      ctx.fillStyle = "#ffffff";
-      ctx.font = "900 44px system-ui, Arial, sans-serif";
-      ctx.textBaseline = "alphabetic";
-      ctx.fillText("DIPLOMAN WIRE", 44, 78);
-      ctx.fillStyle = "#cbd5e1";
-      ctx.font = "700 22px system-ui, Arial, sans-serif";
-      ctx.fillText("4-CARD MOBILE BRIEF  \u2022  AUTO-LEN " + computeDynamicDurationSec() + "s", 44, 120);
+      ctx.fillRect(0, 0, W, 156);
+      var barGrad = ctx.createLinearGradient(0, 150, W, 156);
+      barGrad.addColorStop(0, "#dc2626");
+      barGrad.addColorStop(0.5, "#f59e0b");
+      barGrad.addColorStop(1, "#2563eb");
+      ctx.fillStyle = barGrad;
+      ctx.fillRect(0, 150, W, 6);
 
-      var cardTop = 180;
+      // Live dot
+      var pulse = 0.55 + 0.45 * Math.sin(now / 260);
+      ctx.beginPath();
+      ctx.arc(62, 72, 11, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(239,68,68," + pulse.toFixed(2) + ")";
+      ctx.fill();
+
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "900 46px system-ui, Arial, sans-serif";
+      ctx.textBaseline = "alphabetic";
+      ctx.fillText(state.brand, 88, 86);
+
+      ctx.fillStyle = "#cbd5e1";
+      ctx.font = "800 22px system-ui, Arial, sans-serif";
+      ctx.fillText("NEWS BROADCAST  \u2022  AUTO " + computeDynamicDurationSec() + "s", 88, 126);
+
+      var cardTop = 182;
       var cardH = 398;
-      var gap = 26;
+      var gap = 24;
 
       state.cards.forEach(function (card, idx) {
         var y = cardTop + idx * (cardH + gap);
-        var pad = 36;
+        var pad = 34;
         var cardW = W - pad * 2;
 
+        // Soft drop shadow for social card depth
         ctx.save();
+        ctx.shadowColor = "rgba(15, 23, 42, 0.14)";
+        ctx.shadowBlur = 22;
+        ctx.shadowOffsetY = 8;
         roundRect(pad, y, cardW, cardH, 24);
         ctx.fillStyle = "#ffffff";
         ctx.fill();
-        ctx.lineWidth = 2;
-        ctx.strokeStyle = "#cbd5e1";
-        ctx.stroke();
+        ctx.restore();
+
+        ctx.save();
+        roundRect(pad, y, cardW, cardH, 24);
         ctx.clip();
 
-        // Top section: left image placeholder + compact badge + 3-line headline
-        var topH = 318;
+        // Top accent stripe
+        ctx.fillStyle = card.color;
+        ctx.fillRect(pad, y, cardW, 8);
+
+        var stripH = 82;
+        var topH = cardH - stripH;
         var imgW = 248;
         var imgPad = 18;
         var imgX = pad + imgPad;
-        var imgY = y + imgPad;
-        var imgH = topH - imgPad * 2;
+        var imgY = y + 18;
+        var imgH = topH - 28;
 
+        // Image slot on the left
         ctx.save();
         roundRect(imgX, imgY, imgW, imgH, 16);
         ctx.fillStyle = "#e2e8f0";
@@ -324,7 +396,10 @@
         ctx.clip();
         var cached = getImg(card.image);
         if (cached && cached.ready) {
-          ctx.drawImage(cached.img, imgX, imgY, imgW, imgH);
+          var scale = Math.max(imgW / cached.img.width, imgH / cached.img.height);
+          var dw = cached.img.width * scale;
+          var dh = cached.img.height * scale;
+          ctx.drawImage(cached.img, imgX + (imgW - dw) / 2, imgY + (imgH - dh) / 2, dw, dh);
         } else {
           ctx.fillStyle = card.color;
           ctx.globalAlpha = 0.14;
@@ -333,9 +408,9 @@
           ctx.fillStyle = "#334155";
           ctx.font = "800 22px system-ui, Arial, sans-serif";
           ctx.textAlign = "center";
-          ctx.fillText("MEDIA", imgX + imgW / 2, imgY + imgH / 2 - 6);
-          ctx.font = "600 16px system-ui, Arial, sans-serif";
-          ctx.fillText("9:16 SLOT", imgX + imgW / 2, imgY + imgH / 2 + 20);
+          ctx.fillText("PHOTO SLOT", imgX + imgW / 2, imgY + imgH / 2 - 4);
+          ctx.font = "600 15px system-ui, Arial, sans-serif";
+          ctx.fillText("Upload or URL", imgX + imgW / 2, imgY + imgH / 2 + 22);
           ctx.textAlign = "left";
         }
         ctx.restore();
@@ -343,46 +418,51 @@
         var textX = imgX + imgW + 22;
         var textW = pad + cardW - textX - 20;
 
-        // Compact ticker label pill on top of headline
-        var pillH = 34;
-        ctx.font = "900 20px system-ui, Arial, sans-serif";
-        var pillW = Math.max(136, ctx.measureText(card.label).width + 32);
-        roundRect(textX, y + 20, pillW, pillH, 8);
+        // Compact label pill above headline
+        var pillH = 30;
+        ctx.font = "900 18px system-ui, Arial, sans-serif";
+        var pillW = Math.max(126, ctx.measureText(card.label).width + 28);
+        roundRect(textX, y + 20, pillW, pillH, 7);
         ctx.fillStyle = card.color;
         ctx.fill();
         ctx.fillStyle = "#ffffff";
         ctx.textBaseline = "middle";
-        ctx.fillText(card.label, textX + 16, y + 37);
+        ctx.fillText(card.label, textX + 14, y + 35);
 
-        // Multi-line headline (up to 3-4 lines)
+        // Headline (user-adjustable font size, 3-4 lines)
+        var hSize = Math.max(24, Math.min(54, Number(card.headlineSize) || 34));
         ctx.fillStyle = "#0f172a";
-        ctx.font = "800 33px system-ui, Arial, sans-serif";
+        ctx.font = "800 " + hSize + "px system-ui, Arial, sans-serif";
         ctx.textBaseline = "top";
+        var lineStep = Math.round(hSize * 1.22);
         var lines = wrapLines(card.headline, textW, 4);
         lines.forEach(function (ln, li) {
-          ctx.fillText(ln, textX, y + 68 + li * 43);
+          var ly = y + 60 + li * lineStep;
+          if (ly + lineStep <= y + topH) ctx.fillText(ln, textX, ly);
         });
 
-        // Bottom ticker strip fed by news body text
+        // Ticker strip with customizable background & height-clamped font size
         var stripY = y + topH;
-        var stripH = cardH - topH;
-        ctx.fillStyle = "#0f172a";
+        ctx.fillStyle = card.tickerBg || "#0f172a";
         ctx.fillRect(pad, stripY, cardW, stripH);
         ctx.fillStyle = card.color;
-        ctx.fillRect(pad, stripY, 10, stripH);
+        ctx.fillRect(pad, stripY, 12, stripH);
 
+        var maxTickerFont = Math.floor(stripH * 0.62);
+        var tSize = Math.max(20, Math.min(maxTickerFont, Number(card.tickerSize) || 28));
         var bodyText = clean(card.body) || card.headline;
-        ctx.font = "700 26px system-ui, Arial, sans-serif";
-        var span = Math.max(480, ctx.measureText(bodyText).width + 120);
+
+        ctx.font = "700 " + tSize + "px system-ui, Arial, sans-serif";
+        var span = Math.max(520, ctx.measureText(bodyText).width + 130);
         if (playing) offsets[idx] += card.dir * card.speed * dt;
         var mod = posMod(offsets[idx], span);
-        var baseX = card.dir < 0 ? (pad + 24 - span + mod) : (pad + 24 - mod);
+        var baseX = card.dir < 0 ? (pad + 26 - span + mod) : (pad + 26 - mod);
 
         ctx.save();
         ctx.beginPath();
-        ctx.rect(pad + 14, stripY, cardW - 24, stripH);
+        ctx.rect(pad + 16, stripY, cardW - 24, stripH);
         ctx.clip();
-        ctx.fillStyle = "#f8fafc";
+        ctx.fillStyle = isLightHex(card.tickerBg) ? "#0f172a" : "#f8fafc";
         ctx.textBaseline = "middle";
         for (var k = -1; k <= Math.ceil(cardW / span) + 1; k++) {
           ctx.fillText(bodyText, baseX + k * span, stripY + stripH / 2);
@@ -392,10 +472,15 @@
         ctx.restore();
       });
 
-      ctx.fillStyle = "#475569";
-      ctx.font = "700 22px system-ui, Arial, sans-serif";
-      ctx.textBaseline = "alphabetic";
-      ctx.fillText("diplomantimes.com  \u2022  Broadcast News Cards", 44, H - 30);
+      // Footer: only NEWS BROADCAST (no URL)
+      ctx.fillStyle = "#0f172a";
+      ctx.fillRect(0, H - 72, W, 72);
+      ctx.fillStyle = "#f8fafc";
+      ctx.font = "800 24px system-ui, Arial, sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("NEWS BROADCAST", W / 2, H - 36);
+      ctx.textAlign = "left";
 
       requestAnimationFrame(draw);
     }
@@ -473,7 +558,6 @@
       document.body.appendChild(s);
     }
 
-    // MP4-first recording with dynamic duration
     var recorder = null, chunks = [], recTimer = null;
     var recordBtn = document.getElementById("recordBtn");
     var stopBtn = document.getElementById("stopBtn");
@@ -512,10 +596,10 @@
         var url = URL.createObjectURL(blob);
         var a = document.createElement("a");
         a.href = url;
-        a.download = "diploman-news-cards-9x16-" + Date.now() + "." + ext;
+        a.download = "news-broadcast-9x16-" + Date.now() + "." + ext;
         a.click();
         setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
-        statusText.textContent = "Exported " + a.download + (isMp4 ? "" : " (browser lacked MP4 encoder; used WebM fallback)");
+        statusText.textContent = "Exported " + a.download + (isMp4 ? "" : " (WebM fallback)");
         recorder = null;
         recordBtn.disabled = false;
         stopBtn.disabled = true;
@@ -532,10 +616,18 @@
       if (recorder && recorder.state !== "inactive") recorder.stop();
     });
 
+    var brandSwitch = document.getElementById("brandSwitch");
     var cardSelect = document.getElementById("cardSelect");
+    var labelInput = document.getElementById("labelInput");
     var dirSelect = document.getElementById("dirSelect");
-    var headlineInput = document.getElementById("headlineInput");
+    var accentInput = document.getElementById("accentInput");
+    var tickerBgInput = document.getElementById("tickerBgInput");
+    var uploadImgBtn = document.getElementById("uploadImgBtn");
+    var imgFileInput = document.getElementById("imgFileInput");
     var imageInput = document.getElementById("imageInput");
+    var headlineSizeInput = document.getElementById("headlineSizeInput");
+    var tickerSizeInput = document.getElementById("tickerSizeInput");
+    var headlineInput = document.getElementById("headlineInput");
     var bodyInput = document.getElementById("bodyInput");
     var autoDurCheck = document.getElementById("autoDurCheck");
     var manualDurInput = document.getElementById("manualDurInput");
@@ -544,32 +636,62 @@
     function loadForm(idx) {
       var c = state.cards[idx];
       cardSelect.value = String(idx);
+      labelInput.value = c.label;
       dirSelect.value = String(c.dir);
+      accentInput.value = c.color || "#15803d";
+      tickerBgInput.value = c.tickerBg || "#0f172a";
+      imageInput.value = /^data:/i.test(c.image) ? "" : (c.image || "");
+      headlineSizeInput.value = String(c.headlineSize || 34);
+      tickerSizeInput.value = String(c.tickerSize || 28);
       headlineInput.value = c.headline;
-      imageInput.value = c.image;
       bodyInput.value = c.body;
     }
 
-    state.cards.forEach(function (c, i) { cardSelect.appendChild(new Option(c.label, String(i))); });
+    state.cards.forEach(function (c, i) { cardSelect.appendChild(new Option("Card " + (i + 1) + " (" + c.label + ")", String(i))); });
+    brandSwitch.value = state.brand;
     document.getElementById("blogIdInput").value = state.blogId;
     modeSelect.value = state.mode;
     autoDurCheck.checked = state.autoDuration;
     manualDurInput.value = String(state.manualDuration);
     loadForm(0);
 
+    brandSwitch.addEventListener("change", function () { state.brand = brandSwitch.value; saveState(); });
     cardSelect.addEventListener("change", function () { activeIdx = Number(cardSelect.value) || 0; loadForm(activeIdx); });
     modeSelect.addEventListener("change", function () { state.mode = modeSelect.value; saveState(); syncFeeds(); });
     autoDurCheck.addEventListener("change", function () { state.autoDuration = autoDurCheck.checked; saveState(); });
     manualDurInput.addEventListener("change", function () { state.manualDuration = Math.max(8, Math.min(120, Number(manualDurInput.value) || 20)); saveState(); });
 
+    uploadImgBtn.addEventListener("click", function () { imgFileInput.click(); });
+    imgFileInput.addEventListener("change", function (e) {
+      var file = e.target.files && e.target.files[0];
+      if (!file) return;
+      var reader = new FileReader();
+      reader.onload = function () {
+        var c = state.cards[activeIdx];
+        c.image = String(reader.result || "");
+        imgCache.delete(c.image);
+        saveState();
+        statusText.textContent = "Uploaded local image to Card " + (activeIdx + 1) + ".";
+      };
+      reader.readAsDataURL(file);
+      imgFileInput.value = "";
+    });
+
     document.getElementById("applyCardBtn").addEventListener("click", function () {
       var c = state.cards[activeIdx];
+      c.label = clean(labelInput.value).toUpperCase() || c.label;
       c.dir = Number(dirSelect.value) === 1 ? 1 : -1;
+      c.color = accentInput.value || c.color;
+      c.tickerBg = tickerBgInput.value || c.tickerBg;
+      var urlVal = clean(imageInput.value);
+      if (urlVal) c.image = urlVal;
+      c.headlineSize = Math.max(24, Math.min(54, Number(headlineSizeInput.value) || 34));
+      c.tickerSize = Math.max(20, Math.min(56, Number(tickerSizeInput.value) || 28));
       c.headline = clean(headlineInput.value) || c.headline;
-      c.image = clean(imageInput.value);
       c.body = clean(bodyInput.value) || c.body;
+      cardSelect.options[activeIdx].text = "Card " + (activeIdx + 1) + " (" + c.label + ")";
       saveState();
-      statusText.textContent = "Saved " + c.label + " \u2022 Auto duration: " + computeDynamicDurationSec() + "s.";
+      statusText.textContent = "Saved Card " + (activeIdx + 1) + " \u2022 Auto duration: " + computeDynamicDurationSec() + "s.";
     });
 
     document.getElementById("syncBtn").addEventListener("click", syncFeeds);
