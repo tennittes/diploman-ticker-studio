@@ -154,10 +154,10 @@
 
     var DEFAULT_BLOG_ID = "2452807267339252153";
     var LOCAL_FEED_URL = "./data/social-ticker-feed.json";
-    var STORAGE_KEY = "diploman_stacked_studio_light_v1";
+    var STORAGE_KEY = "diploman_stacked_studio_light_v2";
     var MAX_FEED_ITEMS = 30;
 
-    // Ordered mobile directions: all left-scrolling (-1) by default with distinct speeds
+    // dir: -1 = scrolls left (right-to-left wire), +1 = scrolls right (left-to-right)
     var STACK_META = [
       { key: "governance", label: "GOVERNANCE", color: "#15803d", bg: "#f0fdf4", speed: 92,  dir: -1, fallback: ["Tracking governance across Nigeria 36 states and FCT", "Subnational budget and service delivery telemetry"] },
       { key: "policing",   label: "POLICING",   color: "#b91c1c", bg: "#fef2f2", speed: 106, dir: -1, fallback: ["Active command intelligence and security dispatches", "Filtered to exclude baseline or low-SPS entries"] },
@@ -271,7 +271,7 @@
       Object.keys(buckets).forEach(function (k) {
         if (buckets[k].length) state.items[k] = buckets[k].slice(0, 12);
       });
-      statusText.textContent = "Synced Blogger JSONP (" + entries.length + " entries) \u2022 Mobile stacks ready.";
+      statusText.textContent = "Synced Blogger JSONP (" + entries.length + " entries) \u2022 All 4 stacks scrolling left.";
     };
 
     function fetchLocalGitHubJson() {
@@ -328,11 +328,9 @@
       lastTs = now;
       var W = canvas.width, H = canvas.height;
 
-      // Crisp light 9:16 backdrop
       ctx.fillStyle = "#f8fafc";
       ctx.fillRect(0, 0, W, H);
 
-      // Header band
       ctx.fillStyle = "#ffffff";
       ctx.fillRect(0, 0, W, 212);
       ctx.fillStyle = "#dc2626";
@@ -393,7 +391,7 @@
         }
 
         var mod = positiveMod(offsets[idx], span);
-        var baseX = trackX - mod;
+        var baseX = (dir < 0) ? (trackX - span + mod) : (trackX - mod);
 
         ctx.fillStyle = "#0f172a";
         ctx.textBaseline = "middle";
