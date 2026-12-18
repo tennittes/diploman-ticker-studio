@@ -1,0 +1,1 @@
+# diploman-ticker-studio
