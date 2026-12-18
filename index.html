@@ -264,7 +264,7 @@
         sports: "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"><circle cx="32" cy="32" r="30" fill="#b45309"/><circle cx="32" cy="32" r="16" fill="#fff"/><polygon points="32,21 39,28 36,38 28,38 25,28" fill="#111827"/></svg>')
       };
 
-      const STORAGE_KEY = "diploman_ticker_studio_gh_v1";
+      const STORAGE_KEY = "diploman_ticker_studio_gh_v2";
 
       const DEFAULT_STACKS = [
         { id: "global", label: "GLOBAL", color: "#1d4ed8", bg: "#eff6ff", speed: 115, direction: -1, sourceType: "github", sourceUrl: FEED_URL, apiKey: "", fallbackIcon: SVG_ICONS.global, manualText: ["Markets hold steady ahead of central bank guidance", "Maritime corridors report tighter scheduling across key trade lanes"].join(NL), items: [] },
@@ -278,6 +278,19 @@
         return DEFAULT_STACKS.map((s) => ({ ...s, items: [] }));
       }
 
+      const canvas = document.getElementById("stage");
+      const ctx = canvas.getContext("2d");
+      const statusText = document.getElementById("statusText");
+
+      window.addEventListener("error", (e) => {
+        statusText.textContent = `Error: ${e.message || "Script error"}`;
+      });
+
+      window.addEventListener("unhandledrejection", (e) => {
+        const msg = e.reason?.message || String(e.reason || "Fetch failed");
+        statusText.textContent = `Async error: ${msg}`;
+      });
+
       let state = loadState();
       let activeTab = 0;
       let isPlaying = true;
@@ -287,10 +300,6 @@
 
       const imageCache = new Map();
       const offsets = [0, 0, 0, 0, 0];
-
-      const canvas = document.getElementById("stage");
-      const ctx = canvas.getContext("2d");
-      const statusText = document.getElementById("statusText");
 
       function loadState() {
         try {
@@ -359,8 +368,18 @@
         return out.length ? out : parseManualItems(stack);
       }
 
+      async function fetchWithTimeout(url, options = {}, timeoutMs = 8000) {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), timeoutMs);
+        try {
+          return await fetch(url, { ...options, signal: controller.signal });
+        } finally {
+          clearTimeout(timer);
+        }
+      }
+
       async function fetchStackSource(stack) {
-        if (stack.sourceType === "manual" || !stack.sourceUrl.trim()) {
+        if (stack.sourceType === "manual" || !String(stack.sourceUrl || "").trim()) {
           stack.items = parseManualItems(stack);
           return;
         }
@@ -368,10 +387,10 @@
         const sep = rawUrl.includes("?") ? "&" : "?";
         const url = stack.sourceType === "github" ? `${rawUrl}${sep}t=${Date.now()}` : rawUrl;
         const headers = {};
-        if (stack.sourceType === "newsapi" && stack.apiKey.trim()) {
+        if (stack.sourceType === "newsapi" && String(stack.apiKey || "").trim()) {
           headers["X-Api-Key"] = stack.apiKey.trim();
         }
-        const res = await fetch(url, { headers });
+        const res = await fetchWithTimeout(url, { headers, cache: "no-store" }, 8000);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const json = await res.json();
         stack.items = normalizeFeedItems(json, stack);
@@ -380,14 +399,22 @@
       function getCachedImage(src, fallbackSrc) {
         const key = src || fallbackSrc;
         if (imageCache.has(key)) return imageCache.get(key);
+
         const record = { img: new Image(), ready: false };
         record.img.crossOrigin = "anonymous";
         record.img.onload = () => { record.ready = true; };
         record.img.onerror = () => {
           if (key !== fallbackSrc) {
             const fb = getCachedImage(fallbackSrc, fallbackSrc);
-            record.img = fb.img;
-            record.ready = fb.ready;
+            if (fb.ready) {
+              record.img = fb.img;
+              record.ready = true;
+            } else {
+              fb.img.addEventListener("load", () => {
+                record.img = fb.img;
+                record.ready = true;
+              }, { once: true });
+            }
           }
         };
         record.img.src = key;
@@ -566,15 +593,12 @@
 
           if (isPlaying) offsets[idx] += stack.direction * stack.speed * dt;
           let startX = trackX + (offsets[idx] % cycleW);
-          if (stack.direction < 0) {
-            while (startX > trackX) startX -= cycleW;
-          } else {
-            while (startX < trackX + trackW) startX -= cycleW;
-          }
+          if (startX > trackX) startX -= cycleW;
+          while (startX + cycleW < trackX) startX += cycleW;
 
+          const repeatsNeeded = Math.max(2, Math.ceil((trackW + cycleW) / cycleW) + 1);
           let cursorX = startX;
-          let guard = 0;
-          while (cursorX < trackX + trackW + cycleW && guard < 30) {
+          for (let r = 0; r < repeatsNeeded; r++) {
             for (const m of measured) {
               if (cursorX + m.width >= trackX && cursorX <= trackX + trackW) {
                 const iconY = y + (stackHeight - iconSize) / 2;
@@ -584,8 +608,9 @@
                 ctx.beginPath();
                 ctx.arc(cursorX + iconSize / 2, iconY + iconSize / 2, iconSize / 2, 0, Math.PI * 2);
                 ctx.clip();
-                if (cached.ready) ctx.drawImage(cached.img, cursorX, iconY, iconSize, iconSize);
-                else {
+                if (cached.ready) {
+                  ctx.drawImage(cached.img, cursorX, iconY, iconSize, iconSize);
+                } else {
                   ctx.fillStyle = stack.color;
                   ctx.fillRect(cursorX, iconY, iconSize, iconSize);
                 }
@@ -597,7 +622,6 @@
               }
               cursorX += m.width;
             }
-            guard++;
           }
           ctx.restore();
         });
@@ -622,7 +646,10 @@
       brandInput.addEventListener("input", () => { state.brandTitle = brandInput.value; saveState(); });
 
       const playBtn = document.getElementById("togglePlayBtn");
-      playBtn.addEventListener("click", () => { isPlaying = !isPlaying; playBtn.textContent = isPlaying ? "Pause" : "Play"; });
+      playBtn.addEventListener("click", () => {
+        isPlaying = !isPlaying;
+        playBtn.textContent = isPlaying ? "Pause" : "Play";
+      });
 
       async function fetchAllStacks() {
         statusText.textContent = "Fetching all 5 stacks...";
@@ -666,7 +693,9 @@
         recordBtn.disabled = true;
         stopRecordBtn.disabled = false;
         statusText.textContent = `Recording ${durationSec}s 9:16 video...`;
-        recordTimer = setTimeout(() => { if (recorder && recorder.state !== "inactive") recorder.stop(); }, durationSec * 1000);
+        recordTimer = setTimeout(() => {
+          if (recorder && recorder.state !== "inactive") recorder.stop();
+        }, durationSec * 1000);
       });
 
       stopRecordBtn.addEventListener("click", () => {
@@ -675,7 +704,11 @@
       });
 
       document.getElementById("exportJsonBtn").addEventListener("click", () => {
-        const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+        const slim = {
+          brandTitle: state.brandTitle,
+          stacks: state.stacks.map(({ items, ...rest }) => rest)
+        };
+        const blob = new Blob([JSON.stringify(slim, null, 2)], { type: "application/json" });
         const url = URL.createObjectURL(blob);
         const a = document.createElement("a");
         a.href = url;
@@ -709,8 +742,8 @@
       state.stacks.forEach((s) => { s.items = parseManualItems(s); });
       renderTabs();
       renderEditor();
-      fetchAllStacks();
       requestAnimationFrame(loop);
+      fetchAllStacks();
     })();
   </script>
 </body>
