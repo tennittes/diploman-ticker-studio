@@ -3,748 +3,454 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diploman Ticker Stack Studio (9:16 Mobile Video)</title>
+  <title>Diploman Stacked Ticker Studio</title>
   <style>
     :root {
-      --bg: #f4f6f9;
-      --panel: #ffffff;
-      --panel-2: #eef2f7;
-      --border: #d5dde8;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #dc2626;
-      --accent-2: #1d4ed8;
-      --ok: #15803d;
+      --bg: #0b1220;
+      --panel: #111827;
+      --panel-2: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --gov: #15803d;
+      --pol: #991b1b;
+      --fut: #2563eb;
+      --gen: #475569;
     }
-
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      min-height: 100vh;
     }
-
-    .app {
-      display: grid;
-      grid-template-columns: minmax(340px, 520px) 1fr;
-      gap: 16px;
-      padding: 16px;
-      max-width: 1440px;
+    .wrap {
+      max-width: 1380px;
       margin: 0 auto;
+      padding: 14px;
+      display: grid;
+      gap: 12px;
     }
-
-    @media (max-width: 980px) {
-      .app { grid-template-columns: 1fr; }
+    .bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
     }
+    .bar h1 { margin: 0; font-size: 16px; margin-right: auto; }
+    button, input, select, textarea {
+      font: inherit;
+      font-size: 12px;
+      color: var(--text);
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 7px 10px;
+    }
+    button { cursor: pointer; font-weight: 700; }
+    button.primary { background: #2563eb; border-color: #3b82f6; }
+    button.rec { background: #dc2626; border-color: #ef4444; }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
 
+    .stacks { display: grid; gap: 6px; }
+    .stack-row {
+      display: grid;
+      grid-template-columns: 124px 1fr;
+      align-items: stretch;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .stack-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 0.6px;
+      padding: 8px;
+      text-transform: uppercase;
+    }
+    .tag-gov { background: var(--gov); }
+    .tag-pol { background: var(--pol); }
+    .tag-fut { background: var(--fut); }
+    .tag-gen { background: var(--gen); }
+
+    .marquee-viewport { overflow: hidden; white-space: nowrap; display: flex; align-items: center; }
+    .marquee-track {
+      display: inline-flex;
+      align-items: center;
+      gap: 28px;
+      padding: 9px 14px;
+      will-change: transform;
+      animation: dtScroll var(--dur, 32s) linear infinite;
+    }
+    .marquee-track.rev { animation-direction: reverse; }
+    .stack-row:hover .marquee-track { animation-play-state: paused; }
+    @keyframes dtScroll {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+    .ticker-link {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .ticker-link:hover { color: #34d399; text-decoration: underline; }
+    .sep { color: #34d399; margin-left: 18px; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 340px;
+      gap: 12px;
+      align-items: start;
+    }
+    @media (max-width: 960px) { .grid-2 { grid-template-columns: 1fr; } }
     .panel {
       background: var(--panel);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
-      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
-    }
-
-    h1 {
-      margin: 0 0 4px;
-      font-size: 18px;
-      letter-spacing: 0.2px;
-    }
-
-    .sub {
-      color: var(--muted);
-      font-size: 12px;
-      margin-bottom: 12px;
-    }
-
-    .toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-
-    button, select, input, textarea {
-      font: inherit;
-      color: var(--text);
-      background: var(--panel-2);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 10px;
-      font-size: 12px;
-    }
-
-    button {
-      cursor: pointer;
-      font-weight: 600;
-      transition: opacity 0.15s ease, transform 0.05s ease;
-    }
-    button:hover { opacity: 0.92; }
-    button:active { transform: translateY(1px); }
-    button.primary { background: var(--accent-2); border-color: var(--accent-2); color: #ffffff; }
-    button.record { background: var(--accent); border-color: var(--accent); color: #ffffff; }
-    button.ok { background: var(--ok); border-color: var(--ok); color: #ffffff; }
-    button:disabled { opacity: 0.45; cursor: not-allowed; }
-
-    .tabs {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 6px;
-      margin-bottom: 10px;
-    }
-
-    .tab-btn {
-      padding: 8px 6px;
-      text-align: center;
-      background: var(--panel-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      font-size: 11px;
-    }
-    .tab-btn.active {
-      background: var(--accent-2);
-      border-color: var(--accent-2);
-      color: #ffffff;
-    }
-
-    .stack-editor {
-      display: grid;
-      gap: 8px;
-      background: var(--bg);
-      border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 10px;
+      padding: 12px;
     }
-
-    .row-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
-
-    .row-3 {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 8px;
-    }
-
-    label {
-      display: grid;
-      gap: 4px;
-      font-size: 11px;
-      color: var(--muted);
-    }
-
-    textarea {
+    .editor-grid { display: grid; gap: 8px; }
+    textarea { width: 100%; min-height: 110px; font-family: ui-monospace, Consolas, monospace; }
+    .canvas-box {
       width: 100%;
-      min-height: 110px;
-      resize: vertical;
-      line-height: 1.4;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      background: #ffffff;
-    }
-
-    .stage-wrap {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .canvas-frame {
-      width: min(100%, 405px);
       aspect-ratio: 9 / 16;
       background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 16px;
+      border-radius: 12px;
       overflow: hidden;
-      box-shadow: 0 14px 36px rgba(15, 23, 42, 0.12);
+      border: 1px solid var(--border);
     }
-
-    canvas {
-      width: 100%;
-      height: 100%;
-      display: block;
-    }
-
-    .status {
+    canvas { width: 100%; height: 100%; display: block; }
+    .status { font-size: 12px; color: var(--muted); margin-top: 8px; min-height: 18px; }
+    .err-box {
+      display: none;
+      background: #450a0a;
+      border: 1px solid #f87171;
+      color: #fecaca;
+      padding: 10px 12px;
+      border-radius: 8px;
       font-size: 12px;
-      color: var(--muted);
-      width: 100%;
-      text-align: center;
-      min-height: 18px;
+      white-space: pre-wrap;
     }
-
-    .hint {
-      font-size: 11px;
-      color: var(--muted);
-      line-height: 1.45;
-      margin-top: 8px;
-    }
-
-    .io-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 10px;
-    }
-
-    input[type="file"] { display: none; }
   </style>
 </head>
 <body>
-  <div class="app">
-    <section class="panel">
-      <h1>Ticker Stack Studio</h1>
-      <div class="sub">5-stack 9:16 mobile ad exporter (1080×1920) • GitHub Pages</div>
+  <div class="wrap">
+    <div id="errBox" class="err-box"></div>
 
-      <div class="toolbar">
-        <button id="togglePlayBtn" class="ok">Pause</button>
-        <button id="fetchAllBtn" class="primary">Fetch All Sources</button>
-        <button id="recordBtn" class="record">Record Video</button>
-        <button id="stopRecordBtn" disabled>Stop & Download</button>
+    <div class="bar">
+      <h1>Diploman Stacked Ticker Studio</h1>
+      <input id="blogIdInput" type="text" value="2452807267339252153" aria-label="Blogger Blog ID" style="width:180px;" />
+      <button id="reloadBtn" type="button" class="primary">Sync Feeds</button>
+      <button id="toggleBtn" type="button">Pause</button>
+      <button id="recordBtn" type="button" class="rec">Export 9:16 Video</button>
+      <button id="stopBtn" type="button" disabled>Stop</button>
+    </div>
+
+    <div id="stacksRoot" class="stacks"></div>
+
+    <div class="grid-2">
+      <div class="panel editor-grid">
+        <div style="display:flex;gap:8px;align-items:center;">
+          <strong style="font-size:13px;">Manual / Fallback Override</strong>
+          <select id="stackSelect"></select>
+          <button id="applyBtn" type="button">Apply</button>
+        </div>
+        <textarea id="manualArea"></textarea>
+        <div id="statusText" class="status">Ready.</div>
       </div>
 
-      <div class="row-3" style="margin-bottom:10px;">
-        <label>
-          Brand Title
-          <input id="brandTitle" type="text" value="DIPLOMAN WIRE" />
-        </label>
-        <label>
-          Record Duration (sec)
-          <input id="recordSeconds" type="number" min="5" max="120" value="18" />
-        </label>
-        <label>
-          FPS
-          <select id="recordFps">
-            <option value="30" selected>30 fps</option>
-            <option value="24">24 fps</option>
-            <option value="60">60 fps</option>
-          </select>
-        </label>
+      <div class="panel">
+        <div class="canvas-box">
+          <canvas id="stageCanvas" width="1080" height="1920"></canvas>
+        </div>
       </div>
-
-      <div class="tabs" id="stackTabs"></div>
-      <div class="stack-editor" id="stackEditor"></div>
-
-      <div class="io-row">
-        <button id="exportJsonBtn">Export Preset JSON</button>
-        <button id="importJsonBtn">Import Preset JSON</button>
-        <input id="importJsonFile" type="file" accept=".json,application/json" />
-      </div>
-
-      <div class="hint">
-        <strong>Unified feed:</strong> Pulls <code>data/social-ticker-feed.json</code> (<code>stacks.global/africa/nigeria/states/sports</code>) with manual fallback lines.<br />
-        <strong>Manual format:</strong> One headline per line, optionally <code>icon_url | headline</code>.<br />
-        <strong>Video export:</strong> Uses <code>canvas.captureStream</code> + <code>MediaRecorder</code> (<code>.webm</code> or <code>.mp4</code>).
-      </div>
-    </section>
-
-    <section class="panel stage-wrap">
-      <div class="canvas-frame">
-        <canvas id="stage" width="1080" height="1920"></canvas>
-      </div>
-      <div class="status" id="statusText">Ready.</div>
-    </section>
+    </div>
   </div>
 
   <script>
-    (function () {
-      const NL = String.fromCharCode(10);
-      const FEED_URL = "./data/social-ticker-feed.json";
+  (function () {
+    "use strict";
 
-      const SVG_ICONS = {
-        global: "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"><circle cx="32" cy="32" r="30" fill="#1d4ed8"/><circle cx="32" cy="32" r="20" fill="none" stroke="#fff" stroke-width="3"/><ellipse cx="32" cy="32" rx="9" ry="20" fill="none" stroke="#fff" stroke-width="2.5"/><line x1="12" y1="32" x2="52" y2="32" stroke="#fff" stroke-width="2.5"/></svg>'),
-        africa: "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"><circle cx="32" cy="32" r="30" fill="#0f766e"/><path d="M24 14h12l7 10-5 12 4 12-9 5-6-11-6-9 4-13z" fill="#fde047"/></svg>'),
-        nigeria: "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"><circle cx="32" cy="32" r="30" fill="#15803d"/><rect x="10" y="18" width="14" height="28" fill="#fff"/><rect x="40" y="18" width="14" height="28" fill="#fff"/></svg>'),
-        states: "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"><circle cx="32" cy="32" r="30" fill="#991b1b"/><path d="M32 15l15 11v18H17V26z" fill="#fef08a"/></svg>'),
-        sports: "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"><circle cx="32" cy="32" r="30" fill="#b45309"/><circle cx="32" cy="32" r="16" fill="#fff"/><polygon points="32,21 39,28 36,38 28,38 25,28" fill="#111827"/></svg>')
-      };
+    var DEFAULT_BLOG_ID = "2452807267339252153";
+    var LOCAL_FEED_URL = "./data/social-ticker-feed.json";
+    var MAX_FEED_ITEMS = 25;
+    var STACK_META = [
+      { key: "governance", label: "GOVERNANCE", cls: "tag-gov", speed: 62, rev: false, fallback: ["Tracking governance across Nigeria 36 states and FCT", "Subnational budget and service delivery telemetry"] },
+      { key: "policing",   label: "POLICING",   cls: "tag-pol", speed: 70, rev: true,  fallback: ["Active command intelligence and security dispatches", "Filtered to exclude baseline or low-SPS entries"] },
+      { key: "football",   label: "FOOTBALL",   cls: "tag-fut", speed: 76, rev: false, fallback: ["Matchday tallies, standings, and DFT form rankings", "Multi-league fixtures and goalscorer updates"] },
+      { key: "dispatch",   label: "DISPATCH",   cls: "tag-gen", speed: 56, rev: true,  fallback: ["Cross-vertical briefs and portal updates", "Diploman Times live wire"] }
+    ];
 
-      const STORAGE_KEY = "diploman_ticker_studio_gh_v2";
+    var state = {
+      blogId: DEFAULT_BLOG_ID,
+      playing: true,
+      activeKey: "governance",
+      items: {},
+      manual: {}
+    };
 
-      const DEFAULT_STACKS = [
-        { id: "global", label: "GLOBAL", color: "#1d4ed8", bg: "#eff6ff", speed: 115, direction: -1, sourceType: "github", sourceUrl: FEED_URL, apiKey: "", fallbackIcon: SVG_ICONS.global, manualText: ["Markets hold steady ahead of central bank guidance", "Maritime corridors report tighter scheduling across key trade lanes"].join(NL), items: [] },
-        { id: "africa", label: "AFRICA", color: "#0f766e", bg: "#f0fdfa", speed: 98, direction: 1, sourceType: "github", sourceUrl: FEED_URL, apiKey: "", fallbackIcon: SVG_ICONS.africa, manualText: ["AfCFTA digital trade corridors expand settlement pilots", "Regional power pools review transmission targets"].join(NL), items: [] },
-        { id: "nigeria", label: "NIGERIA", color: "#15803d", bg: "#f0fdf4", speed: 125, direction: -1, sourceType: "github", sourceUrl: FEED_URL, apiKey: "", fallbackIcon: SVG_ICONS.nigeria, manualText: ["Federal fiscal briefing tracks revenue collection", "Port logistics operators coordinate cargo windows"].join(NL), items: [] },
-        { id: "states", label: "STATES", color: "#991b1b", bg: "#fef2f2", speed: 92, direction: 1, sourceType: "github", sourceUrl: FEED_URL, apiKey: "", fallbackIcon: SVG_ICONS.states, manualText: ["Lagos & Ogun industrial corridor flags transit upgrades", "Rivers & Delta procurement boards publish tenders"].join(NL), items: [] },
-        { id: "sports", label: "SPORTS", color: "#b45309", bg: "#fffbeb", speed: 135, direction: -1, sourceType: "github", sourceUrl: FEED_URL, apiKey: "", fallbackIcon: SVG_ICONS.sports, manualText: ["Eredivisie matchweek opens with PSV holding top DFT form", "Continental club draws set squad deadlines"].join(NL), items: [] }
-      ];
+    var errBox = document.getElementById("errBox");
+    var statusText = document.getElementById("statusText");
+    var stacksRoot = document.getElementById("stacksRoot");
+    var stackSelect = document.getElementById("stackSelect");
+    var manualArea = document.getElementById("manualArea");
+    var blogIdInput = document.getElementById("blogIdInput");
+    var canvas = document.getElementById("stageCanvas");
+    var ctx = canvas.getContext("2d");
 
-      function cloneDefaultStacks() {
-        return DEFAULT_STACKS.map((s) => ({ ...s, items: [] }));
-      }
+    function showError(msg) {
+      errBox.style.display = "block";
+      errBox.textContent = String(msg || "Unknown error");
+    }
 
-      const canvas = document.getElementById("stage");
-      const ctx = canvas.getContext("2d");
-      const statusText = document.getElementById("statusText");
+    window.addEventListener("error", function (e) { showError(e.message || e.error); });
+    window.addEventListener("unhandledrejection", function (e) { showError(e.reason && e.reason.message ? e.reason.message : e.reason); });
 
-      window.addEventListener("error", (e) => {
-        statusText.textContent = `Error: ${e.message || "Script error"}`;
+    function cleanText(v) {
+      return String(v || "").replace(/\s+/g, " ").trim();
+    }
+
+    function isDormantPolicing(entry) {
+      var text = typeof entry === "string" ? entry : cleanText(entry && (entry.text || entry.headline || entry.title));
+      var status = String((entry && (entry.clearanceStatus || entry.controlRating)) || "").toUpperCase();
+      if (status === "PROACTIVE_CONTAINMENT" || status === "BASIC CONTROL" || status === "DORMANT" || status === "BASELINE") return true;
+      if (/UNDER REGISTERED BASELINE TELEMETRY|NO QUALIFYING REPORT|BASIC CONTROL/i.test(text)) return true;
+      var m = text.match(/\bSPS\s*:\s*([0-9]+(?:\.[0-9]+)?)/i);
+      return !!(m && parseFloat(m[1]) <= 4.0);
+    }
+
+    function classifyEntry(entry) {
+      var cats = Array.isArray(entry.category) ? entry.category.map(function (c) { return String(c.term || "").toLowerCase(); }).join(" ") : "";
+      var title = cleanText(entry.title && entry.title.$t).toLowerCase();
+      if (cats.indexOf("policing") !== -1 || cats.indexOf("police") !== -1 || title.indexOf("policing") !== -1 || title.indexOf("sps") !== -1) return "policing";
+      if (cats.indexOf("football") !== -1 || cats.indexOf("tally") !== -1 || title.indexOf("football") !== -1 || title.indexOf("matchday") !== -1) return "football";
+      if (cats.indexOf("governance") !== -1 || cats.indexOf("policy") !== -1 || title.indexOf("governance") !== -1) return "governance";
+      return "dispatch";
+    }
+
+    function seedDefaults() {
+      STACK_META.forEach(function (m) {
+        state.manual[m.key] = m.fallback.join("\n");
+        state.items[m.key] = m.fallback.map(function (t) { return { title: t, href: "#" }; });
       });
+    }
 
-      window.addEventListener("unhandledrejection", (e) => {
-        const msg = e.reason?.message || String(e.reason || "Fetch failed");
-        statusText.textContent = `Async error: ${msg}`;
+    function buildStackRows() {
+      stacksRoot.innerHTML = "";
+      STACK_META.forEach(function (meta) {
+        var row = document.createElement("div");
+        row.className = "stack-row";
+
+        var badge = document.createElement("div");
+        badge.className = "stack-badge " + meta.cls;
+        badge.textContent = meta.label;
+
+        var viewport = document.createElement("div");
+        viewport.className = "marquee-viewport";
+
+        var track = document.createElement("div");
+        track.className = "marquee-track" + (meta.rev ? " rev" : "");
+
+        var list = (state.items[meta.key] && state.items[meta.key].length) ? state.items[meta.key] : [];
+        var doubled = list.concat(list);
+        doubled.forEach(function (it) {
+          var a = document.createElement("a");
+          a.className = "ticker-link";
+          a.href = it.href || "#";
+          a.target = "_top";
+          a.textContent = it.title;
+          var sep = document.createElement("span");
+          sep.className = "sep";
+          sep.textContent = "\u2022";
+          a.appendChild(sep);
+          track.appendChild(a);
+        });
+
+        var estWidth = Math.max(600, list.length * 320);
+        var dur = Math.max(18, Math.min(180, estWidth / meta.speed));
+        track.style.setProperty("--dur", dur.toFixed(1) + "s");
+        track.style.animationPlayState = state.playing ? "running" : "paused";
+
+        viewport.appendChild(track);
+        row.appendChild(badge);
+        row.appendChild(viewport);
+        stacksRoot.appendChild(row);
       });
+    }
 
-      let state = loadState();
-      let activeTab = 0;
-      let isPlaying = true;
-      let recorder = null;
-      let recordedChunks = [];
-      let recordTimer = null;
+    function applyManualStack(key) {
+      var lines = String(state.manual[key] || "").split(/\r?\n/).map(cleanText).filter(Boolean);
+      if (!lines.length) return;
+      state.items[key] = lines.map(function (t) { return { title: t, href: "#" }; });
+      buildStackRows();
+    }
 
-      const imageCache = new Map();
-      const offsets = [0, 0, 0, 0, 0];
+    window.dtStackedStudioCb = function (data) {
+      var entries = (data && data.feed && Array.isArray(data.feed.entry)) ? data.feed.entry.slice() : [];
+      if (!entries.length) return;
+      entries.sort(function (a, b) {
+        return (new Date((b.published && b.published.$t) || 0)) - (new Date((a.published && a.published.$t) || 0));
+      });
+      var buckets = { governance: [], policing: [], football: [], dispatch: [] };
+      entries.forEach(function (e) {
+        if (isDormantPolicing(e)) return;
+        var alt = Array.isArray(e.link) ? e.link.find(function (l) { return l.rel === "alternate"; }) : null;
+        var item = { title: cleanText(e.title && e.title.$t), href: alt ? alt.href : "#" };
+        if (!item.title) return;
+        buckets[classifyEntry(e)].push(item);
+        buckets.dispatch.push(item);
+      });
+      Object.keys(buckets).forEach(function (k) {
+        if (buckets[k].length) state.items[k] = buckets[k].slice(0, 12);
+      });
+      buildStackRows();
+      statusText.textContent = "Synced Blogger JSONP feed (" + entries.length + " entries).";
+    };
 
-      function loadState() {
-        try {
-          const raw = localStorage.getItem(STORAGE_KEY);
-          if (!raw) return { brandTitle: "DIPLOMAN WIRE", stacks: cloneDefaultStacks() };
-          const parsed = JSON.parse(raw);
-          if (!Array.isArray(parsed.stacks) || parsed.stacks.length !== 5) {
-            return { brandTitle: "DIPLOMAN WIRE", stacks: cloneDefaultStacks() };
-          }
-          return {
-            brandTitle: parsed.brandTitle || "DIPLOMAN WIRE",
-            stacks: DEFAULT_STACKS.map((def, i) => ({ ...def, ...(parsed.stacks[i] || {}), items: [] }))
-          };
-        } catch {
-          return { brandTitle: "DIPLOMAN WIRE", stacks: cloneDefaultStacks() };
-        }
-      }
-
-      function saveState() {
-        try {
-          const slim = {
-            brandTitle: state.brandTitle,
-            stacks: state.stacks.map(({ items, ...rest }) => rest)
-          };
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(slim));
-        } catch {}
-      }
-
-      function parseManualItems(stack) {
-        return String(stack.manualText || "")
-          .split(/\r?\n/)
-          .map((line) => line.trim())
-          .filter(Boolean)
-          .map((line) => {
-            const parts = line.split("|");
-            if (parts.length >= 2 && /^https?:\/\//i.test(parts[0].trim())) {
-              return { icon: parts[0].trim(), text: parts.slice(1).join("|").trim() };
+    function fetchLocalGitHubJson() {
+      if (window.location.protocol === "file:") return Promise.resolve();
+      return fetch(LOCAL_FEED_URL + "?t=" + Date.now(), { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (json) {
+          var stacks = json && json.stacks;
+          if (!stacks) return;
+          var map = { governance: "states", policing: "nigeria", football: "sports", dispatch: "global" };
+          Object.keys(map).forEach(function (targetKey) {
+            var src = stacks[map[targetKey]];
+            if (!Array.isArray(src) || !src.length) return;
+            var filtered = src.filter(function (entry) { return targetKey !== "policing" || !isDormantPolicing(entry); });
+            if (filtered.length) {
+              state.items[targetKey] = filtered.slice(0, 12).map(function (entry) {
+                return { title: cleanText(typeof entry === "string" ? entry : (entry.text || entry.headline || entry.title)), href: (entry && entry.url) || "#" };
+              });
             }
-            return { icon: stack.fallbackIcon, text: line };
           });
-      }
+          buildStackRows();
+          statusText.textContent = "Loaded GitHub feed fallback (data/social-ticker-feed.json).";
+        })
+        .catch(function () {});
+    }
 
-      function isDormantPolicingItem(item) {
-        const text = typeof item === "string" ? item : String(item?.text || item?.headline || "");
-        const status = String(item?.clearanceStatus || item?.controlRating || "").toUpperCase();
-        if (["PROACTIVE_CONTAINMENT", "BASIC CONTROL", "DORMANT", "BASELINE"].includes(status)) return true;
-        if (/UNDER REGISTERED BASELINE TELEMETRY|NO QUALIFYING REPORT|BASIC CONTROL/i.test(text)) return true;
-        const m = text.match(/\bSPS\s*:\s*([0-9]+(?:\.[0-9]+)?)/i);
-        if (m && parseFloat(m[1]) <= 4.0) return true;
-        return false;
-      }
+    function syncAll() {
+      state.blogId = cleanText(blogIdInput.value) || DEFAULT_BLOG_ID;
+      var old = document.getElementById("dtJsonpScript");
+      if (old) old.remove();
+      var s = document.createElement("script");
+      s.id = "dtJsonpScript";
+      s.async = true;
+      s.src = "https://www.blogger.com/feeds/" + encodeURIComponent(state.blogId) + "/posts/default?alt=json-in-script&max-results=" + MAX_FEED_ITEMS + "&callback=dtStackedStudioCb&_=" + Date.now();
+      s.onerror = function () { fetchLocalGitHubJson(); };
+      document.body.appendChild(s);
+      setTimeout(function () {
+        if (!state.items.governance || state.items.governance === STACK_META[0].fallback) fetchLocalGitHubJson();
+      }, 2500);
+    }
 
-      function normalizeFeedItems(data, stack) {
-        const raw = Array.isArray(data)
-          ? data
-          : (data?.stacks?.[stack.id] || data?.items || data?.ticker || data?.headlines || data?.articles || []);
-        const out = [];
-        for (const entry of raw) {
-          if (!entry) continue;
-          if (stack.id === "nigeria" && isDormantPolicingItem(entry)) continue;
-          const text = typeof entry === "string" ? entry : (entry.text || entry.headline || entry.title || "");
-          if (!String(text).trim()) continue;
-          const icon = (typeof entry === "object" && (entry.icon || entry.image_url || entry.image)) || stack.fallbackIcon;
-          out.push({ icon, text: String(text).trim() });
-        }
-        return out.length ? out : parseManualItems(stack);
-      }
+    var offsets = [0, 0, 0, 0];
+    var lastTs = performance.now();
+    function drawCanvas(now) {
+      var dt = Math.min(0.05, (now - lastTs) / 1000);
+      lastTs = now;
+      var W = canvas.width, H = canvas.height;
+      ctx.fillStyle = "#0b1220";
+      ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = "#f8fafc";
+      ctx.font = "800 44px system-ui, Arial, sans-serif";
+      ctx.fillText("DIPLOMAN STACKED WIRE", 44, 96);
 
-      async function fetchWithTimeout(url, options = {}, timeoutMs = 8000) {
-        const controller = new AbortController();
-        const timer = setTimeout(() => controller.abort(), timeoutMs);
-        try {
-          return await fetch(url, { ...options, signal: controller.signal });
-        } finally {
-          clearTimeout(timer);
-        }
-      }
-
-      async function fetchStackSource(stack) {
-        if (stack.sourceType === "manual" || !String(stack.sourceUrl || "").trim()) {
-          stack.items = parseManualItems(stack);
-          return;
-        }
-        const rawUrl = stack.sourceUrl.trim();
-        const sep = rawUrl.includes("?") ? "&" : "?";
-        const url = stack.sourceType === "github" ? `${rawUrl}${sep}t=${Date.now()}` : rawUrl;
-        const headers = {};
-        if (stack.sourceType === "newsapi" && String(stack.apiKey || "").trim()) {
-          headers["X-Api-Key"] = stack.apiKey.trim();
-        }
-        const res = await fetchWithTimeout(url, { headers, cache: "no-store" }, 8000);
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const json = await res.json();
-        stack.items = normalizeFeedItems(json, stack);
-      }
-
-      function getCachedImage(src, fallbackSrc) {
-        const key = src || fallbackSrc;
-        if (imageCache.has(key)) return imageCache.get(key);
-
-        const record = { img: new Image(), ready: false };
-        record.img.crossOrigin = "anonymous";
-        record.img.onload = () => { record.ready = true; };
-        record.img.onerror = () => {
-          if (key !== fallbackSrc) {
-            const fb = getCachedImage(fallbackSrc, fallbackSrc);
-            if (fb.ready) {
-              record.img = fb.img;
-              record.ready = true;
-            } else {
-              fb.img.addEventListener("load", () => {
-                record.img = fb.img;
-                record.ready = true;
-              }, { once: true });
-            }
-          }
-        };
-        record.img.src = key;
-        imageCache.set(key, record);
-        return record;
-      }
-
-      function renderTabs() {
-        const tabsEl = document.getElementById("stackTabs");
-        tabsEl.innerHTML = "";
-        state.stacks.forEach((s, idx) => {
-          const btn = document.createElement("button");
-          btn.type = "button";
-          btn.className = "tab-btn" + (idx === activeTab ? " active" : "");
-          btn.textContent = `${idx + 1}. ${s.label}`;
-          btn.addEventListener("click", () => {
-            activeTab = idx;
-            renderTabs();
-            renderEditor();
-          });
-          tabsEl.appendChild(btn);
-        });
-      }
-
-      function makeField(labelText, controlEl) {
-        const lbl = document.createElement("label");
-        lbl.textContent = labelText;
-        lbl.appendChild(controlEl);
-        return lbl;
-      }
-
-      function renderEditor() {
-        const s = state.stacks[activeTab];
-        const editor = document.getElementById("stackEditor");
-        editor.innerHTML = "";
-
-        const fLabel = Object.assign(document.createElement("input"), { type: "text", value: s.label });
-        const fColor = Object.assign(document.createElement("input"), { type: "color", value: s.color });
-        fColor.style.cssText = "height:34px;padding:2px;";
-        const fBg = Object.assign(document.createElement("input"), { type: "color", value: s.bg });
-        fBg.style.cssText = "height:34px;padding:2px;";
-
-        const row1 = document.createElement("div");
-        row1.className = "row-3";
-        row1.append(makeField("Badge Label", fLabel), makeField("Badge Color", fColor), makeField("Row BG", fBg));
-
-        const fSpeed = Object.assign(document.createElement("input"), { type: "number", min: 20, max: 320, value: s.speed });
-        const fDir = document.createElement("select");
-        fDir.append(new Option("Right ← Left", "-1"), new Option("Left → Right", "1"));
-        fDir.value = String(s.direction);
-
-        const fSource = document.createElement("select");
-        fSource.append(new Option("Manual Lines", "manual"), new Option("GitHub / Feed JSON", "github"), new Option("News API JSON", "newsapi"));
-        fSource.value = s.sourceType;
-
-        const row2 = document.createElement("div");
-        row2.className = "row-3";
-        row2.append(makeField("Speed (px/s)", fSpeed), makeField("Direction", fDir), makeField("Source Mode", fSource));
-
-        const fUrl = Object.assign(document.createElement("input"), { type: "url", placeholder: "./data/social-ticker-feed.json", value: s.sourceUrl });
-        const fKey = Object.assign(document.createElement("input"), { type: "password", value: s.apiKey });
-
-        const row3 = document.createElement("div");
-        row3.className = "row-2";
-        row3.append(makeField("Feed URL", fUrl), makeField("API Key (optional)", fKey));
-
-        const fManual = document.createElement("textarea");
-        fManual.value = s.manualText;
-
-        const actions = document.createElement("div");
-        actions.style.cssText = "display:flex;gap:8px;";
-        const fetchOneBtn = Object.assign(document.createElement("button"), { type: "button", className: "primary", textContent: "Fetch This Stack" });
-        const applyManualBtn = Object.assign(document.createElement("button"), { type: "button", textContent: "Apply Manual Text" });
-        actions.append(fetchOneBtn, applyManualBtn);
-
-        editor.append(row1, row2, row3, makeField("Manual / Fallback Headlines (icon_url | headline)", fManual), actions);
-
-        fLabel.addEventListener("input", () => { s.label = fLabel.value.toUpperCase() || `S${activeTab + 1}`; saveState(); renderTabs(); });
-        fColor.addEventListener("input", () => { s.color = fColor.value; saveState(); });
-        fBg.addEventListener("input", () => { s.bg = fBg.value; saveState(); });
-        fSpeed.addEventListener("input", () => { s.speed = Math.max(20, Number(fSpeed.value) || 100); saveState(); });
-        fDir.addEventListener("change", () => { s.direction = Number(fDir.value) === 1 ? 1 : -1; saveState(); });
-        fSource.addEventListener("change", () => { s.sourceType = fSource.value; saveState(); });
-        fUrl.addEventListener("input", () => { s.sourceUrl = fUrl.value; saveState(); });
-        fKey.addEventListener("input", () => { s.apiKey = fKey.value; saveState(); });
-        fManual.addEventListener("input", () => { s.manualText = fManual.value; saveState(); });
-
-        applyManualBtn.addEventListener("click", () => {
-          s.items = parseManualItems(s);
-          statusText.textContent = `Applied ${s.items.length} manual item(s) to ${s.label}.`;
-        });
-
-        fetchOneBtn.addEventListener("click", async () => {
-          statusText.textContent = `Fetching ${s.label}...`;
-          try {
-            await fetchStackSource(s);
-            statusText.textContent = `Loaded ${s.items.length} item(s) for ${s.label}.`;
-          } catch (err) {
-            s.items = parseManualItems(s);
-            statusText.textContent = `${s.label} fetch failed (${err.message}); using fallback lines.`;
-          }
-        });
-      }
-
-      function drawRoundedRect(x, y, w, h, r) {
-        ctx.beginPath();
-        if (typeof ctx.roundRect === "function") ctx.roundRect(x, y, w, h, r);
-        else ctx.rect(x, y, w, h);
-      }
-
-      function drawFrame(dt) {
-        const W = canvas.width;
-        const H = canvas.height;
-
+      STACK_META.forEach(function (meta, idx) {
+        var y = 180 + idx * 390;
+        ctx.fillStyle = "#111827";
+        ctx.fillRect(36, y, W - 72, 320);
+        ctx.fillStyle = meta.key === "governance" ? "#15803d" : meta.key === "policing" ? "#991b1b" : meta.key === "football" ? "#2563eb" : "#475569";
+        ctx.fillRect(36, y, 250, 320);
         ctx.fillStyle = "#ffffff";
-        ctx.fillRect(0, 0, W, H);
+        ctx.font = "900 32px system-ui, Arial, sans-serif";
+        ctx.fillText(meta.label, 62, y + 172);
 
+        var items = state.items[meta.key] || [];
+        var line = items.map(function (i) { return i.title; }).join("  \u2022  ") || meta.label;
+        ctx.font = "700 36px system-ui, Arial, sans-serif";
+        var textW = Math.max(400, ctx.measureText(line).width + 120);
+        if (state.playing) offsets[idx] += (meta.rev ? 1 : -1) * meta.speed * 1.4 * dt;
+        var x = 306 + (offsets[idx] % textW);
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(306, y, W - 342, 320);
+        ctx.clip();
         ctx.fillStyle = "#f8fafc";
-        ctx.fillRect(0, 0, W, 170);
-        ctx.fillStyle = "#dc2626";
-        ctx.fillRect(0, 166, W, 4);
-
-        ctx.fillStyle = "#0f172a";
-        ctx.font = "800 46px system-ui, Arial, sans-serif";
-        ctx.textAlign = "left";
-        ctx.textBaseline = "alphabetic";
-        ctx.fillText(state.brandTitle || "DIPLOMAN WIRE", 44, 88);
-
-        const nowUtc = new Date().toISOString().replace("T", " ").slice(0, 16) + " UTC";
-        ctx.fillStyle = "#475569";
-        ctx.font = "600 24px system-ui, Arial, sans-serif";
-        ctx.fillText(`5-STACK MOBILE TELEMETRY  •  ${nowUtc}`, 44, 136);
-
-        const stackTop = 215;
-        const stackHeight = 275;
-        const gap = 34;
-
-        state.stacks.forEach((stack, idx) => {
-          const y = stackTop + idx * (stackHeight + gap);
-          const items = stack.items && stack.items.length ? stack.items : parseManualItems(stack);
-
-          ctx.save();
-          drawRoundedRect(36, y, W - 72, stackHeight, 22);
-          ctx.fillStyle = stack.bg;
-          ctx.fill();
-          ctx.lineWidth = 2;
-          ctx.strokeStyle = "#cbd5e1";
-          ctx.stroke();
-          ctx.clip();
-
-          const badgeW = 240;
-          ctx.fillStyle = stack.color;
-          ctx.fillRect(36, y, badgeW, stackHeight);
-          ctx.fillStyle = "#ffffff";
-          ctx.font = "900 32px system-ui, Arial, sans-serif";
-          ctx.textAlign = "center";
-          ctx.textBaseline = "middle";
-          ctx.fillText(stack.label, 36 + badgeW / 2, y + stackHeight / 2);
-          ctx.textAlign = "left";
-
-          const trackX = 36 + badgeW;
-          const trackW = W - 72 - badgeW;
-          ctx.beginPath();
-          ctx.rect(trackX, y, trackW, stackHeight);
-          ctx.clip();
-
-          ctx.font = "600 34px system-ui, Arial, sans-serif";
-          const itemSpacing = 80;
-          const iconSize = 58;
-          const measured = items.map((it) => ({
-            icon: it.icon,
-            text: it.text,
-            width: iconSize + 18 + ctx.measureText(it.text).width + itemSpacing
-          }));
-          const cycleW = Math.max(1, measured.reduce((acc, m) => acc + m.width, 0));
-
-          if (isPlaying) offsets[idx] += stack.direction * stack.speed * dt;
-          let startX = trackX + (offsets[idx] % cycleW);
-          if (startX > trackX) startX -= cycleW;
-          while (startX + cycleW < trackX) startX += cycleW;
-
-          const repeatsNeeded = Math.max(2, Math.ceil((trackW + cycleW) / cycleW) + 1);
-          let cursorX = startX;
-          for (let r = 0; r < repeatsNeeded; r++) {
-            for (const m of measured) {
-              if (cursorX + m.width >= trackX && cursorX <= trackX + trackW) {
-                const iconY = y + (stackHeight - iconSize) / 2;
-                const cached = getCachedImage(m.icon, stack.fallbackIcon);
-
-                ctx.save();
-                ctx.beginPath();
-                ctx.arc(cursorX + iconSize / 2, iconY + iconSize / 2, iconSize / 2, 0, Math.PI * 2);
-                ctx.clip();
-                if (cached.ready) {
-                  ctx.drawImage(cached.img, cursorX, iconY, iconSize, iconSize);
-                } else {
-                  ctx.fillStyle = stack.color;
-                  ctx.fillRect(cursorX, iconY, iconSize, iconSize);
-                }
-                ctx.restore();
-
-                ctx.fillStyle = "#0f172a";
-                ctx.textBaseline = "middle";
-                ctx.fillText(m.text, cursorX + iconSize + 18, y + stackHeight / 2);
-              }
-              cursorX += m.width;
-            }
-          }
-          ctx.restore();
-        });
-
-        ctx.fillStyle = "#475569";
-        ctx.font = "600 24px system-ui, Arial, sans-serif";
-        ctx.textAlign = "left";
-        ctx.textBaseline = "alphabetic";
-        ctx.fillText("diplomantimes.com  •  Active telemetry only", 44, H - 46);
-      }
-
-      let lastTime = performance.now();
-      function loop(now) {
-        const dt = Math.min(0.05, (now - lastTime) / 1000);
-        lastTime = now;
-        drawFrame(dt);
-        requestAnimationFrame(loop);
-      }
-
-      const brandInput = document.getElementById("brandTitle");
-      brandInput.value = state.brandTitle;
-      brandInput.addEventListener("input", () => { state.brandTitle = brandInput.value; saveState(); });
-
-      const playBtn = document.getElementById("togglePlayBtn");
-      playBtn.addEventListener("click", () => {
-        isPlaying = !isPlaying;
-        playBtn.textContent = isPlaying ? "Pause" : "Play";
+        ctx.fillText(line, x, y + 172);
+        ctx.fillText(line, x + textW, y + 172);
+        ctx.restore();
       });
 
-      async function fetchAllStacks() {
-        statusText.textContent = "Fetching all 5 stacks...";
-        const results = await Promise.allSettled(state.stacks.map((s) => fetchStackSource(s)));
-        const okCount = results.filter((r) => r.status === "fulfilled").length;
-        statusText.textContent = `Updated ${okCount}/5 stacks (fallbacks kept on any failed feed).`;
-      }
+      requestAnimationFrame(drawCanvas);
+    }
 
-      document.getElementById("fetchAllBtn").addEventListener("click", fetchAllStacks);
-
-      const recordBtn = document.getElementById("recordBtn");
-      const stopRecordBtn = document.getElementById("stopRecordBtn");
-
-      recordBtn.addEventListener("click", () => {
-        if (recorder) return;
-        const fps = Number(document.getElementById("recordFps").value) || 30;
-        const durationSec = Math.max(5, Math.min(120, Number(document.getElementById("recordSeconds").value) || 18));
-        const stream = canvas.captureStream(fps);
-        const mimeCandidates = ["video/webm;codecs=vp9", "video/webm;codecs=vp8", "video/webm", "video/mp4"];
-        const mimeType = mimeCandidates.find((m) => MediaRecorder.isTypeSupported(m)) || "";
-
-        recordedChunks = [];
-        recorder = new MediaRecorder(stream, mimeType ? { mimeType } : undefined);
-        recorder.ondataavailable = (e) => { if (e.data && e.data.size > 0) recordedChunks.push(e.data); };
-        recorder.onstop = () => {
-          const ext = (recorder.mimeType || "").includes("mp4") ? "mp4" : "webm";
-          const blob = new Blob(recordedChunks, { type: recorder.mimeType || `video/${ext}` });
-          const url = URL.createObjectURL(blob);
-          const a = document.createElement("a");
-          a.href = url;
-          a.download = `ticker-stack-9x16-${Date.now()}.${ext}`;
-          a.click();
-          setTimeout(() => URL.revokeObjectURL(url), 2000);
-          statusText.textContent = `Downloaded ${a.download}`;
-          recorder = null;
-          recordBtn.disabled = false;
-          stopRecordBtn.disabled = true;
-        };
-
-        recorder.start(250);
-        recordBtn.disabled = true;
-        stopRecordBtn.disabled = false;
-        statusText.textContent = `Recording ${durationSec}s 9:16 video...`;
-        recordTimer = setTimeout(() => {
-          if (recorder && recorder.state !== "inactive") recorder.stop();
-        }, durationSec * 1000);
-      });
-
-      stopRecordBtn.addEventListener("click", () => {
-        clearTimeout(recordTimer);
-        if (recorder && recorder.state !== "inactive") recorder.stop();
-      });
-
-      document.getElementById("exportJsonBtn").addEventListener("click", () => {
-        const slim = {
-          brandTitle: state.brandTitle,
-          stacks: state.stacks.map(({ items, ...rest }) => rest)
-        };
-        const blob = new Blob([JSON.stringify(slim, null, 2)], { type: "application/json" });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement("a");
+    var recorder = null, chunks = [], recTimer = null;
+    var recordBtn = document.getElementById("recordBtn");
+    var stopBtn = document.getElementById("stopBtn");
+    recordBtn.addEventListener("click", function () {
+      if (recorder || typeof MediaRecorder === "undefined") return;
+      var stream = canvas.captureStream(30);
+      chunks = [];
+      recorder = new MediaRecorder(stream);
+      recorder.ondataavailable = function (e) { if (e.data && e.data.size) chunks.push(e.data); };
+      recorder.onstop = function () {
+        var blob = new Blob(chunks, { type: recorder.mimeType || "video/webm" });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
         a.href = url;
-        a.download = "ticker-stack-preset.json";
+        a.download = "diploman-stacked-9x16-" + Date.now() + ".webm";
         a.click();
-        setTimeout(() => URL.revokeObjectURL(url), 1000);
-      });
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+        recorder = null;
+        recordBtn.disabled = false;
+        stopBtn.disabled = true;
+      };
+      recorder.start(250);
+      recordBtn.disabled = true;
+      stopBtn.disabled = false;
+      recTimer = setTimeout(function () { if (recorder && recorder.state !== "inactive") recorder.stop(); }, 18000);
+    });
+    stopBtn.addEventListener("click", function () {
+      clearTimeout(recTimer);
+      if (recorder && recorder.state !== "inactive") recorder.stop();
+    });
 
-      const importFile = document.getElementById("importJsonFile");
-      document.getElementById("importJsonBtn").addEventListener("click", () => importFile.click());
-      importFile.addEventListener("change", async (e) => {
-        const file = e.target.files?.[0];
-        if (!file) return;
-        try {
-          const parsed = JSON.parse(await file.text());
-          if (Array.isArray(parsed.stacks) && parsed.stacks.length === 5) {
-            state.brandTitle = parsed.brandTitle || state.brandTitle;
-            state.stacks = DEFAULT_STACKS.map((def, i) => ({ ...def, ...(parsed.stacks[i] || {}), items: [] }));
-            saveState();
-            renderTabs();
-            renderEditor();
-            await fetchAllStacks();
-            statusText.textContent = "Preset imported.";
-          }
-        } catch {
-          statusText.textContent = "Invalid preset JSON.";
-        }
-        importFile.value = "";
-      });
+    STACK_META.forEach(function (m) { stackSelect.appendChild(new Option(m.label, m.key)); });
+    stackSelect.addEventListener("change", function () {
+      state.activeKey = stackSelect.value;
+      manualArea.value = state.manual[state.activeKey] || "";
+    });
+    document.getElementById("applyBtn").addEventListener("click", function () {
+      state.manual[state.activeKey] = manualArea.value;
+      applyManualStack(state.activeKey);
+    });
+    document.getElementById("reloadBtn").addEventListener("click", syncAll);
+    var toggleBtn = document.getElementById("toggleBtn");
+    toggleBtn.addEventListener("click", function () {
+      state.playing = !state.playing;
+      toggleBtn.textContent = state.playing ? "Pause" : "Play";
+      buildStackRows();
+    });
 
-      state.stacks.forEach((s) => { s.items = parseManualItems(s); });
-      renderTabs();
-      renderEditor();
-      requestAnimationFrame(loop);
-      fetchAllStacks();
-    })();
+    seedDefaults();
+    manualArea.value = state.manual[state.activeKey];
+    buildStackRows();
+    requestAnimationFrame(drawCanvas);
+    syncAll();
+  })();
   </script>
 </body>
 </html>
