@@ -6,12 +6,12 @@
   <title>Diploman Stacked Ticker Studio (9:16 Mobile)</title>
   <style>
     :root {
-      --bg: #070d19;
-      --panel: #0f172a;
-      --panel-2: #1e293b;
-      --border: #334155;
-      --text: #f8fafc;
-      --muted: #94a3b8;
+      --bg: #f4f6f9;
+      --panel: #ffffff;
+      --panel-2: #eef2f7;
+      --border: #d5dde8;
+      --text: #0f172a;
+      --muted: #475569;
       --gov: #15803d;
       --pol: #b91c1c;
       --fut: #1d4ed8;
@@ -25,11 +25,11 @@
       color: var(--text);
     }
     .wrap {
-      max-width: 1400px;
+      max-width: 1280px;
       margin: 0 auto;
-      padding: 14px;
+      padding: 16px;
       display: grid;
-      gap: 12px;
+      gap: 14px;
     }
     .bar {
       display: flex;
@@ -39,9 +39,10 @@
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 10px 12px;
+      padding: 12px 14px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
     }
-    .bar h1 { margin: 0; font-size: 16px; margin-right: auto; }
+    .bar h1 { margin: 0; font-size: 17px; margin-right: auto; }
     button, input, select, textarea {
       font: inherit;
       font-size: 12px;
@@ -49,67 +50,17 @@
       background: var(--panel-2);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 7px 10px;
+      padding: 8px 10px;
     }
     button { cursor: pointer; font-weight: 700; }
-    button.primary { background: #2563eb; border-color: #3b82f6; }
-    button.rec { background: #dc2626; border-color: #ef4444; }
+    button.primary { background: #1d4ed8; border-color: #1d4ed8; color: #ffffff; }
+    button.rec { background: #dc2626; border-color: #dc2626; color: #ffffff; }
     button:disabled { opacity: 0.45; cursor: not-allowed; }
-
-    .stacks { display: grid; gap: 6px; }
-    .stack-row {
-      display: grid;
-      grid-template-columns: 132px 1fr;
-      align-items: stretch;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      overflow: hidden;
-    }
-    .stack-badge {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 11px;
-      font-weight: 900;
-      letter-spacing: 0.7px;
-      padding: 9px 8px;
-      text-transform: uppercase;
-    }
-    .tag-gov { background: var(--gov); }
-    .tag-pol { background: var(--pol); }
-    .tag-fut { background: var(--fut); }
-    .tag-gen { background: var(--gen); }
-
-    .marquee-viewport { overflow: hidden; white-space: nowrap; display: flex; align-items: center; }
-    .marquee-track {
-      display: inline-flex;
-      align-items: center;
-      gap: 28px;
-      padding: 9px 14px;
-      will-change: transform;
-      animation: dtScroll var(--dur, 32s) linear infinite;
-    }
-    .marquee-track.rev { animation-direction: reverse; }
-    .stack-row:hover .marquee-track { animation-play-state: paused; }
-    @keyframes dtScroll {
-      0% { transform: translate3d(0, 0, 0); }
-      100% { transform: translate3d(-50%, 0, 0); }
-    }
-    .ticker-link {
-      color: var(--text);
-      text-decoration: none;
-      font-size: 12px;
-      font-weight: 700;
-      text-transform: uppercase;
-    }
-    .ticker-link:hover { color: #34d399; text-decoration: underline; }
-    .sep { color: #34d399; margin-left: 18px; }
 
     .grid-2 {
       display: grid;
-      grid-template-columns: 1fr 380px;
-      gap: 12px;
+      grid-template-columns: 1fr 410px;
+      gap: 16px;
       align-items: start;
     }
     @media (max-width: 980px) { .grid-2 { grid-template-columns: 1fr; } }
@@ -117,25 +68,33 @@
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 12px;
+      padding: 14px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
     }
-    .editor-grid { display: grid; gap: 8px; }
-    textarea { width: 100%; min-height: 130px; font-family: ui-monospace, Consolas, monospace; }
+    .editor-grid { display: grid; gap: 10px; }
+    textarea {
+      width: 100%;
+      min-height: 160px;
+      background: #ffffff;
+      font-family: ui-monospace, Consolas, monospace;
+      line-height: 1.45;
+    }
     .canvas-box {
       width: 100%;
       aspect-ratio: 9 / 16;
-      background: #070d19;
+      background: #ffffff;
       border-radius: 16px;
       overflow: hidden;
       border: 1px solid var(--border);
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
     }
     canvas { width: 100%; height: 100%; display: block; }
-    .status { font-size: 12px; color: var(--muted); margin-top: 8px; min-height: 18px; }
+    .status { font-size: 12px; color: var(--muted); min-height: 18px; }
     .err-box {
       display: none;
-      background: #450a0a;
-      border: 1px solid #f87171;
-      color: #fecaca;
+      background: #fef2f2;
+      border: 1px solid #ef4444;
+      color: #991b1b;
       padding: 10px 12px;
       border-radius: 8px;
       font-size: 12px;
@@ -149,7 +108,7 @@
 
     <div class="bar">
       <h1>Diploman Stacked Ticker Studio</h1>
-      <input id="blogIdInput" type="text" value="2452807267339252153" aria-label="Blogger Blog ID" style="width:170px;" />
+      <input id="blogIdInput" type="text" value="2452807267339252153" aria-label="Blogger Blog ID" style="width:175px;" />
       <select id="recSecs" aria-label="Duration">
         <option value="12">12s</option>
         <option value="18" selected>18s</option>
@@ -166,13 +125,15 @@
       <button id="stopBtn" type="button" disabled>Stop</button>
     </div>
 
-    <div id="stacksRoot" class="stacks"></div>
-
     <div class="grid-2">
       <div class="panel editor-grid">
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-          <strong style="font-size:13px;">Manual / Fallback Override</strong>
+          <strong style="font-size:13px;">Stack Override</strong>
           <select id="stackSelect"></select>
+          <select id="dirSelect" aria-label="Scroll Direction">
+            <option value="-1">Right \u2190 Left</option>
+            <option value="1">Left \u2192 Right</option>
+          </select>
           <button id="applyBtn" type="button">Apply</button>
         </div>
         <textarea id="manualArea"></textarea>
@@ -193,23 +154,23 @@
 
     var DEFAULT_BLOG_ID = "2452807267339252153";
     var LOCAL_FEED_URL = "./data/social-ticker-feed.json";
-    var STORAGE_KEY = "diploman_stacked_studio_v1";
+    var STORAGE_KEY = "diploman_stacked_studio_light_v1";
     var MAX_FEED_ITEMS = 30;
 
-    // dir: -1 = right-to-left (standard broadcast wire), +1 = left-to-right
+    // Ordered mobile directions: all left-scrolling (-1) by default with distinct speeds
     var STACK_META = [
-      { key: "governance", label: "GOVERNANCE", cls: "tag-gov", color: "#15803d", speed: 92,  dir: -1, fallback: ["Tracking governance across Nigeria 36 states and FCT", "Subnational budget and service delivery telemetry"] },
-      { key: "policing",   label: "POLICING",   cls: "tag-pol", color: "#b91c1c", speed: 104, dir: -1, fallback: ["Active command intelligence and security dispatches", "Filtered to exclude baseline or low-SPS entries"] },
-      { key: "football",   label: "FOOTBALL",   cls: "tag-fut", color: "#1d4ed8", speed: 112, dir: -1, fallback: ["Matchday tallies, standings, and DFT form rankings", "Multi-league fixtures and goalscorer updates"] },
-      { key: "dispatch",   label: "DISPATCH",   cls: "tag-gen", color: "#475569", speed: 84,  dir: -1, fallback: ["Cross-vertical briefs and portal updates", "Diploman Times live wire"] }
+      { key: "governance", label: "GOVERNANCE", color: "#15803d", bg: "#f0fdf4", speed: 92,  dir: -1, fallback: ["Tracking governance across Nigeria 36 states and FCT", "Subnational budget and service delivery telemetry"] },
+      { key: "policing",   label: "POLICING",   color: "#b91c1c", bg: "#fef2f2", speed: 106, dir: -1, fallback: ["Active command intelligence and security dispatches", "Filtered to exclude baseline or low-SPS entries"] },
+      { key: "football",   label: "FOOTBALL",   color: "#1d4ed8", bg: "#eff6ff", speed: 118, dir: -1, fallback: ["Matchday tallies, standings, and DFT form rankings", "Multi-league fixtures and goalscorer updates"] },
+      { key: "dispatch",   label: "DISPATCH",   color: "#475569", bg: "#f8fafc", speed: 84,  dir: -1, fallback: ["Cross-vertical briefs and portal updates", "Diploman Times live wire"] }
     ];
 
     var state = loadSavedState();
 
     var errBox = document.getElementById("errBox");
     var statusText = document.getElementById("statusText");
-    var stacksRoot = document.getElementById("stacksRoot");
     var stackSelect = document.getElementById("stackSelect");
+    var dirSelect = document.getElementById("dirSelect");
     var manualArea = document.getElementById("manualArea");
     var blogIdInput = document.getElementById("blogIdInput");
     var canvas = document.getElementById("stageCanvas");
@@ -230,11 +191,13 @@
     function seedDefaults() {
       var manual = {};
       var items = {};
+      var dirs = {};
       STACK_META.forEach(function (m) {
         manual[m.key] = m.fallback.join("\n");
         items[m.key] = m.fallback.map(function (t) { return { title: t, href: "#" }; });
+        dirs[m.key] = m.dir;
       });
-      return { blogId: DEFAULT_BLOG_ID, playing: true, activeKey: "governance", items: items, manual: manual };
+      return { blogId: DEFAULT_BLOG_ID, playing: true, activeKey: "governance", items: items, manual: manual, dirs: dirs };
     }
 
     function loadSavedState() {
@@ -244,11 +207,10 @@
         if (!raw) return base;
         var parsed = JSON.parse(raw);
         if (parsed.blogId) base.blogId = cleanText(parsed.blogId);
-        if (parsed.manual && typeof parsed.manual === "object") {
-          STACK_META.forEach(function (m) {
-            if (typeof parsed.manual[m.key] === "string") base.manual[m.key] = parsed.manual[m.key];
-          });
-        }
+        STACK_META.forEach(function (m) {
+          if (parsed.manual && typeof parsed.manual[m.key] === "string") base.manual[m.key] = parsed.manual[m.key];
+          if (parsed.dirs && (parsed.dirs[m.key] === 1 || parsed.dirs[m.key] === -1)) base.dirs[m.key] = parsed.dirs[m.key];
+        });
       } catch (err) {}
       return base;
     }
@@ -257,7 +219,8 @@
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify({
           blogId: state.blogId,
-          manual: state.manual
+          manual: state.manual,
+          dirs: state.dirs
         }));
       } catch (err) {}
     }
@@ -280,55 +243,14 @@
       return "dispatch";
     }
 
-    function buildStackRows() {
-      stacksRoot.innerHTML = "";
-      STACK_META.forEach(function (meta) {
-        var row = document.createElement("div");
-        row.className = "stack-row";
-
-        var badge = document.createElement("div");
-        badge.className = "stack-badge " + meta.cls;
-        badge.textContent = meta.label;
-
-        var viewport = document.createElement("div");
-        viewport.className = "marquee-viewport";
-
-        var track = document.createElement("div");
-        track.className = "marquee-track" + (meta.dir > 0 ? " rev" : "");
-
-        var list = (state.items[meta.key] && state.items[meta.key].length) ? state.items[meta.key] : [];
-        var doubled = list.concat(list);
-        doubled.forEach(function (it) {
-          var a = document.createElement("a");
-          a.className = "ticker-link";
-          a.href = it.href || "#";
-          a.target = "_top";
-          a.textContent = it.title;
-          var sep = document.createElement("span");
-          sep.className = "sep";
-          sep.textContent = "\u2022";
-          a.appendChild(sep);
-          track.appendChild(a);
-        });
-
-        var estWidth = Math.max(600, list.length * 340);
-        var dur = Math.max(20, Math.min(180, estWidth / meta.speed));
-        track.style.setProperty("--dur", dur.toFixed(1) + "s");
-        track.style.animationPlayState = state.playing ? "running" : "paused";
-
-        viewport.appendChild(track);
-        row.appendChild(badge);
-        row.appendChild(viewport);
-        stacksRoot.appendChild(row);
-      });
-    }
-
     function applyManualStack(key) {
       var lines = String(state.manual[key] || "").split(/\r?\n/).map(cleanText).filter(Boolean);
-      if (!lines.length) return;
-      state.items[key] = lines.map(function (t) { return { title: t, href: "#" }; });
+      if (lines.length) {
+        state.items[key] = lines.map(function (t) { return { title: t, href: "#" }; });
+      }
+      state.dirs[key] = Number(dirSelect.value) === 1 ? 1 : -1;
       saveState();
-      buildStackRows();
+      statusText.textContent = "Updated " + key.toUpperCase() + " (" + (state.dirs[key] < 0 ? "Right \u2190 Left" : "Left \u2192 Right") + ").";
     }
 
     window.dtStackedStudioCb = function (data) {
@@ -349,8 +271,7 @@
       Object.keys(buckets).forEach(function (k) {
         if (buckets[k].length) state.items[k] = buckets[k].slice(0, 12);
       });
-      buildStackRows();
-      statusText.textContent = "Synced Blogger JSONP (" + entries.length + " entries) • All 4 stacks scrolling left.";
+      statusText.textContent = "Synced Blogger JSONP (" + entries.length + " entries) \u2022 Mobile stacks ready.";
     };
 
     function fetchLocalGitHubJson() {
@@ -371,7 +292,6 @@
               });
             }
           });
-          buildStackRows();
           statusText.textContent = "Loaded GitHub feed fallback (data/social-ticker-feed.json).";
         })
         .catch(function () {});
@@ -408,24 +328,23 @@
       lastTs = now;
       var W = canvas.width, H = canvas.height;
 
-      var grad = ctx.createLinearGradient(0, 0, 0, H);
-      grad.addColorStop(0, "#0b1324");
-      grad.addColorStop(1, "#050912");
-      ctx.fillStyle = grad;
+      // Crisp light 9:16 backdrop
+      ctx.fillStyle = "#f8fafc";
       ctx.fillRect(0, 0, W, H);
 
-      ctx.fillStyle = "#111b33";
+      // Header band
+      ctx.fillStyle = "#ffffff";
       ctx.fillRect(0, 0, W, 212);
-      ctx.fillStyle = "#ef4444";
+      ctx.fillStyle = "#dc2626";
       ctx.fillRect(0, 206, W, 6);
 
-      ctx.fillStyle = "#f8fafc";
+      ctx.fillStyle = "#0f172a";
       ctx.font = "900 54px system-ui, Arial, sans-serif";
       ctx.textBaseline = "alphabetic";
       ctx.fillText("DIPLOMAN WIRE", 52, 98);
 
       var utcStamp = new Date().toISOString().replace("T", " ").slice(0, 16) + " UTC";
-      ctx.fillStyle = "#94a3b8";
+      ctx.fillStyle = "#475569";
       ctx.font = "700 28px system-ui, Arial, sans-serif";
       ctx.fillText("4-STACK MOBILE TELEMETRY  \u2022  " + utcStamp, 52, 156);
 
@@ -437,13 +356,14 @@
 
       STACK_META.forEach(function (meta, idx) {
         var y = bandTop + idx * (bandH + bandGap);
+        var dir = state.dirs[meta.key] === 1 ? 1 : -1;
 
         ctx.save();
         roundRectPath(padX, y, W - padX * 2, bandH, 24);
-        ctx.fillStyle = "#0f172a";
+        ctx.fillStyle = meta.bg;
         ctx.fill();
         ctx.lineWidth = 3;
-        ctx.strokeStyle = "#243249";
+        ctx.strokeStyle = "#cbd5e1";
         ctx.stroke();
         ctx.clip();
 
@@ -469,13 +389,13 @@
         var span = Math.max(500, ctx.measureText(line).width + sepW);
 
         if (state.playing) {
-          offsets[idx] += meta.dir * meta.speed * 1.65 * dt;
+          offsets[idx] += dir * meta.speed * 1.65 * dt;
         }
 
         var mod = positiveMod(offsets[idx], span);
         var baseX = trackX - mod;
 
-        ctx.fillStyle = "#f8fafc";
+        ctx.fillStyle = "#0f172a";
         ctx.textBaseline = "middle";
         for (var k = -1; k <= Math.ceil(trackW / span) + 1; k++) {
           ctx.fillText(line, baseX + k * span, y + bandH / 2);
@@ -484,7 +404,7 @@
         ctx.restore();
       });
 
-      ctx.fillStyle = "#64748b";
+      ctx.fillStyle = "#475569";
       ctx.font = "700 28px system-ui, Arial, sans-serif";
       ctx.textBaseline = "alphabetic";
       ctx.fillText("diplomantimes.com  \u2022  9:16 Mobile Wire", 52, H - 48);
@@ -535,11 +455,13 @@
 
     STACK_META.forEach(function (m) { stackSelect.appendChild(new Option(m.label, m.key)); });
     stackSelect.value = state.activeKey;
+    dirSelect.value = String(state.dirs[state.activeKey] || -1);
     blogIdInput.value = state.blogId;
 
     stackSelect.addEventListener("change", function () {
       state.activeKey = stackSelect.value;
       manualArea.value = state.manual[state.activeKey] || "";
+      dirSelect.value = String(state.dirs[state.activeKey] || -1);
     });
     document.getElementById("applyBtn").addEventListener("click", function () {
       state.manual[state.activeKey] = manualArea.value;
@@ -550,11 +472,9 @@
     toggleBtn.addEventListener("click", function () {
       state.playing = !state.playing;
       toggleBtn.textContent = state.playing ? "Pause" : "Play";
-      buildStackRows();
     });
 
     manualArea.value = state.manual[state.activeKey] || "";
-    buildStackRows();
     requestAnimationFrame(drawCanvas);
     syncAll();
   })();
