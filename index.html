@@ -21,7 +21,7 @@
       color: var(--text);
     }
     .wrap {
-      max-width: 1360px;
+      max-width: 1380px;
       margin: 0 auto;
       padding: 16px;
       display: grid;
@@ -75,6 +75,7 @@
     label { display: grid; gap: 4px; font-size: 11px; color: var(--muted); font-weight: 700; }
     textarea { width: 100%; min-height: 98px; background: #fff; font-family: ui-monospace, Consolas, monospace; }
     input[type="color"] { padding: 2px; height: 34px; width: 100%; }
+    input[type="range"] { padding: 0; height: 34px; }
     input[type="file"] { display: none; }
 
     .canvas-box {
@@ -111,7 +112,15 @@
         <option value="SOCIO MEMO">SOCIO MEMO</option>
         <option value="OVO OMOGO">OVO OMOGO</option>
       </select>
-      <input id="blogIdInput" type="text" value="2452807267339252153" style="width:165px;" aria-label="Blogger ID" />
+      <label style="display:flex;align-items:center;gap:5px;margin:0;">
+        Header/Footer BG
+        <input id="chromeBgInput" type="color" value="#dc2626" style="width:44px;height:32px;" />
+      </label>
+      <label style="display:flex;align-items:center;gap:5px;margin:0;">
+        Trim Line
+        <input id="chromeTrimInput" type="color" value="#ef4444" style="width:44px;height:32px;" />
+      </label>
+      <input id="blogIdInput" type="text" value="2452807267339252153" style="width:155px;" aria-label="Blogger ID" />
       <select id="modeSelect" aria-label="Feed Mode">
         <option value="auto" selected>Auto (Blogger / JSON)</option>
         <option value="manual">Manual Override</option>
@@ -171,6 +180,20 @@
           </label>
         </div>
 
+        <div class="row-3" style="align-items:end;">
+          <label>Music / Sound Track
+            <button id="uploadAudioBtn" type="button">Load Audio (Loops)</button>
+            <input id="audioFileInput" type="file" accept="audio/*" />
+          </label>
+          <label>Volume
+            <input id="audioVolInput" type="range" min="0" max="1" step="0.02" value="0.65" />
+          </label>
+          <div style="display:flex;gap:6px;">
+            <button id="audioPreviewBtn" type="button" style="flex:1;">Preview</button>
+            <button id="audioMuteBtn" type="button">Mute</button>
+          </div>
+        </div>
+
         <label>Headline (fits cleanly across 3–4 lines)
           <input id="headlineInput" type="text" />
         </label>
@@ -210,7 +233,7 @@
 
     var DEFAULT_BLOG_ID = "2452807267339252153";
     var LOCAL_FEED_URL = "./data/social-ticker-feed.json";
-    var STORAGE_KEY = "diploman_news_card_studio_v4";
+    var STORAGE_KEY = "diploman_news_card_studio_v5";
     var BRANDS = ["DIPLOMAN TIMES", "SOCIO MEMO", "OVO OMOGO"];
 
     var CARDS = [
@@ -246,13 +269,24 @@
 
     function clean(v) { return String(v || "").replace(/\s+/g, " ").trim(); }
 
+    function shiftHex(hex, amt) {
+      var h = String(hex || "#dc2626").replace("#", "");
+      if (h.length !== 6) return "#991b1b";
+      var c = function (i) { return Math.max(0, Math.min(255, parseInt(h.slice(i, i + 2), 16) + amt)); };
+      return "#" + [c(0), c(2), c(4)].map(function (n) { return n.toString(16).padStart(2, "0"); }).join("");
+    }
+
     function loadState() {
       var fallback = {
         brand: "DIPLOMAN TIMES",
+        chromeBg: "#dc2626",
+        chromeTrim: "#ef4444",
         blogId: DEFAULT_BLOG_ID,
         mode: "auto",
         autoDuration: true,
         manualDuration: 30,
+        audioVolume: 0.65,
+        audioMuted: false,
         cards: CARDS.map(function (c) { return Object.assign({}, c); })
       };
       try {
@@ -260,10 +294,14 @@
         if (!raw) return fallback;
         var p = JSON.parse(raw);
         if (BRANDS.indexOf(p.brand) !== -1) fallback.brand = p.brand;
+        if (p.chromeBg) fallback.chromeBg = p.chromeBg;
+        if (p.chromeTrim) fallback.chromeTrim = p.chromeTrim;
         fallback.blogId = clean(p.blogId) || DEFAULT_BLOG_ID;
         fallback.mode = p.mode === "manual" ? "manual" : "auto";
         fallback.autoDuration = p.autoDuration !== false;
         fallback.manualDuration = Math.max(8, Math.min(600, Number(p.manualDuration) || 30));
+        if (typeof p.audioVolume === "number") fallback.audioVolume = Math.max(0, Math.min(1, p.audioVolume));
+        fallback.audioMuted = !!p.audioMuted;
         if (Array.isArray(p.cards) && p.cards.length === 4) {
           fallback.cards = CARDS.map(function (def, i) { return Object.assign({}, def, p.cards[i] || {}); });
         }
@@ -273,6 +311,58 @@
 
     function saveState() {
       try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    // --- Looping / Dynamic Audio Channel (Web Audio API + MediaStream mix) ---
+    var audioCtx = null;
+    var audioBuffer = null;
+    var activeSource = null;
+    var monitorGain = null;
+    var recordGain = null;
+    var recordDest = null;
+
+    function ensureAudioCtx() {
+      var Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return null;
+      if (!audioCtx) {
+        audioCtx = new Ctx();
+        monitorGain = audioCtx.createGain();
+        recordGain = audioCtx.createGain();
+        recordDest = audioCtx.createMediaStreamDestination();
+        monitorGain.connect(audioCtx.destination);
+        recordGain.connect(recordDest);
+        applyAudioGain();
+      }
+      if (audioCtx.state === "suspended") audioCtx.resume().catch(function () {});
+      return audioCtx;
+    }
+
+    function applyAudioGain() {
+      var vol = state.audioMuted ? 0 : state.audioVolume;
+      if (monitorGain) monitorGain.gain.value = vol;
+      if (recordGain) recordGain.gain.value = vol;
+    }
+
+    function stopAudioSource() {
+      if (activeSource) {
+        try { activeSource.stop(); } catch (e) {}
+        try { activeSource.disconnect(); } catch (e) {}
+        activeSource = null;
+      }
+    }
+
+    function startLoopingAudio(forRecording) {
+      if (!audioBuffer) return;
+      var ctxAudio = ensureAudioCtx();
+      if (!ctxAudio) return;
+      stopAudioSource();
+      var src = ctxAudio.createBufferSource();
+      src.buffer = audioBuffer;
+      src.loop = true;
+      src.connect(monitorGain);
+      if (forRecording && recordGain) src.connect(recordGain);
+      src.start(0);
+      activeSource = src;
     }
 
     function measureCardTravelSec(card, idx) {
@@ -374,29 +464,35 @@
       ctx.fillStyle = bgGrad;
       ctx.fillRect(0, 0, W, H);
 
-      // Dark red masthead (high contrast on dark mobile screens)
+      // Brighter red masthead (customizable)
+      var baseChrome = state.chromeBg || "#dc2626";
       var hdrGrad = ctx.createLinearGradient(0, 0, W, 156);
-      hdrGrad.addColorStop(0, "#5c0b0e");
-      hdrGrad.addColorStop(1, "#3b070a");
+      hdrGrad.addColorStop(0, baseChrome);
+      hdrGrad.addColorStop(1, shiftHex(baseChrome, -42));
       ctx.fillStyle = hdrGrad;
       ctx.fillRect(0, 0, W, 156);
-      ctx.fillStyle = "#ef4444";
+      ctx.fillStyle = state.chromeTrim || "#ef4444";
       ctx.fillRect(0, 150, W, 6);
 
+      // Green live pulse dot
       var pulse = 0.65 + 0.35 * Math.sin(now / 260);
+      ctx.save();
+      ctx.shadowColor = "#22c55e";
+      ctx.shadowBlur = 14;
       ctx.beginPath();
-      ctx.arc(62, 72, 11, 0, Math.PI * 2);
-      ctx.fillStyle = "rgba(254,202,202," + pulse.toFixed(2) + ")";
+      ctx.arc(62, 72, 12, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(34, 197, 94, " + pulse.toFixed(2) + ")";
       ctx.fill();
+      ctx.restore();
 
       ctx.fillStyle = "#ffffff";
       ctx.font = "900 46px system-ui, Arial, sans-serif";
       ctx.textBaseline = "alphabetic";
-      ctx.fillText(state.brand, 88, 86);
+      ctx.fillText(state.brand, 90, 86);
 
-      ctx.fillStyle = "#fecaca";
+      ctx.fillStyle = "#fef2f2";
       ctx.font = "800 22px system-ui, Arial, sans-serif";
-      ctx.fillText("NEWS BROADCAST", 88, 126);
+      ctx.fillText("NEWS BROADCAST", 90, 126);
 
       var cardTop = 182;
       var cardH = 398;
@@ -545,13 +641,13 @@
         ctx.restore();
       });
 
-      // Dark red footer (high contrast on dark mobile screens)
+      // Brighter red footer (customizable)
       var ftrGrad = ctx.createLinearGradient(0, H - 72, W, H);
-      ftrGrad.addColorStop(0, "#3b070a");
-      ftrGrad.addColorStop(1, "#5c0b0e");
+      ftrGrad.addColorStop(0, shiftHex(baseChrome, -42));
+      ftrGrad.addColorStop(1, baseChrome);
       ctx.fillStyle = ftrGrad;
       ctx.fillRect(0, H - 72, W, 72);
-      ctx.fillStyle = "#ef4444";
+      ctx.fillStyle = state.chromeTrim || "#ef4444";
       ctx.fillRect(0, H - 72, W, 4);
       ctx.fillStyle = "#ffffff";
       ctx.font = "800 24px system-ui, Arial, sans-serif";
@@ -560,7 +656,6 @@
       ctx.fillText("NEWS BROADCAST", W / 2, H - 35);
       ctx.textAlign = "left";
 
-      // Finish recording only after ALL four tickers have exited out of sight
       if (recorder && recorder.state === "recording") {
         var allExited = !loopMode && cardDone.every(Boolean);
         var elapsedSec = (now - recStartedAt) / 1000;
@@ -654,8 +749,8 @@
         "video/mp4;codecs=avc1.42E01E,mp4a.40.2",
         "video/mp4;codecs=h264",
         "video/mp4",
-        "video/webm;codecs=vp9",
-        "video/webm;codecs=vp8",
+        "video/webm;codecs=vp9,opus",
+        "video/webm;codecs=vp8,opus",
         "video/webm"
       ];
       for (var i = 0; i < candidates.length; i++) {
@@ -677,10 +772,20 @@
       var mimeType = pickMp4OrFallbackMime();
       var stream = canvas.captureStream(fps);
 
+      if (audioBuffer) {
+        startLoopingAudio(true);
+        if (recordDest && recordDest.stream) {
+          recordDest.stream.getAudioTracks().forEach(function (track) {
+            stream.addTrack(track);
+          });
+        }
+      }
+
       chunks = [];
       recorder = new MediaRecorder(stream, mimeType ? { mimeType: mimeType, videoBitsPerSecond: 6500000 } : undefined);
       recorder.ondataavailable = function (e) { if (e.data && e.data.size) chunks.push(e.data); };
       recorder.onstop = function () {
+        stopAudioSource();
         var resolvedMime = recorder.mimeType || mimeType || "video/webm";
         var isMp4 = resolvedMime.indexOf("mp4") !== -1;
         var ext = isMp4 ? "mp4" : "webm";
@@ -691,7 +796,7 @@
         a.download = "news-broadcast-9x16-" + Date.now() + "." + ext;
         a.click();
         setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
-        statusText.textContent = "Exported " + a.download + (isMp4 ? "" : " (WebM fallback)");
+        statusText.textContent = "Exported " + a.download + (audioBuffer ? " (with looping audio)" : "") + (isMp4 ? "" : " (WebM fallback)");
         recorder = null;
         recordBtn.disabled = false;
         stopBtn.disabled = true;
@@ -709,6 +814,8 @@
     stopBtn.addEventListener("click", stopRecording);
 
     var brandSwitch = document.getElementById("brandSwitch");
+    var chromeBgInput = document.getElementById("chromeBgInput");
+    var chromeTrimInput = document.getElementById("chromeTrimInput");
     var cardSelect = document.getElementById("cardSelect");
     var labelInput = document.getElementById("labelInput");
     var dirSelect = document.getElementById("dirSelect");
@@ -726,6 +833,11 @@
     var autoDurCheck = document.getElementById("autoDurCheck");
     var manualDurInput = document.getElementById("manualDurInput");
     var modeSelect = document.getElementById("modeSelect");
+    var uploadAudioBtn = document.getElementById("uploadAudioBtn");
+    var audioFileInput = document.getElementById("audioFileInput");
+    var audioVolInput = document.getElementById("audioVolInput");
+    var audioPreviewBtn = document.getElementById("audioPreviewBtn");
+    var audioMuteBtn = document.getElementById("audioMuteBtn");
 
     function loadForm(idx) {
       var c = state.cards[idx];
@@ -744,19 +856,69 @@
 
     state.cards.forEach(function (c, i) { cardSelect.appendChild(new Option("Card " + (i + 1) + " (" + c.label + ")", String(i))); });
     brandSwitch.value = state.brand;
+    chromeBgInput.value = state.chromeBg;
+    chromeTrimInput.value = state.chromeTrim;
     document.getElementById("blogIdInput").value = state.blogId;
     modeSelect.value = state.mode;
     loopCheck.checked = loopMode;
     autoDurCheck.checked = state.autoDuration;
     manualDurInput.value = String(state.manualDuration);
+    audioVolInput.value = String(state.audioVolume);
+    audioMuteBtn.textContent = state.audioMuted ? "Unmute" : "Mute";
     loadForm(0);
 
     brandSwitch.addEventListener("change", function () { state.brand = brandSwitch.value; saveState(); });
+    chromeBgInput.addEventListener("input", function () { state.chromeBg = chromeBgInput.value; saveState(); });
+    chromeTrimInput.addEventListener("input", function () { state.chromeTrim = chromeTrimInput.value; saveState(); });
     cardSelect.addEventListener("change", function () { activeIdx = Number(cardSelect.value) || 0; loadForm(activeIdx); });
     modeSelect.addEventListener("change", function () { state.mode = modeSelect.value; saveState(); syncFeeds(); });
     loopCheck.addEventListener("change", function () { loopMode = loopCheck.checked; resetScrollPositions(); });
     autoDurCheck.addEventListener("change", function () { state.autoDuration = autoDurCheck.checked; saveState(); });
     manualDurInput.addEventListener("change", function () { state.manualDuration = Math.max(8, Math.min(600, Number(manualDurInput.value) || 30)); saveState(); });
+
+    uploadAudioBtn.addEventListener("click", function () { audioFileInput.click(); });
+    audioFileInput.addEventListener("change", function (e) {
+      var file = e.target.files && e.target.files[0];
+      if (!file) return;
+      var ctxAudio = ensureAudioCtx();
+      if (!ctxAudio) return;
+      file.arrayBuffer().then(function (buf) {
+        return ctxAudio.decodeAudioData(buf);
+      }).then(function (decoded) {
+        audioBuffer = decoded;
+        statusText.textContent = "Loaded audio track: " + file.name + " (" + decoded.duration.toFixed(1) + "s, seamless loop enabled).";
+      }).catch(function () {
+        showErr("Could not decode audio file.");
+      });
+      audioFileInput.value = "";
+    });
+
+    audioVolInput.addEventListener("input", function () {
+      state.audioVolume = Number(audioVolInput.value) || 0;
+      applyAudioGain();
+      saveState();
+    });
+
+    audioMuteBtn.addEventListener("click", function () {
+      state.audioMuted = !state.audioMuted;
+      audioMuteBtn.textContent = state.audioMuted ? "Unmute" : "Mute";
+      applyAudioGain();
+      saveState();
+    });
+
+    audioPreviewBtn.addEventListener("click", function () {
+      if (!audioBuffer) {
+        statusText.textContent = "Load an audio file first to preview.";
+        return;
+      }
+      if (activeSource) {
+        stopAudioSource();
+        audioPreviewBtn.textContent = "Preview";
+      } else {
+        startLoopingAudio(false);
+        audioPreviewBtn.textContent = "Stop Audio";
+      }
+    });
 
     uploadImgBtn.addEventListener("click", function () { imgFileInput.click(); });
     imgFileInput.addEventListener("change", function (e) {
