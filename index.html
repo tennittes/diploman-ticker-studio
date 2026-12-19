@@ -188,9 +188,9 @@
           </label>
           <label style="display:flex;align-items:center;gap:6px;margin:0;">
             <input id="autoDurCheck" type="checkbox" checked />
-            Auto duration from longest body
+            Auto duration until last ticker exits
           </label>
-          <input id="manualDurInput" type="number" min="8" max="180" value="25" style="width:76px;" title="Fallback seconds" />
+          <input id="manualDurInput" type="number" min="8" max="600" value="30" style="width:76px;" title="Fallback seconds" />
         </div>
 
         <div id="statusText" class="status">Ready.</div>
@@ -210,7 +210,7 @@
 
     var DEFAULT_BLOG_ID = "2452807267339252153";
     var LOCAL_FEED_URL = "./data/social-ticker-feed.json";
-    var STORAGE_KEY = "diploman_news_card_studio_v3";
+    var STORAGE_KEY = "diploman_news_card_studio_v4";
     var BRANDS = ["DIPLOMAN TIMES", "SOCIO MEMO", "OVO OMOGO"];
 
     var CARDS = [
@@ -226,13 +226,13 @@
     var loopMode = false;
     var imgCache = new Map();
 
-    // Continuous cursor per card (in px traveled from start)
     var progressPx = [0, 0, 0, 0];
+    var cardDone = [false, false, false, false];
     var trackMetrics = [
-      { text: "", width: 0, trackW: 1, initialized: false },
-      { text: "", width: 0, trackW: 1, initialized: false },
-      { text: "", width: 0, trackW: 1, initialized: false },
-      { text: "", width: 0, trackW: 1, initialized: false }
+      { text: "", width: 0, trackW: 1, totalTravel: 1, initialized: false },
+      { text: "", width: 0, trackW: 1, totalTravel: 1, initialized: false },
+      { text: "", width: 0, trackW: 1, totalTravel: 1, initialized: false },
+      { text: "", width: 0, trackW: 1, totalTravel: 1, initialized: false }
     ];
 
     var canvas = document.getElementById("stageCanvas");
@@ -252,7 +252,7 @@
         blogId: DEFAULT_BLOG_ID,
         mode: "auto",
         autoDuration: true,
-        manualDuration: 25,
+        manualDuration: 30,
         cards: CARDS.map(function (c) { return Object.assign({}, c); })
       };
       try {
@@ -263,7 +263,7 @@
         fallback.blogId = clean(p.blogId) || DEFAULT_BLOG_ID;
         fallback.mode = p.mode === "manual" ? "manual" : "auto";
         fallback.autoDuration = p.autoDuration !== false;
-        fallback.manualDuration = Math.max(8, Math.min(180, Number(p.manualDuration) || 25));
+        fallback.manualDuration = Math.max(8, Math.min(600, Number(p.manualDuration) || 30));
         if (Array.isArray(p.cards) && p.cards.length === 4) {
           fallback.cards = CARDS.map(function (def, i) { return Object.assign({}, def, p.cards[i] || {}); });
         }
@@ -275,29 +275,35 @@
       try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
     }
 
-    function getLongestBodyInfo() {
-      var maxLen = 0;
-      var slowestRate = 95;
-      state.cards.forEach(function (c) {
-        var body = clean(c.body || c.headline);
-        if (body.length > maxLen) {
-          maxLen = body.length;
-          slowestRate = Math.max(25, Number(c.speed) || 95);
-        }
-      });
-      return { maxLen: maxLen, slowestRate: slowestRate };
+    function measureCardTravelSec(card, idx) {
+      var stripH = 82;
+      var maxTickerFont = Math.floor(stripH * 0.62);
+      var tSize = Math.max(20, Math.min(maxTickerFont, Number(card.tickerSize) || 28));
+      var bodyText = clean(card.body) || card.headline;
+      var clipW = (canvas.width - 68) - 28;
+      ctx.save();
+      ctx.font = "700 " + tSize + "px system-ui, Arial, sans-serif";
+      var textWpx = ctx.measureText(bodyText).width;
+      ctx.restore();
+      var totalTravel = clipW + textWpx + 36;
+      var speed = Math.max(25, Math.min(320, Number(card.speed) || 95));
+      if (trackMetrics[idx]) trackMetrics[idx].totalTravel = totalTravel;
+      return totalTravel / speed;
     }
 
-    function computeDynamicDurationSec() {
-      if (!state.autoDuration) return Math.max(8, Math.min(180, Number(state.manualDuration) || 25));
-      var info = getLongestBodyInfo();
-      var approxPx = 980 + info.maxLen * 15;
-      var rawSec = approxPx / Math.max(40, info.slowestRate) + 2;
-      return Math.max(10, Math.min(180, Math.ceil(rawSec)));
+    function computeExactFinishDurationSec() {
+      if (!state.autoDuration) return Math.max(8, Math.min(600, Number(state.manualDuration) || 30));
+      var maxSec = 10;
+      state.cards.forEach(function (card, idx) {
+        var sec = measureCardTravelSec(card, idx);
+        if (sec > maxSec) maxSec = sec;
+      });
+      return Math.ceil(maxSec + 1.5);
     }
 
     function resetScrollPositions() {
       progressPx = [0, 0, 0, 0];
+      cardDone = [false, false, false, false];
       trackMetrics.forEach(function (m) { m.initialized = false; });
     }
 
@@ -345,6 +351,16 @@
       return (r * 0.299 + g * 0.587 + b * 0.114) > 155;
     }
 
+    var recorder = null, chunks = [], recTimer = null, recStartedAt = 0;
+    var recordBtn = document.getElementById("recordBtn");
+    var stopBtn = document.getElementById("stopBtn");
+
+    function stopRecording() {
+      clearTimeout(recTimer);
+      recTimer = null;
+      if (recorder && recorder.state !== "inactive") recorder.stop();
+    }
+
     var lastTs = performance.now();
     function draw(now) {
       var dt = Math.min(0.05, Math.max(0, (now - lastTs) / 1000));
@@ -358,20 +374,19 @@
       ctx.fillStyle = bgGrad;
       ctx.fillRect(0, 0, W, H);
 
-      // Masthead (clean subheader without AUTO 75s)
-      ctx.fillStyle = "#0f172a";
+      // Dark red masthead (high contrast on dark mobile screens)
+      var hdrGrad = ctx.createLinearGradient(0, 0, W, 156);
+      hdrGrad.addColorStop(0, "#5c0b0e");
+      hdrGrad.addColorStop(1, "#3b070a");
+      ctx.fillStyle = hdrGrad;
       ctx.fillRect(0, 0, W, 156);
-      var barGrad = ctx.createLinearGradient(0, 150, W, 156);
-      barGrad.addColorStop(0, "#dc2626");
-      barGrad.addColorStop(0.5, "#f59e0b");
-      barGrad.addColorStop(1, "#2563eb");
-      ctx.fillStyle = barGrad;
+      ctx.fillStyle = "#ef4444";
       ctx.fillRect(0, 150, W, 6);
 
-      var pulse = 0.55 + 0.45 * Math.sin(now / 260);
+      var pulse = 0.65 + 0.35 * Math.sin(now / 260);
       ctx.beginPath();
       ctx.arc(62, 72, 11, 0, Math.PI * 2);
-      ctx.fillStyle = "rgba(239,68,68," + pulse.toFixed(2) + ")";
+      ctx.fillStyle = "rgba(254,202,202," + pulse.toFixed(2) + ")";
       ctx.fill();
 
       ctx.fillStyle = "#ffffff";
@@ -379,7 +394,7 @@
       ctx.textBaseline = "alphabetic";
       ctx.fillText(state.brand, 88, 86);
 
-      ctx.fillStyle = "#cbd5e1";
+      ctx.fillStyle = "#fecaca";
       ctx.font = "800 22px system-ui, Arial, sans-serif";
       ctx.fillText("NEWS BROADCAST", 88, 126);
 
@@ -465,7 +480,6 @@
           if (ly + lineStep <= y + topH) ctx.fillText(ln, textX, ly);
         });
 
-        // Ticker strip
         var stripY = y + topH;
         ctx.fillStyle = card.tickerBg || "#0f172a";
         ctx.fillRect(pad, stripY, cardW, stripH);
@@ -481,7 +495,7 @@
         ctx.font = "700 " + tSize + "px system-ui, Arial, sans-serif";
         var textWpx = ctx.measureText(bodyText).width;
         var span = textWpx + 140;
-        var totalTravel = clipW + textWpx;
+        var totalTravel = clipW + textWpx + 36;
         var speed = Math.max(25, Math.min(320, Number(card.speed) || 95));
 
         var m = trackMetrics[idx];
@@ -489,16 +503,19 @@
           m.text = bodyText;
           m.width = textWpx;
           m.trackW = clipW;
+          m.totalTravel = totalTravel;
           m.initialized = true;
           progressPx[idx] = 0;
+          cardDone[idx] = false;
         }
 
         if (playing) {
           progressPx[idx] += speed * dt;
           if (loopMode) {
             if (progressPx[idx] >= span) progressPx[idx] -= span;
-          } else if (progressPx[idx] > totalTravel) {
+          } else if (progressPx[idx] >= totalTravel) {
             progressPx[idx] = totalTravel;
+            cardDone[idx] = true;
           }
         }
 
@@ -528,15 +545,30 @@
         ctx.restore();
       });
 
-      // Footer: only NEWS BROADCAST
-      ctx.fillStyle = "#0f172a";
+      // Dark red footer (high contrast on dark mobile screens)
+      var ftrGrad = ctx.createLinearGradient(0, H - 72, W, H);
+      ftrGrad.addColorStop(0, "#3b070a");
+      ftrGrad.addColorStop(1, "#5c0b0e");
+      ctx.fillStyle = ftrGrad;
       ctx.fillRect(0, H - 72, W, 72);
-      ctx.fillStyle = "#f8fafc";
+      ctx.fillStyle = "#ef4444";
+      ctx.fillRect(0, H - 72, W, 4);
+      ctx.fillStyle = "#ffffff";
       ctx.font = "800 24px system-ui, Arial, sans-serif";
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
-      ctx.fillText("NEWS BROADCAST", W / 2, H - 36);
+      ctx.fillText("NEWS BROADCAST", W / 2, H - 35);
       ctx.textAlign = "left";
+
+      // Finish recording only after ALL four tickers have exited out of sight
+      if (recorder && recorder.state === "recording") {
+        var allExited = !loopMode && cardDone.every(Boolean);
+        var elapsedSec = (now - recStartedAt) / 1000;
+        var capSec = state.autoDuration ? Math.max(computeExactFinishDurationSec() + 25, 240) : Math.max(8, Number(state.manualDuration) || 30);
+        if (allExited || elapsedSec >= capSec) {
+          stopRecording();
+        }
+      }
 
       requestAnimationFrame(draw);
     }
@@ -578,14 +610,14 @@
       });
       resetScrollPositions();
       loadForm(activeIdx);
-      statusText.textContent = "Synced Blogger feed \u2022 Export duration: " + computeDynamicDurationSec() + "s.";
+      statusText.textContent = "Synced Blogger feed \u2022 Est. exit: " + computeExactFinishDurationSec() + "s.";
     };
 
     function syncFeeds() {
       state.blogId = clean(document.getElementById("blogIdInput").value) || DEFAULT_BLOG_ID;
       saveState();
       if (state.mode === "manual") {
-        statusText.textContent = "Manual mode active \u2022 Export duration: " + computeDynamicDurationSec() + "s.";
+        statusText.textContent = "Manual mode active \u2022 Est. exit: " + computeExactFinishDurationSec() + "s.";
         return;
       }
       var old = document.getElementById("dtCardJsonp");
@@ -616,10 +648,6 @@
       document.body.appendChild(s);
     }
 
-    var recorder = null, chunks = [], recTimer = null;
-    var recordBtn = document.getElementById("recordBtn");
-    var stopBtn = document.getElementById("stopBtn");
-
     function pickMp4OrFallbackMime() {
       if (typeof MediaRecorder === "undefined") return "";
       var candidates = [
@@ -638,12 +666,14 @@
 
     recordBtn.addEventListener("click", function () {
       if (recorder || typeof MediaRecorder === "undefined") return;
+      loopMode = false;
+      loopCheck.checked = false;
       resetScrollPositions();
       playing = true;
       toggleBtn.textContent = "Pause";
 
       var fps = Number(document.getElementById("recFps").value) || 30;
-      var durSec = computeDynamicDurationSec();
+      var estSec = computeExactFinishDurationSec();
       var mimeType = pickMp4OrFallbackMime();
       var stream = canvas.captureStream(fps);
 
@@ -666,17 +696,17 @@
         recordBtn.disabled = false;
         stopBtn.disabled = true;
       };
+      recStartedAt = performance.now();
       recorder.start(250);
       recordBtn.disabled = true;
       stopBtn.disabled = false;
-      statusText.textContent = "Recording " + durSec + "s (scrolls to end) @ " + fps + "fps...";
-      recTimer = setTimeout(function () { if (recorder && recorder.state !== "inactive") recorder.stop(); }, durSec * 1000);
+      statusText.textContent = "Recording until all 4 tickers exit (~" + estSec + "s) @ " + fps + "fps...";
+      if (!state.autoDuration) {
+        recTimer = setTimeout(stopRecording, Math.max(8, Number(state.manualDuration) || 30) * 1000);
+      }
     });
 
-    stopBtn.addEventListener("click", function () {
-      clearTimeout(recTimer);
-      if (recorder && recorder.state !== "inactive") recorder.stop();
-    });
+    stopBtn.addEventListener("click", stopRecording);
 
     var brandSwitch = document.getElementById("brandSwitch");
     var cardSelect = document.getElementById("cardSelect");
@@ -726,7 +756,7 @@
     modeSelect.addEventListener("change", function () { state.mode = modeSelect.value; saveState(); syncFeeds(); });
     loopCheck.addEventListener("change", function () { loopMode = loopCheck.checked; resetScrollPositions(); });
     autoDurCheck.addEventListener("change", function () { state.autoDuration = autoDurCheck.checked; saveState(); });
-    manualDurInput.addEventListener("change", function () { state.manualDuration = Math.max(8, Math.min(180, Number(manualDurInput.value) || 25)); saveState(); });
+    manualDurInput.addEventListener("change", function () { state.manualDuration = Math.max(8, Math.min(600, Number(manualDurInput.value) || 30)); saveState(); });
 
     uploadImgBtn.addEventListener("click", function () { imgFileInput.click(); });
     imgFileInput.addEventListener("change", function (e) {
@@ -760,7 +790,7 @@
       cardSelect.options[activeIdx].text = "Card " + (activeIdx + 1) + " (" + c.label + ")";
       resetScrollPositions();
       saveState();
-      statusText.textContent = "Saved Card " + (activeIdx + 1) + " \u2022 Export duration: " + computeDynamicDurationSec() + "s.";
+      statusText.textContent = "Saved Card " + (activeIdx + 1) + " \u2022 Est. exit: " + computeExactFinishDurationSec() + "s.";
     });
 
     document.getElementById("resetScrollBtn").addEventListener("click", function () {
