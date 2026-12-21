@@ -1,30 +1,36 @@
 {
-  "updatedAt": "2026-12-21T14:07:41.999Z",
+  "updatedAt": "2026-12-21T22:22:07.876Z",
   "stacks": {
     "global": [
       {
-        "text": "China threatens 'measures' against US laws to restrict AI chip exports",
-        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-        "date": "Mon, 21 Dec 2026 13:12:53 GMT"
+        "text": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+        "date": "Mon, 21 Dec 2026 21:43:20 GMT"
       },
       {
-        "text": "Four Seasons singer Frankie Valli dies aged 92",
-        "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
-        "date": "Mon, 21 Dec 2026 13:26:08 GMT"
+        "text": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+        "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
+        "date": "Mon, 21 Dec 2026 18:35:49 GMT"
       },
       {
-        "text": "European investigators to help Serbia establish cause of deadly explosion",
-        "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
-        "date": "Mon, 21 Dec 2026 13:08:30 GMT"
+        "text": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+        "date": "Mon, 21 Dec 2026 17:59:27 GMT"
       },
       {
-        "text": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-        "date": "Mon, 21 Dec 2026 09:41:29 GMT"
+        "text": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+        "date": "Mon, 21 Dec 2026 19:58:49 GMT"
+      },
+      {
+        "text": "Two polar bears killed in Iceland after rare sighting in country",
+        "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
+        "date": "Mon, 21 Dec 2026 18:58:37 GMT"
       },
       {
         "text": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
@@ -33,22 +39,46 @@
         "date": "Mon, 21 Dec 2026 00:12:22 GMT"
       },
       {
-        "text": "Many at Stanford want to know why a student charged with rape returned to class",
-        "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f3/live/ac8596b0-fb1f-11f1-bded-df1e127ae3b6.jpg",
-        "date": "Mon, 21 Dec 2026 02:48:47 GMT"
+        "text": "Greenland's PM says plan made in case he was seized by US",
+        "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg",
+        "date": "Mon, 21 Dec 2026 16:47:35 GMT"
       },
       {
         "text": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
         "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-        "date": "Mon, 21 Dec 2026 10:22:56 GMT"
+        "date": "Mon, 21 Dec 2026 14:53:39 GMT"
+      },
+      {
+        "text": "European investigators to help Serbia establish cause of deadly explosion",
+        "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
+        "date": "Mon, 21 Dec 2026 13:08:30 GMT"
+      },
+      {
+        "text": "Four Seasons singer Frankie Valli dies aged 92",
+        "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
+        "date": "Mon, 21 Dec 2026 13:26:08 GMT"
+      },
+      {
+        "text": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+        "date": "Mon, 21 Dec 2026 09:41:29 GMT"
       },
       {
         "text": "Aliens and Terminator actor Lance Henriksen dies at 86",
         "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/674a1420-fd38-11f1-bbf3-2f61110603a9.jpg",
         "date": "Mon, 21 Dec 2026 13:01:36 GMT"
+      },
+      {
+        "text": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dde7/live/5aa4d3e0-fd3d-11f1-bbf3-2f61110603a9.jpg",
+        "date": "Mon, 21 Dec 2026 15:23:05 GMT"
       },
       {
         "text": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
@@ -69,10 +99,10 @@
         "date": "Mon, 21 Dec 2026 10:43:28 GMT"
       },
       {
-        "text": "US braces for storm that could bring Christmas travel disruption",
+        "text": "Thousands without power in northwest US as winter storm threatens Christmas travel",
         "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
-        "date": "Mon, 21 Dec 2026 12:46:25 GMT"
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
+        "date": "Mon, 21 Dec 2026 19:12:03 GMT"
       },
       {
         "text": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -91,36 +121,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1017/live/1c5314f0-fcf5-11f1-ab88-6f67d407c509.jpg",
         "date": "Mon, 21 Dec 2026 05:06:46 GMT"
-      },
-      {
-        "text": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-        "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
-        "date": "Mon, 21 Dec 2026 09:28:34 GMT"
-      },
-      {
-        "text": "Thai police launch trafficking probe as 240 foreigners found on islands",
-        "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
-        "date": "Mon, 21 Dec 2026 04:56:57 GMT"
-      },
-      {
-        "text": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-        "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d87/live/ababbb40-fcfd-11f1-bfa4-a3e75a566854.jpg",
-        "date": "Mon, 21 Dec 2026 05:29:11 GMT"
-      },
-      {
-        "text": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-        "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49f4/live/1d087ab0-fcd3-11f1-b416-013f5be3f990.jpg",
-        "date": "Mon, 21 Dec 2026 07:25:04 GMT"
-      },
-      {
-        "text": "Storm to cause 'problems with Christmas travel' in the US",
-        "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa3e/live/d9650800-fca0-11f1-b462-6bbda1ac84cb.jpg",
-        "date": "Sun, 20 Dec 2026 18:20:30 GMT"
       }
     ],
     "africa": [
@@ -381,16 +381,28 @@
         "date": "Mon, 21 Dec 2026 08:11:15 GMT"
       },
       {
+        "text": "Nigeria Is Stronger When We Find Common Ground, Says Sanwo-Olu - TVC News",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnhGREhUV3lTZFJGcjRFZnFhNll0M0I5Q0UxcGUxUkdFOU9aOWJIZGlmZ0gyREdxcGliNWl6MWZqQW5OVEFya1hkZzVpRHNwdzZLUmVDb1dNZGNGZkxXSkdKRWRucXZMSXc3cmV2NVZqMnNpemxsaWdJbmRLV09JZG1oRmREV2haVEx6bXdB?oc=5",
+        "icon": "",
+        "date": "Mon, 21 Dec 2026 15:54:00 GMT"
+      },
+      {
+        "text": "CIS invests Sanwo-Olu as fellow, governor pledges support for market deepening - Business News Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV1pHUFhIbWU3M1RodXNRUmRYUC1FTThGWnFYR3BZWHJjOGRkT09GRjN5T3FTVVJuTUFCcDltbG9VcTNNdzNNcTM4dV9KdU1EYzdMX0xVTnY5ZnFWdmRKY20yTFBsSndXM2FNbTN4LThzbVRuSENsV2dRd3pDQWV2Y2JfYlN3UGtqZDhBbEJkbmF4QW9uOHdlT2NhMDl4dGozOUtHQTN5RFIyOC1WdlFZb1RyOEhaRmM?oc=5",
+        "icon": "",
+        "date": "Mon, 21 Dec 2026 19:41:40 GMT"
+      },
+      {
+        "text": "Lagos, Oyo, Abia lead 2026 digital governance index - TheCable",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLdl9SM09OX1BxSXljeVR4elN5WVE1YkJibHllTTBqdmM5Q3FodFlmMVlWd1dtTHE0M1VTSGxZREVYMS14Z1JUdnhYd28zaEk3cWpTWmR4RlJjVHBqSFI1TE1wT0xIX2FIcUttRmhST3ZGTlFBQ2FOd2ZfY3ZWSTQ?oc=5",
+        "icon": "",
+        "date": "Mon, 21 Dec 2026 15:14:00 GMT"
+      },
+      {
         "text": "Nigeria’s Oyo state denies claim governor Seyi Makinde used local council funds for luxury car - Africa Check",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPenRoTmdraXhqT1pUd3o4YWNxRTdtZTRGU21jQlljd1VmbHJKRXRpNGhHa3BTYzgzNE9nbzlIU1p2RU5XTzJ4dUlEbFBFdGZaSXh1NHNHclFsX3N4MjN6NTZJdWlwWFV1elF6eU03U083bDJoVWM1NFQzeHE4S1ptWVlUYks5NWxnWTdEZ0R4QWF5d1diNTMxVUNPMXh4MnRrTVg3LXpRZW5pY2d5Qm95VkxlMk5UYi1kOFRYckRR?oc=5",
         "icon": "",
         "date": "Mon, 21 Dec 2026 07:49:36 GMT"
-      },
-      {
-        "text": "Own son accuses former Niger governor’s wife of assassinating his father - Premium Times Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYWtLR0hTSVkxbE9PbFJaZDlBUWl2bThIRlAzc3FDYkswajlzZ0U2blltR3oxaWpWRDdPT0xta0VPUmdVeUp3WnEtUVc5Z2tGTXZvSHJkMGZPOEhNTXBHZ3pZcTA0Rm1laE9UZmpqbF9ySkRsQmRackc0c0F3X052aHUtMUdfRzh2ZjdDTXQ1Z1dGTXBiZ28tQmZKRk0wczd5aDdPMzZ2T1F2SE04VzhCbDZQZlBfbjZ6X3F2VldRR2pZVjF3dmpWQw?oc=5",
-        "icon": "",
-        "date": "Mon, 21 Dec 2026 04:33:20 GMT"
       },
       {
         "text": "INCLEMENT WEATHER FORCES PRESIDENT TINUBU TO ABORT KANO TRIP - The State House, Abuja",
@@ -399,16 +411,34 @@
         "date": "Sat, 19 Dec 2026 10:43:27 GMT"
       },
       {
-        "text": "Electricity Act: Lagos Tops National Ranking as Report Identifies Regulatory Gaps - THISDAYLIVE",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1FSVVRTSi1yMVdJMGF0R0VTb1lDTjY1T0dyTmFibXVaWHVXOTMzLVV1Sms3Q1N3SVlZRlBXVEFkaWdzZUpoRVlYYU1EdWwxb2tPdTdxYXUxS2YwNWJrdTR1TUx1TUFVcFV3dlNuVTE0U3BuVTJhZlJ4V19GNmZkaTZJR3lyTmo5QzdRYjl0eXVCazdqd1FKaFJhTVo0MjFrZlVONUxyaEoxa1RRTGI3UVB6WGYyb3o0R0d1SA?oc=5",
+        "text": "North-West, South-West top voter register with 43.7 million - Galaxy Television",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVlHblFKeDY0bE9Ud2RaUVZNb1NqaS15RUpiUkZWZHB3OEtIQUQtQmhRT2FfWXY1aGlPNFhTT2JpMnpYUDJjNGtXZURpLVhocDNtNUFCbFgzVU1TdEcyUEEtbmdhMEREcXQxRWJ1aVQ0dlZaUE83X0lSUnhOZFdsdnZFUmYxWThpUU9fTW1oSGNxNU1nY25nMVJ6NUxrVWlvNTBVUg?oc=5",
         "icon": "",
-        "date": "Mon, 21 Dec 2026 02:13:58 GMT"
+        "date": "Mon, 21 Dec 2026 08:46:26 GMT"
       },
       {
-        "text": "Lagos says 767, 112 Emergency Lines active, operational - Business News Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWHhhUVlYbEFESTY1d3V4dHkzTFV3UUtkOWJwM2h1QU1Td1cxUExHVDBOREptNVk0WWlJcmhkZEtRZ1ZTSXhOdlNITmZuQ1ZWbENEUTZyVmZTQTlhYmxhbGpDaXdUVlFwdHVOeV9YUDh1dTdhT1FNUld4NjFQZUgzNHA2N0RHQy1CUlZ1bGhmUk0yYmt5RVBR?oc=5",
+        "text": "Lagos defends 112, 767 emergency lines, says lines handled 99m calls in four years - PM News Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOEpBcmlnbmpqcTdEbzI5YTlFZjF5bnh4dElPQVFpYUdZZzZpZjZ1c0w4VmtJWkc5RDNCYWpMaGRjWFNyUzdMUTRZV09OVWUyWk9fbldubm83OGpYbTNNU2pfVHR3RERvVWNmMS1FVjRkaGdWQ3VYUzNVSGJuQW94T3hCX0lnMTNjT0tjSk04SlprTlFEQkpvR0wyRzdZYUFrUjhlajdPVE96dmoydjF0NFVRRWxjUFF4UGc?oc=5",
         "icon": "",
-        "date": "Mon, 21 Dec 2026 11:38:38 GMT"
+        "date": "Mon, 21 Dec 2026 16:19:34 GMT"
+      },
+      {
+        "text": "Osun Kidnappings: Families Paid Dollar Ransom, Security Source Independently Confirms - Truth Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMlVpN3J3MVJJWnJRdTBDeEtNSU9xQWxiVmRERThSbTlmQThJQ3EzcVB2V3ZhSHlPZ0ZIbTlsUGJQdGNtdmZXbzdlejJmWVZnbFZLMnBtWGRBWUJEOXBFQUhDdzB6VThLa2JEdkgzelBDS3FOTlQ0RWhET1pzcklNSWdtT2c4T3ZPUDhZUEFqb3JNLUVKeXp5UnBHblN3cG9Cd2l6T2YxeHV3QS12WHI3b1RsMmlSeG5i?oc=5",
+        "icon": "",
+        "date": "Mon, 21 Dec 2026 16:26:39 GMT"
+      },
+      {
+        "text": "Governor Lawal commends Nigerian Army for Sacrifices in Zamfara State - AIT LIVE",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPclNOSG5uZUw2V0dHS3FLX013ZXhRalRYRHpVUWNteDktNktFNmxnY1BPdUdNSEx6X0F0eWJxUjcxNHEzaE8wSzVCRDZZd3lvTnNnd1o2ZWs5clNSYkVOS1RYcmtReTN5THBUVW5xMTlFdm10QlpoTWQtalNmSWxrLXl6RThHTTJGd3g3aENTLVk?oc=5",
+        "icon": "",
+        "date": "Mon, 21 Dec 2026 14:08:24 GMT"
+      },
+      {
+        "text": "APC Campaign Faults Bloomberg Report, Says Atiku, Obi Have No Path to Victory - THISDAYLIVE",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMjhiVFZVejFlV2FIWVRjUmNlbXZBQnRPMkpUc3Q5TVFkVVYtWC13Zm1pZEhXdDFGSFVnMUdoVklwWU5zSFJvZzFsVVVNdmp5UWI2ZmFTMDdJdDZVaThaVWtGUVlNSlJ5TW1UckVUeUpTNEFhaVlZY3JjZkJ2SEQ2TWVvWDhIaGpxQUtiZDdRNWdyNk5pOFBlUzVmVTI4ZldPeHk4dXF1WHFBVXR2eFJFOVNSbFpFZw?oc=5",
+        "icon": "",
+        "date": "Mon, 21 Dec 2026 03:21:22 GMT"
       },
       {
         "text": "Bauchi governor aligns with APC ahead of 2027 – Shettima - Daily Post Nigeria",
@@ -417,58 +447,10 @@
         "date": "Mon, 21 Dec 2026 11:51:28 GMT"
       },
       {
-        "text": "Governor Alex Otti’s Performance Will Give Him Second Term – AIG Arungwa - Independent Newspaper Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYVRzaDh2eUR1U29ZT1dybUhjRWYzT1hFTkNVcllYMGI2UG82MnZwVzZDSU1QZkNGZmV3d0xGZFg1X2N2cVJTbjhMY1hzdzRpUXhmVHJwTmJKM2QwR2NQQ0tjWGRFQzVNN1VORExBVy1nTk45WDBnTklqa0pWcEpaN05WcjIzbjVGdXVxM0pGc0FZOFJGNWdQcw?oc=5",
+        "text": "President Tinubu Commends Governor Oyebanji’s Commitment to Ekiti Development - Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc3ExaGlnS0ZyZUhVM0E2VXpVc1lSY21XckxmUEo3cmZ3eFpoM2xtTTRDdURNTzhlV2E5ek1fYVJzMW13aHB4ZDdpdFJrVTRrcTZ2ZGJ1TDlGSU9mbkpwVE85QndYZkYwVFN4R2lzRHFCdjJjRVRhSVhrWWZYS0xIcGF5Y2l0b2kzRi1RSHMxOW91VXhhZURuaG1Nc0g?oc=5",
         "icon": "",
-        "date": "Mon, 21 Dec 2026 09:13:07 GMT"
-      },
-      {
-        "text": "N9.5 trillion FG projects concrete investments to transform Kano economy – Yusuf - Blueprint Newspapers",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUmNlcUlEYlBqNkF6UzFZUU92QlgwTnJOQU9QWHFLNnpGQUh6QWpGbjRiWXBfbzlGRHhlQ0xQNHY0TEdjajdPdE96VGtFYWpzU0ZPdmRsY0ZIcjVhTlFpUkhxanR2dE5DXzFXcGRrRkdZSnZQZTRQdlNHRWJJNzQ3dnp4N3MwWU1EaXVHdGFMS1lpNkczRERlOV8zQ3l6QlhBcUE?oc=5",
-        "icon": "",
-        "date": "Mon, 21 Dec 2026 07:04:55 GMT"
-      },
-      {
-        "text": "Lagos Reshuffles Key Government Positions, Appoints New Housing Adviser - https://www.nigeriahousingmarket.com/",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd3l0YXFiaURZczV6ZkJscnNwbWx4VG1NYThNQXBVVGlaQzgwX1pjN21qZWpzaVp3b05OWnNwVXBSOEZqV0FQX180dWZPNHh2aWpFUldZbmNKWnR5UnREamU3elhRcU1VdGJ4dnBmQkJSTHdGTm9VNDNfUkdyQThGd2NEV2lNMERyUlo5MWFWcGVwdlFOc3hnN0o0bnkxWXhnUF9B?oc=5",
-        "icon": "",
-        "date": "Mon, 21 Dec 2026 08:33:44 GMT"
-      },
-      {
-        "text": "Osun: Adeleke hails hostage rescue, orders border crackdown - The Sun Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTi1kUjd4OF9ROEg3QmZ3VUxnU211d0lNMVZWOVc4ODVmQlJEdmxYZjU0eV9mZ0hINUQ4MEVTam9mVHdBa1pZSG9idFpSNElDc1VSTlVzc1VycHBMOFMxRGp0Vy1zYnJ1eEFwY1FDMm4xcjJCVXpNcVpxSmFXV3lpSFJn?oc=5",
-        "icon": "",
-        "date": "Mon, 21 Dec 2026 08:37:30 GMT"
-      },
-      {
-        "text": "Meet NDC govnorship candidate for Rivers State - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92UU9oZnFBWDF2UUNudVdFeGdxd1ZqYnM5djBMSldwWjNvWjZMQkQzR2JDNzA1dXlvY3pNcU80SXZxcndnLTVBWTJrS3pob2RNU1VZSGlRQlNNUQ?oc=5",
-        "icon": "",
-        "date": "Mon, 21 Dec 2026 09:46:08 GMT"
-      },
-      {
-        "text": "Southern Nigeria Deserves Second Presidential Term – Gov Adeleke - Voice of Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTl9JM1pjVFhsZkp3V3pncHlZMFdGOWFwWWJuQ1d2WTBVM1JfdkxFZXo4cXNIV05QXzZoZy1YVjJmbHdtQ2RaSkVtSjFidWxnNjlSSWtSeHFQSDZMT09qS0pISGR2V2s2ZGNaZTJUMVJjemhFTFpsSUtYMzgwSEVLck5pX3dtdWxBelE?oc=5",
-        "icon": "",
-        "date": "Mon, 21 Dec 2026 12:37:56 GMT"
-      },
-      {
-        "text": "Rivers State: Wike’s kingdom faces a two-round test - The Africa Report",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDhnNUxaM0E3a2J3cW1OQjhFUXF4SDJOaDJZbUotTGJaTDJCa3hpY19PakZQZTIwakJjS2ZsdE81ejc1dU5XTHB1SzYxVjRsc0t5WXJQd1hyeE4tR1RnVER3S1NsU1RJc1BLZ2RCdFNNNTBkaGdxWHdoNF9GSDNDeHFzMDR4eFhNMnBCekFoSm1aXzQ?oc=5",
-        "icon": "",
-        "date": "Fri, 04 Dec 2026 08:00:00 GMT"
-      },
-      {
-        "text": "Sanwo-Olu appoints Ayoola new Lagos SSG - Premium Times Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjRDcXFqc0dCT2d5RFZtbjl2bmYycVZFNTVpQVJUSHk2NFFqTXJIVTVIY2lJU2RoTjdodEMxd2NPTVVmMzJsLVUyTjRLMExhOHNFZGFlVVNERFp4YVBpXzRYTUJPa0lJUWU3UmNKUG84Q2c2Q1ZfMFFlMk1sVU8zR0djblY5SHQ0ZHRISWVIblBqdXd1Mm1jcl82Mk8yRnNxZnJsTVBn?oc=5",
-        "icon": "",
-        "date": "Sun, 20 Dec 2026 18:03:43 GMT"
-      },
-      {
-        "text": "Lagos: Sanwo-Olu appoints new SSG, six others - Daily Post Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMG1XOXNnUm1hNHEyc1IwMlNMUm4xV2xmcHQ0QlVWWFBCSmVROVV2bHYzdE5PcDdiejNrUVhTdGtaVHBfTW1nQlhGNnVHSlNJU0QtVXhmYTR4N0l1UUZrM3VIQnlWbEFlQ1RWQU00QXBjVzFPMWNHamtjZHBDUjVEc25ybw?oc=5",
-        "icon": "",
-        "date": "Mon, 21 Dec 2026 05:18:07 GMT"
+        "date": "Mon, 21 Dec 2026 15:33:50 GMT"
       },
       {
         "text": "Rivers State governorship candidates for di 2027 election and wetin you need to know about dem - BBC",
@@ -477,36 +459,84 @@
         "date": "Mon, 14 Dec 2026 07:24:03 GMT"
       },
       {
-        "text": "Lagos govt dismisses ineffectiveness concerns about 112, 767 emergency lines - Premium Times Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVURXTGV1cHczSi1ZUHlycVN4VU9yZlU0V01IckVsSjJJVklWNHQ2a3dObjRJTFRJdXc4WXZQUnJyZGUtZTdlUktIREtQanl2aV9aQXFseHpFQWZneXZGWU82VjJVbF9RX1hXVEFKV3MzdDVGUEVDNFE3MmJYSUxfd1FNMDBYaTRQRVZoU0pJcDRUaDJYWmlXaFlGTUNBUThrWmFMR3gzS042ZTVOOVJycjdFWUVQbnFqNTRwcHJfbTdZaEF5OE8ycmhfaEVacm1HLV83UlRB?oc=5",
+        "text": "Lagos says 767, 112 Emergency Lines active, operational - Business News Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWHhhUVlYbEFESTY1d3V4dHkzTFV3UUtkOWJwM2h1QU1Td1cxUExHVDBOREptNVk0WWlJcmhkZEtRZ1ZTSXhOdlNITmZuQ1ZWbENEUTZyVmZTQTlhYmxhbGpDaXdUVlFwdHVOeV9YUDh1dTdhT1FNUld4NjFQZUgzNHA2N0RHQy1CUlZ1bGhmUk0yYmt5RVBR?oc=5",
         "icon": "",
-        "date": "Sun, 20 Dec 2026 17:56:28 GMT"
+        "date": "Mon, 21 Dec 2026 13:01:00 GMT"
       },
       {
-        "text": "Borno Governor Welcomes ADC Defector into APC - Voice of Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4ajJhOC1pZGsxa19mLV9SSTcyaDQ5Q1NMaXE4WTNieG8wbW43MDBwWkhNVmY0dnkwVmhubnlHb3dUb0JWdkJ2TllXbHFsbzc0UnNfNmlCRDB1QVVjdlB0UlRON1U0b3ZkbEZWVGp4QnU0V3M?oc=5",
+        "text": "Lagos: Sanwo-Olu appoints new SSG, six others - Daily Post Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMG1XOXNnUm1hNHEyc1IwMlNMUm4xV2xmcHQ0QlVWWFBCSmVROVV2bHYzdE5PcDdiejNrUVhTdGtaVHBfTW1nQlhGNnVHSlNJU0QtVXhmYTR4N0l1UUZrM3VIQnlWbEFlQ1RWQU00QXBjVzFPMWNHamtjZHBDUjVEc25ybw?oc=5",
         "icon": "",
-        "date": "Sun, 20 Dec 2026 09:18:30 GMT"
+        "date": "Mon, 21 Dec 2026 05:18:07 GMT"
+      },
+      {
+        "text": "Rivers state govnorship candidates: Meet Dumo Lulu-Briggs NDC govnorship candidate for 2027 election - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92UU9oZnFBWDF2UUNudVdFeGdxd1ZqYnM5djBMSldwWjNvWjZMQkQzR2JDNzA1dXlvY3pNcU80SXZxcndnLTVBWTJrS3pob2RNU1VZSGlRQlNNUdIBX0FVX3lxTE1Zb0hnTVJoWGxPV0paZkNUOEgtSGRubUViU2RQdloyNTlGTklBRXpUMzlvb3otd1gtdkF3NklfN2NBNXVvcWtUbEFEMV9oRFZJQkFvcS12al8zdnBHTWhv?oc=5",
+        "icon": "",
+        "date": "Mon, 21 Dec 2026 09:46:08 GMT"
+      },
+      {
+        "text": "Borno Governor Presents ₦976.5bn 2027 Budget - Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzMFlwMklzNTR3enlvb1E3dXRFNG9QNkJFTDJlXzB3d3gwZVlsTklkOFJJTnl1NEtLTEFNWTRoZTVhVDUtS0FaQkpPb3dwLUR0OWpqekNaUGZPWmVYR3E2a0EwOTVOX2ZXdUEyWEdwVEh5NlB1aWJsdHdaYVQ?oc=5",
+        "icon": "",
+        "date": "Mon, 21 Dec 2026 16:34:10 GMT"
+      },
+      {
+        "text": "Southern Nigeria Deserves Second Presidential Term – Gov Adeleke - Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTl9JM1pjVFhsZkp3V3pncHlZMFdGOWFwWWJuQ1d2WTBVM1JfdkxFZXo4cXNIV05QXzZoZy1YVjJmbHdtQ2RaSkVtSjFidWxnNjlSSWtSeHFQSDZMT09qS0pISGR2V2s2ZGNaZTJUMVJjemhFTFpsSUtYMzgwSEVLck5pX3dtdWxBelE?oc=5",
+        "icon": "",
+        "date": "Mon, 21 Dec 2026 12:37:56 GMT"
       }
     ],
     "sports": [
       {
-        "text": "Man Utd bottom of the table at Christmas - what does history tell us?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f37/live/ff22b940-fcb2-11f1-83aa-1be806eb3ef7.jpg",
-        "date": "Sun, 20 Dec 2026 18:53:52 GMT"
+        "text": "Man City appeal hearing concludes with outcome expected in January",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
+        "date": "Mon, 21 Dec 2026 21:09:37 GMT"
+      },
+      {
+        "text": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/999a/live/c6452d80-fd41-11f1-857b-116d6e26972c.jpg",
+        "date": "Mon, 21 Dec 2026 14:14:15 GMT"
       },
       {
         "text": "England assistant Barry on Ipswich job shortlist",
         "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/093d/live/21d85b30-fd34-11f1-83aa-1be806eb3ef7.png",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d74e/live/91fb3510-fd4b-11f1-846a-eb263a05727a.jpg",
         "date": "Mon, 21 Dec 2026 12:35:27 GMT"
+      },
+      {
+        "text": "Burnley under transfer embargo for late accounts",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e704/live/774cfc80-fd6e-11f1-9a65-0bf1ce1069b4.jpg",
+        "date": "Mon, 21 Dec 2026 19:03:41 GMT"
       },
       {
         "text": "Tottenham agree to sell Richarlison to Trabzonspor",
         "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
         "date": "Mon, 21 Dec 2026 10:44:59 GMT"
+      },
+      {
+        "text": "'I felt I was representing all girls' - life as a female Premier League official",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca25/live/804d6270-fa0d-11f1-9bd3-41cc38a77406.jpg",
+        "date": "Mon, 21 Dec 2026 06:49:31 GMT"
+      },
+      {
+        "text": "Martinez confirmed as new USA manager",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ff5/live/25a703e0-fb1a-11f1-ba4c-1bc97b323afe.jpg",
+        "date": "Mon, 21 Dec 2026 14:52:15 GMT"
+      },
+      {
+        "text": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8783/live/4b296000-fd80-11f1-b462-6bbda1ac84cb.png",
+        "date": "Mon, 21 Dec 2026 20:47:06 GMT"
       },
       {
         "text": "Pocognoli - from humble beginnings to Scotland job",
@@ -521,46 +551,10 @@
         "date": "Mon, 21 Dec 2026 12:01:07 GMT"
       },
       {
-        "text": "'I felt I was representing all girls' - life as a female Premier League official",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca25/live/804d6270-fa0d-11f1-9bd3-41cc38a77406.jpg",
-        "date": "Mon, 21 Dec 2026 06:49:31 GMT"
-      },
-      {
         "text": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
         "url": "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2773/live/310adec0-fafa-11f1-80c4-a99833a66197.jpg",
         "date": "Mon, 21 Dec 2026 04:24:23 GMT"
-      },
-      {
-        "text": "Ipswich sack manager O'Neil after just six months",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2927/live/85424d60-fcae-11f1-83aa-1be806eb3ef7.jpg",
-        "date": "Sun, 20 Dec 2026 22:54:58 GMT"
-      },
-      {
-        "text": "Bayern confident of Ngumoha deal - Monday's gossip",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a770/live/18cd3a70-fcb1-11f1-be28-a1b0fc90eb15.png",
-        "date": "Sun, 20 Dec 2026 22:48:41 GMT"
-      },
-      {
-        "text": "Who am I? Plus today's other quizzes",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-        "date": "Mon, 21 Dec 2026 07:18:55 GMT"
-      },
-      {
-        "text": "Winning bears & Donkey Derbies - how Burton warmed up for Blackpool win",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af1f/live/58ca7e50-fd2c-11f1-bbf3-2f61110603a9.jpg",
-        "date": "Mon, 21 Dec 2026 10:56:58 GMT"
-      },
-      {
-        "text": "State of play as European football enters winter break",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d2f/live/d0d80390-fcaf-11f1-be28-a1b0fc90eb15.jpg",
-        "date": "Sun, 20 Dec 2026 22:18:55 GMT"
       },
       {
         "text": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
@@ -593,22 +587,28 @@
         "date": "Sat, 19 Dec 2026 20:17:15 GMT"
       },
       {
-        "text": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed08/live/4e0d0160-fca3-11f1-b58d-1b7a227a3a13.jpg",
-        "date": "Sun, 20 Dec 2026 18:43:07 GMT"
+        "text": "Football Daily",
+        "url": "https://www.bbc.co.uk/sounds/play/p0pvhhhd?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvhhkn.jpg",
+        "date": "Mon, 21 Dec 2026 21:12:00 GMT"
       },
       {
-        "text": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg",
-        "date": "Sun, 20 Dec 2026 21:04:39 GMT"
+        "text": "Who am I? Plus today's other quizzes",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+        "date": "Mon, 21 Dec 2026 07:18:55 GMT"
       },
       {
-        "text": "Arsenal eye winger Nusa as Arteta bids to boost attack",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4044/live/a25796e0-fcb7-11f1-95bb-413e7878ef9a.jpg",
-        "date": "Sun, 20 Dec 2026 21:30:14 GMT"
+        "text": "No doubt Celtic still need McGregor, says Jackson",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e08f/live/f71da3e0-fd4d-11f1-846a-eb263a05727a.jpg",
+        "date": "Mon, 21 Dec 2026 15:06:43 GMT"
+      },
+      {
+        "text": "BBC Women's Football Weekly",
+        "url": "https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvh81w.jpg",
+        "date": "Mon, 21 Dec 2026 18:34:00 GMT"
       }
     ]
   }
