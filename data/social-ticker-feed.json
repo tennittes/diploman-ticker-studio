@@ -1,12 +1,48 @@
 {
-  "updatedAt": "2026-12-23T00:59:16.462Z",
+  "updatedAt": "2026-12-23T09:30:45.251Z",
   "stacks": {
     "global": [
       {
         "text": "Trump confirms deal to sell historic property near White House to his library foundation",
         "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-        "date": "Tue, 22 Dec 2026 23:41:27 GMT"
+        "date": "Wed, 23 Dec 2026 01:08:35 GMT"
+      },
+      {
+        "text": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+        "date": "Wed, 23 Dec 2026 06:15:28 GMT"
+      },
+      {
+        "text": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a55/live/d66d9860-fead-11f1-83aa-1be806eb3ef7.jpg",
+        "date": "Wed, 23 Dec 2026 09:23:59 GMT"
+      },
+      {
+        "text": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+        "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
+        "date": "Wed, 23 Dec 2026 08:03:46 GMT"
+      },
+      {
+        "text": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+        "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
+        "date": "Wed, 23 Dec 2026 00:36:26 GMT"
+      },
+      {
+        "text": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+        "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+        "date": "Wed, 23 Dec 2026 01:18:57 GMT"
+      },
+      {
+        "text": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+        "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
+        "date": "Wed, 23 Dec 2026 08:04:26 GMT"
       },
       {
         "text": "SpaceX makes historic double catch of Starship rocket",
@@ -15,34 +51,22 @@
         "date": "Tue, 22 Dec 2026 20:13:34 GMT"
       },
       {
-        "text": "What we know about Ukraine's new ballistic missile",
-        "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
-        "date": "Tue, 22 Dec 2026 20:04:03 GMT"
-      },
-      {
-        "text": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-        "date": "Tue, 22 Dec 2026 21:32:03 GMT"
-      },
-      {
-        "text": "Six members of Maradona's medical team guilty of contributing to his death",
-        "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-        "date": "Tue, 22 Dec 2026 17:58:06 GMT"
-      },
-      {
-        "text": "China and EU criticise US move to restrict AI chip exports",
-        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-        "date": "Tue, 22 Dec 2026 14:38:28 GMT"
+        "text": "Somalia's national airline is back, but for how long can it stay airborne?",
+        "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72c/live/32fe8420-fac8-11f1-ae35-e9a3296410f4.jpg",
+        "date": "Wed, 23 Dec 2026 00:23:56 GMT"
       },
       {
         "text": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
         "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
         "date": "Tue, 22 Dec 2026 12:57:35 GMT"
+      },
+      {
+        "text": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+        "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+        "date": "Wed, 23 Dec 2026 03:03:02 GMT"
       },
       {
         "text": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
@@ -55,6 +79,12 @@
         "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
         "date": "Tue, 22 Dec 2026 16:41:08 GMT"
+      },
+      {
+        "text": "What we know about Ukraine's new ballistic missile",
+        "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+        "date": "Tue, 22 Dec 2026 20:04:03 GMT"
       },
       {
         "text": "Houthis and Yemen government trade blame after strike kills 17",
@@ -91,39 +121,15 @@
         "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
         "date": "Tue, 22 Dec 2026 11:56:42 GMT"
-      },
-      {
-        "text": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-        "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
-        "date": "Tue, 22 Dec 2026 17:38:10 GMT"
-      },
-      {
-        "text": "Beirut port blast judge issues new arrest warrants for former senior officials",
-        "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8418/live/5a0c0bf0-fd61-11f1-bba1-1dc7aaef0ea9.jpg",
-        "date": "Mon, 21 Dec 2026 17:38:19 GMT"
-      },
-      {
-        "text": "US passes bill to ban prediction market bets on death and war",
-        "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
-        "date": "Tue, 22 Dec 2026 02:55:57 GMT"
-      },
-      {
-        "text": "Inside the fight to stop Ebola spreading in DR Congo",
-        "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/833b/live/77b25790-fd7a-11f1-bba7-8df62552dfa9.jpg",
-        "date": "Tue, 22 Dec 2026 07:35:32 GMT"
-      },
-      {
-        "text": "SpaceX successfully catches booster after Starship rocket launch",
-        "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
-        "date": "Mon, 21 Dec 2026 22:13:31 GMT"
       }
     ],
     "africa": [
+      {
+        "text": "Somalia's national airline is back, but for how long can it stay airborne?",
+        "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72c/live/32fe8420-fac8-11f1-ae35-e9a3296410f4.jpg",
+        "date": "Wed, 23 Dec 2026 00:23:56 GMT"
+      },
       {
         "text": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
         "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
@@ -159,12 +165,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b971/live/0435bf40-fcfe-11f1-9e17-6baccad93aa4.jpg",
         "date": "Mon, 21 Dec 2026 06:10:07 GMT"
-      },
-      {
-        "text": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-        "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d87/live/ababbb40-fcfd-11f1-bfa4-a3e75a566854.jpg",
-        "date": "Mon, 21 Dec 2026 05:29:11 GMT"
       },
       {
         "text": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
@@ -369,10 +369,88 @@
     ],
     "states": [
       {
-        "text": "Abba Yusuf comment on Peter Obi: Why Kano state govnor comment on Nigeria Democratic Congress presidential candidate for 2027 election dey cause controversy - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Zd3p3YkxnZWE5RWtzLW80cjNLaEwtVlpXWjIwaXB5aUd3YS1XN3NKaVk3Zk54RWpkdUJiLWhwYWhHNHJXNVQ0dWhfMWJ2c3M1VFg0X19tMjlGUGdoUUHSAWNBVV95cUxNOVB3dnVDVmszRUZ5ajJycTZNS1k4S2taZmVVQUpLd3VBaE9lNVdzanc1T2xsNVVzV2c1b3lodjZHclB1Q3RoM2dvcWRDZVRCREFMd0ZPYXFEdUF3Z3ZvMjRpSWM?oc=5",
+        "text": "Lagos state governorship candidates: Contenders for di 2027 elections - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EWE13WHd4Wk1ocDY5dWdjbUladEdZWGVvZ2dnd0JybzUtSWtEU2dvYnZnMVI0cTZwUG5ZdVBxbUMtSlZFbTg3UVlnMjFvdWJLQWk3eHcwMmlubjdGLVHSAWNBVV95cUxNdnBYSjJTMHFtc0JhbnRhQjF4d2Z3VFpLUTU0TDNMTEMyZ2RhX2ZIV3E5SDlQdi1UeHMzNHNQVmVmMUVPUU8tamRPX2IwR1VIaTRWY0RJU0xyblNNOVI3NEpqMTA?oc=5",
         "icon": "",
-        "date": "Tue, 22 Dec 2026 22:17:00 GMT"
+        "date": "Mon, 21 Dec 2026 06:36:05 GMT"
+      },
+      {
+        "text": "UPDATED: Kano Governorship: Court bars NDC from fielding candidate - Premium Times Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZEJQenkyWDVINlI2cFRtc0ZrenVjVDBCZGdBbFBnbl9Ba2hxdDg1Y20yd21rWmp6czZYc0dtcENrUmRYQzMtVHp6WDBnYTFXY2lCbVdzVThmVGkxRnJzRklWTWdKbG41R3B6MmswU2hGR2FIakpfTnp5bzhKaXFOSGRVZzMxWE4xNG5BSTFQWUQyRzJ6WGJZSGpnbUdGQUJWRy1lNl81NmM5VDR2VDVyR25sMHZONGhOWURXc19JUQ?oc=5",
+        "icon": "",
+        "date": "Tue, 22 Dec 2026 19:37:05 GMT"
+      },
+      {
+        "text": "Nasarawa Governor Supports Youth Wealth Creation Centre - Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUVdheHpjQnE2aE9mWHZTc3pLWnVkNk1ORTFUNGxqbTJHeW95QlRmTmkzaExacVBrdGl6dnQ2aTJobm1XRnBQSy1jc1RYQXRQSktPT25HSDR6SHUzSHdCc05FRTMzdTA4UXoybVVqVG1PTUhtTExCNVppS0tSZk9JNw?oc=5",
+        "icon": "",
+        "date": "Wed, 23 Dec 2026 02:43:19 GMT"
+      },
+      {
+        "text": "Don’t give up on Nigeria, better days ahead, Makinde tells Nigerians - Punch Newspapers",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmp5ZmYtNmV6X0FkSTl6M1Q4SXV1MVVBeE9QWkZtWmpTWEE4enF0Y3dNQmhYQ3VVRlIzVUhxOWdCWG1qYllHT2hRMVBidllvMVE3U1hlblY1RmRpMFV3R212MEdwaEpsV1hyRk14ZFpIYzdhWmRROWMtWnFST1NocTJLb1M3ZWNUb2ctRG9zdw?oc=5",
+        "icon": "",
+        "date": "Wed, 23 Dec 2026 08:13:04 GMT"
+      },
+      {
+        "text": "Nigeria Needs Fundamental Reset, Return to True Federalism, ‘Seyi Makinde Declares - THISDAYLIVE",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSUJMaG8xMUpOaWo3c0VOR2txTnIzWTRYNXBSbmdENHlUcFlCejE4dzdTdC0zbExLMUh3YTIyLWlvbjREV2d2UFVtWGZXSm1PTVN5anozVGw2RlVCU25DMU9RckcyVjhiQnlTTTcwZXdOZW50UHZYdU9OX0Mtci1lVHJMLVQ4R0ZHejdiUEhHdEFGbHFENmtranBoUkhpQlBFeWJUN3hYVXZyT24tZWhGWll2d2otVk5vYWRV?oc=5",
+        "icon": "",
+        "date": "Wed, 23 Dec 2026 02:45:48 GMT"
+      },
+      {
+        "text": "‘Nigeria belongs to us all’ — Kwankwaso condemns Abba Yusuf’s religious remark against Obi - TheCable",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaW8xQm1fYzNLdEtubTBYZV9ENjZOeHI3YXpoX3R3VzllOXFhTnV3ZnlYYTE4Nm1qcW1Rc1BFWjBEcWhoMU52a0xJTjBBOUktRnQwazE2OUtJaWlDX1pwZG5hUERhbEEySlUyb2JIOHBIQmgydjBPaHNkaWVzcGJ2WC15RVgtYzFNS3J2YmlEUnM1LURnYUZKNWwzakVEX0REV25UaHB4TTRMSHNaN0Yw?oc=5",
+        "icon": "",
+        "date": "Tue, 22 Dec 2026 18:57:00 GMT"
+      },
+      {
+        "text": "Gov Yusuf faces backlash over anti-religious remarks on Obi - Daily Trust",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdlpkUkZJZHVkSTFnSHVUbzdwWVhsOFVnRUh5a1ptZHh0ZGF3eVY0azZ2VzU4VHlLZDVxT0JBRmstSXBKc2p0NUIyWXV5NDRtenNwVWtwWW9helctSE95YjJQTVVRODhPNkk0SWhXYkVmTU5ibHdIcWdxMGI4clRGTDJPOExMOGpjd1pF?oc=5",
+        "icon": "",
+        "date": "Wed, 23 Dec 2026 05:40:46 GMT"
+      },
+      {
+        "text": "PRESIDENT TINUBU SIGNS INTO LAW THE STATE POLICE BILL - The State House, Abuja",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMUc4YkxRZTB2bEpQSTRtbUk3cVh0ZEZsLXgwS2g2SW1YVDk4bnF5bHFJRF80NGhLb3h1U0ppRDVLTGd4cy1JOExpSmlHVUFIeHFlcFZtdlBKTG5sM0dvcmVpbThBTTM4QURiZnhCOVFJUkZPME5UTVUycVlHMWZLaFNwb1pjX1U?oc=5",
+        "icon": "",
+        "date": "Tue, 08 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "text": "NDC Warns Members May Defend Themselves After Attacks in Lagos - Nigeria Info FM",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVXB1SDQzbFlnSmFuQTI2bHN3a1A3c2ZrYjhfU1FlYl9MTk1MbVNybmU1VjhXbFcwLTcyOC1vQW1qbXJ3YVVZS3phUDdHNWdLZUQ0RHpmOGU5U19BeTZhdUEzWG4yUnA5NTQxUkhGTzV6OENKLURvX2JYTEZST1VfM05xTl9fNmxyVGUwTmItQWdyTnF6Y3RaOFNyTldrN2F4YmJDUHBaQUNjVEF0YWVJ?oc=5",
+        "icon": "",
+        "date": "Tue, 22 Dec 2026 16:20:31 GMT"
+      },
+      {
+        "text": "2027: Kwara Governor presents N788.8bn budget to State Assembly - Nigerian NewsDirect",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMS1GbkNrN1JEdktxa3l2RVF2bkVlQlh6aVdYVGdmbmh4bEVYZEJtQ2NRN1NSaXFPRWRzS3BlY0JqVjQ5enotWkllMW9UVnBaSmpBem9qRmFIRmdPMkwwRXpKTGpMYkJ2MEtOVXdjUjE1cExLX2dzMnRUNVBjZkdUeERGc05yMEV3UWVZR0pvbkVKaFhnQlk2Rld3?oc=5",
+        "icon": "",
+        "date": "Wed, 23 Dec 2026 08:41:00 GMT"
+      },
+      {
+        "text": "Why Nigeria needs fundamental reset- Makinde - The Guardian Nigeria News",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WS1gxZFB1Tlh2RmprSERoNmxUMUZkaEpITHN1ZVRyWG5aR2l2eFp6eTk1WHNtZnhUVHZhUlhoOU90dzFTR0lvaVRjeS0xenF0eXUzaVVJZjFsWm55aFd2YlM5RmI5Y1BFaWlQQWNRQVBGdjdockVCRmlCV2VKUQ?oc=5",
+        "icon": "",
+        "date": "Tue, 22 Dec 2026 14:32:20 GMT"
+      },
+      {
+        "text": "Makinde calls for fundamental reset, return to true federalism - Tribune Online",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkNSRHRCa3VWbFd5eFdEZGRmWWk5QnpoeVVMU3hGSHFwajZUWVBGOFE2ZXFSc010QWVVczQ2U2RaVm56NVg3dloxTEtFc1ZGSktwQ0x4M2FKeGd6aDBTMHNObDVBaWtxTVFJTWQ0Rl9EbGFUSHEwRUJ4MXgwOWpPTXR6dDY1MlROVXlVckdXWWV2WkJw0gHuAkFVX3lxTE5jSksyTWVfWkZXUWl4WnBOZFFtMGxpc1pyMTQtNFVUTjJEeThHc1FLeDRta3YtMnhvLXdQNDdaU0ViNFpxNS1qRnpSM3pCLWFiM3VBdGRXeG5xM05vY1VVTjh6b3dSWnVYb1ZiZk9mMGJ0WklxV0d2QklrZW5sWjdXZnJKUnBMcFRmZTROQ19qdWpFZlNFN3ZtUUxuMUtsMHRHa3YyVWxCRkdiY0Nyb1haeHgwX0tVVFBGWUtjTkIxTlNLejN3UVVsZ2RVSTZPSEt6U09EU3hpTVNTcEM4WFpsMDhlTHFreHM1RHhjWDNsZG5mMkVaTUhINFNwR0F5OUZYSTRGLVZnLTJfa09DS2dzVEpZeFZieWxIamR6QUVSZDBiUWVuVnZ4SWhkRW1yVDFTYldoYm50SUljN004UmZUTVlvbTFlRjBLaXYyU2NINm5DSmJwazJzQWpTeDM5M25zempYbEx6WHhvT1NhUQ?oc=5",
+        "icon": "",
+        "date": "Tue, 22 Dec 2026 16:50:00 GMT"
+      },
+      {
+        "text": "Nigeria’s Oyo state denies claim governor Seyi Makinde used local council funds for luxury car - Africa Check",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPenRoTmdraXhqT1pUd3o4YWNxRTdtZTRGU21jQlljd1VmbHJKRXRpNGhHa3BTYzgzNE9nbzlIU1p2RU5XTzJ4dUlEbFBFdGZaSXh1NHNHclFsX3N4MjN6NTZJdWlwWFV1elF6eU03U083bDJoVWM1NFQzeHE4S1ptWVlUYks5NWxnWTdEZ0R4QWF5d1diNTMxVUNPMXh4MnRrTVg3LXpRZW5pY2d5Qm95VkxlMk5UYi1kOFRYckRR?oc=5",
+        "icon": "",
+        "date": "Mon, 21 Dec 2026 07:49:36 GMT"
+      },
+      {
+        "text": "Rivers State governorship candidates for di 2027 election and wetin you need to know about dem - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FZ2w2RUFuVGR2UjlVM2MwNGhWeDc5NjNKNThYZUtSN2ozellkdFhkTDcwZjNSMFNBT1BDSTh3aWhxMGhzVWhtTGxVRWRxOHkwQng1OU11U3VPQ3NVTGfSAWNBVV95cUxOUGRZYXMtaVNwYW1ac0VlUk1nWXdmWEdRMW5TcEdneDNDZXpSb0NLTkYzZ2p0WktFR2hLaDNmanQ3MFlJU0xtdVcwMlFhU1dKZDlzLVF2VDBlM0NrWHl6SnZUV3M?oc=5",
+        "icon": "",
+        "date": "Mon, 14 Dec 2026 08:00:00 GMT"
       },
       {
         "text": "Kwara Governor Presents ₦788.87bn Budget for 2027 - Voice of Nigeria",
@@ -387,58 +465,10 @@
         "date": "Tue, 22 Dec 2026 14:10:07 GMT"
       },
       {
-        "text": "Nigeria Needs Fundamental Reset, Return To True Federalism, Says Makinde - Channels Television",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGNkNHlWMEVzQkF1Mmotdk9KVklEVUlyaTdYeldfVGhlTTFyVjlpWGljS2ZEQUYzZFNUeTZXUS1RWk5lcTV5elhuV1V4UFU0TVFhSF9OcThjSDUwaHhRQ2ZMMWFqX1E1LUZySWVqaFU5OHlveFNkXzMwcW8tTGFNVG1jWDZoUV82OXJZb3hFNFlGS3gwTHdXaFNHLVQ3WUNSbDBzNFYwVnQ3SmVCZ1E?oc=5",
+        "text": "Governor Makinde Receives Media Award Ahead of Elections - Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNanJMeFBlM2R1MXROSGZGMU9xdEFHYU51RndzSWtoM3FILXJ6YlIyYkVQaWlXTVVzYWt0Z0NURmFPLVhIV05mbjRmMXIzR0s4bThzREJ1SFl6dzBPVWQwQVp4aUJSOURiWHl2UFUtLVdhSFliTHlGc192NHF4bjdHUkVR?oc=5",
         "icon": "",
-        "date": "Tue, 22 Dec 2026 15:23:33 GMT"
-      },
-      {
-        "text": "Kwankwaso Condemns Kano Governor Yusuf Over Discriminatory Remarks, Asks Nigerians To Reject Religious Politics - Sahara Reporters",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNUV5dUxVdm1ieF9vNzlzaFNDYkxzX2tOdzlnaTdyQlhldUNwTUM0R3hELTNjd1gyZHo5T2E4bkxmak9zZTRmYkFpLUxBLVhyU19nWWZVdXJaaHFkN3dBSk16OGd6b0lDTnZGRndGZ3hSZ1BpdzRLdUVTUW9nSGZHdGF0SUNmNGZ3Mm5paE9zMDU1ZkxkcG51M2Mzb2lvQnQ4Y0RIenlUNWRXRE1KM2diMXJMVHZIemJ0UDhLVzRDOEtYNTA3NGc?oc=5",
-        "icon": "",
-        "date": "Tue, 22 Dec 2026 11:32:57 GMT"
-      },
-      {
-        "text": "‘Nigeria belongs to us all’ — Kwankwaso condemns Abba Yusuf’s religious remark against Obi - TheCable",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaW8xQm1fYzNLdEtubTBYZV9ENjZOeHI3YXpoX3R3VzllOXFhTnV3ZnlYYTE4Nm1qcW1Rc1BFWjBEcWhoMU52a0xJTjBBOUktRnQwazE2OUtJaWlDX1pwZG5hUERhbEEySlUyb2JIOHBIQmgydjBPaHNkaWVzcGJ2WC15RVgtYzFNS3J2YmlEUnM1LURnYUZKNWwzakVEX0REV25UaHB4TTRMSHNaN0Yw?oc=5",
-        "icon": "",
-        "date": "Tue, 22 Dec 2026 18:57:00 GMT"
-      },
-      {
-        "text": "2027: Kwankwaso Faults Governor Yusuf Over Religion Remarks - https://thefact.ng/",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1ctdF9jQjhROE1xZlRNRGtIU0lSeERkTkxMdi1GN29IemtadmdtcmRxMFVZUzA4VV9FdGdnY3hlekhWaGpmT2dYbV9PR0VjQUpRMnVpZHdSWTJBcjJjMkhuNHM5a0xOek1WU080TmVYRmt2LTFvZ3ZVaFVYWnJ5RV9BWVo?oc=5",
-        "icon": "",
-        "date": "Tue, 22 Dec 2026 15:39:18 GMT"
-      },
-      {
-        "text": "Nigeria Cannot Afford To Experiment With Obi – Oshiomhole - LEADERSHIP Newspapers",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUs1cW9PTzZCMDVReUVNNkNORnZWS1RCbThTUUZlaTIzYk1uSHZEZGRjV2NBNGVvdm12Vzg3OUp6dkN1OVpmdGJ2VDNNMldhYjlGUERKX3Z5UElEckJhek1jcjFYU3lSTFJUdVNhbjFtY2tKMWY5NEVjRkRVU0NXSlIzT24?oc=5",
-        "icon": "",
-        "date": "Tue, 22 Dec 2026 16:28:28 GMT"
-      },
-      {
-        "text": "Kwankwaso Accuses Kano Gov Yusuf Of Undermining National Unity With Religious Remarks - TVC News",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMFNpcXdXVmY0aXV2WnFjd3NMMVVrb1dWa19Cd3Z3Z0VzM0tEMkk2RzdESlFDVkd0T25yR2o1am5LN2xNckZRdTg3VVo5Tk5VaHNjMVB6TjJIUXVRMUY0TFNiTHpFQllVaDlBSklnNFZfNS1pcGRVOVQ3LXMxQ2pWendEMUhuZWFZN2VvQnFjOWhYYWd2WW81VkM2eGY4N194UGVKTnRIeVZHNjJxcUE?oc=5",
-        "icon": "",
-        "date": "Tue, 22 Dec 2026 10:40:00 GMT"
-      },
-      {
-        "text": "NDC Warns Members May Defend Themselves After Attacks in Lagos - Nigeria Info FM",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVXB1SDQzbFlnSmFuQTI2bHN3a1A3c2ZrYjhfU1FlYl9MTk1MbVNybmU1VjhXbFcwLTcyOC1vQW1qbXJ3YVVZS3phUDdHNWdLZUQ0RHpmOGU5U19BeTZhdUEzWG4yUnA5NTQxUkhGTzV6OENKLURvX2JYTEZST1VfM05xTl9fNmxyVGUwTmItQWdyTnF6Y3RaOFNyTldrN2F4YmJDUHBaQUNjVEF0YWVJ?oc=5",
-        "icon": "",
-        "date": "Tue, 22 Dec 2026 16:20:31 GMT"
-      },
-      {
-        "text": "Why Nigeria needs fundamental reset- Makinde - The Guardian Nigeria News",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WS1gxZFB1Tlh2RmprSERoNmxUMUZkaEpITHN1ZVRyWG5aR2l2eFp6eTk1WHNtZnhUVHZhUlhoOU90dzFTR0lvaVRjeS0xenF0eXUzaVVJZjFsWm55aFd2YlM5RmI5Y1BFaWlQQWNRQVBGdjdockVCRmlCV2VKUQ?oc=5",
-        "icon": "",
-        "date": "Tue, 22 Dec 2026 14:32:20 GMT"
-      },
-      {
-        "text": "Lagos state governorship candidates: Contenders for di 2027 elections - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EWE13WHd4Wk1ocDY5dWdjbUladEdZWGVvZ2dnd0JybzUtSWtEU2dvYnZnMVI0cTZwUG5ZdVBxbUMtSlZFbTg3UVlnMjFvdWJLQWk3eHcwMmlubjdGLVHSAWNBVV95cUxNdnBYSjJTMHFtc0JhbnRhQjF4d2Z3VFpLUTU0TDNMTEMyZ2RhX2ZIV3E5SDlQdi1UeHMzNHNQVmVmMUVPUU8tamRPX2IwR1VIaTRWY0RJU0xyblNNOVI3NEpqMTA?oc=5",
-        "icon": "",
-        "date": "Mon, 21 Dec 2026 06:36:05 GMT"
+        "date": "Tue, 22 Dec 2026 17:44:24 GMT"
       },
       {
         "text": "Kwankwaso slams Kano gov over religious remarks against Peter Obi - Punch Newspapers",
@@ -447,49 +477,37 @@
         "date": "Tue, 22 Dec 2026 11:35:32 GMT"
       },
       {
-        "text": "Governor Makinde Receives Media Award Ahead of Elections - Voice of Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNanJMeFBlM2R1MXROSGZGMU9xdEFHYU51RndzSWtoM3FILXJ6YlIyYkVQaWlXTVVzYWt0Z0NURmFPLVhIV05mbjRmMXIzR0s4bThzREJ1SFl6dzBPVWQwQVp4aUJSOURiWHl2UFUtLVdhSFliTHlGc192NHF4bjdHUkVR?oc=5",
-        "icon": "",
-        "date": "Tue, 22 Dec 2026 17:44:24 GMT"
-      },
-      {
-        "text": "Rivers State governorship candidates for di 2027 election and wetin you need to know about dem - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FZ2w2RUFuVGR2UjlVM2MwNGhWeDc5NjNKNThYZUtSN2ozellkdFhkTDcwZjNSMFNBT1BDSTh3aWhxMGhzVWhtTGxVRWRxOHkwQng1OU11U3VPQ3NVTGfSAWNBVV95cUxOUGRZYXMtaVNwYW1ac0VlUk1nWXdmWEdRMW5TcEdneDNDZXpSb0NLTkYzZ2p0WktFR2hLaDNmanQ3MFlJU0xtdVcwMlFhU1dKZDlzLVF2VDBlM0NrWHl6SnZUV3M?oc=5",
-        "icon": "",
-        "date": "Mon, 14 Dec 2026 08:00:00 GMT"
-      },
-      {
-        "text": "Speaker Tajudeen Hails Akwa Ibom Governor’s Development Strides - Voice of Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdjlMcFNfcnp6Q1FfTk51UDEzU2dIbU1tTnhqSVFuaV96R3ZBeVRsYkhzQnVnbGVfcXV0ck02NjJVMUlJYm5zeE1UTUw4Z0kyYW04MW45eXdTS0h2VWFFNXA4XzVtRm1pVGRqbGo5UHk1SHlZYXBRWnQ0cDhmYUVNX0JDYzRPOXNZMnc?oc=5",
-        "icon": "",
-        "date": "Tue, 22 Dec 2026 13:30:23 GMT"
-      },
-      {
         "text": "Kebbi Governor Pledges Swift Completion of Malando-Warrah Road - Voice of Nigeria",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX0YxeGx0dGVGUlVVZEhCd3FpdXFkTldIcGU0Tk9ZTll2cUVHQ01QeE5wdFdzcEp3aG1tQ3FJb3BZdUhscnZxTGVFVWNGTzFkY2g4Sy1HVVpuR3ozTXJDN2s3d0xHanpGRG02SlU1ZUdMRFZsUi16blRjOGNnaTh1SDQ3X1JLNTdtTlE?oc=5",
         "icon": "",
         "date": "Tue, 22 Dec 2026 12:17:12 GMT"
       },
       {
-        "text": "Kaduna Governor Presents N990.53bn 2027 Budget - Voice of Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81NUw0TXJQM25LZjAtVmJPbVlEQUZqVE5FeW9EeF91czhhVEQyRnU0SmlNUGFRankzeG92MXZNeTNJbGM5bGpZZHZ2dW1WQy1paWZLb3FqSEFBOXFJcVNJM1h4eFpiOE5FcVNF?oc=5",
+        "text": "Kwankwaso Accuses Kano Gov Yusuf Of Undermining National Unity With Religious Remarks - TVC News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMFNpcXdXVmY0aXV2WnFjd3NMMVVrb1dWa19Cd3Z3Z0VzM0tEMkk2RzdESlFDVkd0T25yR2o1am5LN2xNckZRdTg3VVo5Tk5VaHNjMVB6TjJIUXVRMUY0TFNiTHpFQllVaDlBSklnNFZfNS1pcGRVOVQ3LXMxQ2pWendEMUhuZWFZN2VvQnFjOWhYYWd2WW81VkM2eGY4N194UGVKTnRIeVZHNjJxcUE?oc=5",
         "icon": "",
-        "date": "Tue, 22 Dec 2026 12:07:09 GMT"
-      },
-      {
-        "text": "Nigerian Army Seeks Stronger Ties with State Governments - Voice of Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVVhNOXM5VmVqQllibVZkcDFjTTF0MmZNMkR6T2NreldYRGw3RGR2QlFjTTI1d180aGhUcE5UeHFsSXVmaEZLd2xPUXc1Z2Y0LTRjZzJfaFNiejFOVnVIN0VCU0hoSGItSUdPSWtxV0x1bzdiMXU1ZXNReEppeHhRaDhB?oc=5",
-        "icon": "",
-        "date": "Tue, 22 Dec 2026 16:17:50 GMT"
-      },
-      {
-        "text": "Makinde calls for fundamental reset, return to true federalism - Tribune Online",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkNSRHRCa3VWbFd5eFdEZGRmWWk5QnpoeVVMU3hGSHFwajZUWVBGOFE2ZXFSc010QWVVczQ2U2RaVm56NVg3dloxTEtFc1ZGSktwQ0x4M2FKeGd6aDBTMHNObDVBaWtxTVFJTWQ0Rl9EbGFUSHEwRUJ4MXgwOWpPTXR6dDY1MlROVXlVckdXWWV2WkJw0gHuAkFVX3lxTE5jSksyTWVfWkZXUWl4WnBOZFFtMGxpc1pyMTQtNFVUTjJEeThHc1FLeDRta3YtMnhvLXdQNDdaU0ViNFpxNS1qRnpSM3pCLWFiM3VBdGRXeG5xM05vY1VVTjh6b3dSWnVYb1ZiZk9mMGJ0WklxV0d2QklrZW5sWjdXZnJKUnBMcFRmZTROQ19qdWpFZlNFN3ZtUUxuMUtsMHRHa3YyVWxCRkdiY0Nyb1haeHgwX0tVVFBGWUtjTkIxTlNLejN3UVVsZ2RVSTZPSEt6U09EU3hpTVNTcEM4WFpsMDhlTHFreHM1RHhjWDNsZG5mMkVaTUhINFNwR0F5OUZYSTRGLVZnLTJfa09DS2dzVEpZeFZieWxIamR6QUVSZDBiUWVuVnZ4SWhkRW1yVDFTYldoYm50SUljN004UmZUTVlvbTFlRjBLaXYyU2NINm5DSmJwazJzQWpTeDM5M25zempYbEx6WHhvT1NhUQ?oc=5",
-        "icon": "",
-        "date": "Tue, 22 Dec 2026 16:50:00 GMT"
+        "date": "Tue, 22 Dec 2026 10:40:00 GMT"
       }
     ],
     "sports": [
+      {
+        "text": "'What happened to us can happen today' - Man Utd's relegation warning",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg",
+        "date": "Wed, 23 Dec 2026 06:57:24 GMT"
+      },
+      {
+        "text": "Ipswich close to appointing England assistant Barry",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28fe/live/cb029730-fe41-11f1-8688-0350b5f56099.jpg",
+        "date": "Tue, 22 Dec 2026 20:19:51 GMT"
+      },
+      {
+        "text": "Kerr to rejoin Chelsea - just six months after leaving",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
+        "date": "Tue, 22 Dec 2026 19:28:20 GMT"
+      },
       {
         "text": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
         "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
@@ -503,34 +521,28 @@
         "date": "Tue, 22 Dec 2026 19:46:42 GMT"
       },
       {
-        "text": "Ipswich close to appointing England assistant Barry",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28fe/live/cb029730-fe41-11f1-8688-0350b5f56099.jpg",
-        "date": "Tue, 22 Dec 2026 20:19:51 GMT"
-      },
-      {
         "text": "Six members of Maradona's medical team guilty of contributing to his death",
         "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
         "date": "Tue, 22 Dec 2026 17:58:06 GMT"
       },
       {
-        "text": "Kerr to rejoin Chelsea - just six months after leaving",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
-        "date": "Tue, 22 Dec 2026 19:28:20 GMT"
-      },
-      {
-        "text": "Man City appeal hearing concludes - this is what happens now",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg",
-        "date": "Tue, 22 Dec 2026 10:39:11 GMT"
+        "text": "Who am I? Plus today's other quizzes",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+        "date": "Wed, 23 Dec 2026 07:07:41 GMT"
       },
       {
         "text": "Sunderland want Amad return - Wednesday's gossip",
         "url": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ff/live/6893cb20-fe49-11f1-b462-6bbda1ac84cb.png",
         "date": "Tue, 22 Dec 2026 21:18:22 GMT"
+      },
+      {
+        "text": "Man City appeal hearing concludes - this is what happens now",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg",
+        "date": "Tue, 22 Dec 2026 10:39:11 GMT"
       },
       {
         "text": "Arsenal and Palace last U21 sides to exit EFL Trophy",
@@ -545,28 +557,28 @@
         "date": "Tue, 22 Dec 2026 16:41:08 GMT"
       },
       {
-        "text": "Ruiz leaves Brighton after only four months",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg",
-        "date": "Wed, 23 Dec 2026 00:14:21 GMT"
-      },
-      {
         "text": "The teenager capped by three countries and tipped to replace Kane",
         "url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg",
         "date": "Tue, 22 Dec 2026 07:31:03 GMT"
       },
       {
-        "text": "Bellingham takes nan as he is honoured by hometown",
-        "url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png",
-        "date": "Tue, 22 Dec 2026 17:29:46 GMT"
+        "text": "Ruiz leaves Brighton after only four months",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg",
+        "date": "Wed, 23 Dec 2026 00:14:21 GMT"
       },
       {
         "text": "Rangers hit with ticket sanctions over fans' pyro use",
         "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff8d/live/50467ee0-fe1d-11f1-8a12-ff4890b186c7.jpg",
         "date": "Tue, 22 Dec 2026 15:42:35 GMT"
+      },
+      {
+        "text": "Bellingham takes nan as he is honoured by hometown",
+        "url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png",
+        "date": "Tue, 22 Dec 2026 17:29:46 GMT"
       },
       {
         "text": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
@@ -581,34 +593,22 @@
         "date": "Tue, 22 Dec 2026 00:06:14 GMT"
       },
       {
-        "text": "Man Utd target Watkins has 'no interest' in Premier League return",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg",
-        "date": "Tue, 22 Dec 2026 10:12:36 GMT"
-      },
-      {
-        "text": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4b3/live/d32eaa50-fa29-11f1-89f2-4ff09550d950.jpg",
-        "date": "Tue, 22 Dec 2026 09:37:14 GMT"
-      },
-      {
         "text": "Richarlison agrees to join Trabzonspor from Tottenham",
         "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
         "date": "Tue, 22 Dec 2026 13:27:14 GMT"
       },
       {
-        "text": "Rooney to star in new BBC football quiz show",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0319/live/7c7d2810-fd64-11f1-9a65-0bf1ce1069b4.jpg",
-        "date": "Tue, 22 Dec 2026 08:00:07 GMT"
-      },
-      {
         "text": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
         "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d2e/live/3f08df20-fd90-11f1-857b-116d6e26972c.jpg",
         "date": "Mon, 21 Dec 2026 22:52:40 GMT"
+      },
+      {
+        "text": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e93/live/ced2b010-fd93-11f1-857b-116d6e26972c.jpg",
+        "date": "Mon, 21 Dec 2026 23:30:04 GMT"
       }
     ]
   }
