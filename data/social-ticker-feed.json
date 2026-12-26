@@ -1,18 +1,12 @@
 {
-  "updatedAt": "2026-12-25T18:16:38.766Z",
+  "updatedAt": "2026-12-26T00:51:57.282Z",
   "stacks": {
     "global": [
       {
-        "text": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-        "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
-        "date": "Fri, 25 Dec 2026 13:03:48 GMT"
-      },
-      {
-        "text": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-        "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
-        "date": "Thu, 24 Dec 2026 20:56:02 GMT"
+        "text": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+        "date": "Fri, 25 Dec 2026 23:21:36 GMT"
       },
       {
         "text": "China warns of global economic chaos over US chip law",
@@ -21,10 +15,10 @@
         "date": "Fri, 25 Dec 2026 14:01:20 GMT"
       },
       {
-        "text": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+        "text": "US storms leave thousands without power and travel disrupted on Christmas Day",
         "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-        "date": "Fri, 25 Dec 2026 17:30:13 GMT"
+        "date": "Fri, 25 Dec 2026 21:15:05 GMT"
       },
       {
         "text": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -33,28 +27,22 @@
         "date": "Fri, 25 Dec 2026 16:09:00 GMT"
       },
       {
+        "text": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+        "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+        "date": "Fri, 25 Dec 2026 19:26:38 GMT"
+      },
+      {
         "text": "Demand for cash jumps in Canada after cyber-attack warning",
         "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
         "date": "Thu, 24 Dec 2026 19:16:27 GMT"
       },
       {
-        "text": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-        "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df51/live/64baff90-007f-11f2-9fe4-03042059f9c8.jpg",
-        "date": "Fri, 25 Dec 2026 17:00:53 GMT"
-      },
-      {
         "text": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
         "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
         "date": "Fri, 25 Dec 2026 00:22:28 GMT"
-      },
-      {
-        "text": "Belgium's king uses Christmas message to call for end to political crisis",
-        "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
-        "date": "Thu, 24 Dec 2026 16:58:08 GMT"
       },
       {
         "text": "DR Congo floods kill at least 115 in Kinshasa",
@@ -75,6 +63,12 @@
         "date": "Thu, 24 Dec 2026 16:40:54 GMT"
       },
       {
+        "text": "Belgium's king uses Christmas message to call for end to political crisis",
+        "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
+        "date": "Thu, 24 Dec 2026 16:58:08 GMT"
+      },
+      {
         "text": "Australian mainland set for first white Christmas in 20 years",
         "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa32/live/d2333ba0-ffc1-11f1-857b-116d6e26972c.png",
@@ -93,37 +87,55 @@
         "date": "Thu, 24 Dec 2026 15:31:12 GMT"
       },
       {
-        "text": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-        "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
-        "date": "Thu, 24 Dec 2026 12:35:23 GMT"
-      },
-      {
-        "text": "Singapore bus driver shot dead by police after dramatic expressway chase",
-        "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
-        "date": "Thu, 24 Dec 2026 04:06:39 GMT"
-      },
-      {
-        "text": "US and China agree to extend trade truce by six months",
-        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-        "date": "Thu, 24 Dec 2026 14:25:11 GMT"
-      },
-      {
-        "text": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-        "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
-        "date": "Thu, 24 Dec 2026 03:20:17 GMT"
-      },
-      {
         "text": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
         "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg",
         "date": "Thu, 24 Dec 2026 19:53:56 GMT"
+      },
+      {
+        "text": "Where's Santa? Trump answers kids' calls to Norad tracker",
+        "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506d/live/bad93d80-ffec-11f1-b462-6bbda1ac84cb.jpg",
+        "date": "Thu, 24 Dec 2026 22:55:49 GMT"
+      },
+      {
+        "text": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+        "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/141a/live/de226390-ffc2-11f1-b462-6bbda1ac84cb.jpg",
+        "date": "Thu, 24 Dec 2026 17:33:06 GMT"
+      },
+      {
+        "text": "Why talk of US military action against Cuba is growing",
+        "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
+        "date": "Thu, 24 Dec 2026 19:30:36 GMT"
+      },
+      {
+        "text": "Why are tensions high between the US and Cuba right now?",
+        "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+        "date": "Fri, 25 Dec 2026 14:55:53 GMT"
+      },
+      {
+        "text": "The Nairobi roundabout home to 50 churches",
+        "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4781/live/1e7b2140-ffb7-11f1-83aa-1be806eb3ef7.jpg",
+        "date": "Fri, 25 Dec 2026 00:09:13 GMT"
       }
     ],
     "africa": [
+      {
+        "text": "Love Is Blind South Africa fuels debate over paying bride prices",
+        "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2883/live/b458ef40-ffca-11f1-857b-116d6e26972c.png",
+        "date": "Sat, 26 Dec 2026 00:02:20 GMT"
+      },
+      {
+        "text": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+        "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+        "date": "Fri, 25 Dec 2026 19:26:38 GMT"
+      },
       {
         "text": "The Nairobi roundabout home to 50 churches",
         "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
@@ -159,12 +171,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cw1mm9vyv0yzo?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/901d/live/96d001a0-feeb-11f1-857b-116d6e26972c.png",
         "date": "Wed, 23 Dec 2026 16:21:39 GMT"
-      },
-      {
-        "text": "Kenya declares itself free of Ebola after 42 days with no new cases",
-        "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
-        "date": "Wed, 23 Dec 2026 11:09:01 GMT"
       },
       {
         "text": "Somalia's national airline is back, but for how long can it stay airborne?",
@@ -237,12 +243,6 @@
         "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bea7/live/bb10b1b0-f91c-11f1-82c0-4df17a7fd7e0.jpg",
         "date": "Wed, 16 Dec 2026 09:35:20 GMT"
-      },
-      {
-        "text": "Six-game ban is sad and weird - Springboks' Erasmus",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd69/live/01e57400-f7d7-11f1-81eb-0b0948ae7bf8.jpg",
-        "date": "Mon, 14 Dec 2026 16:25:43 GMT"
       }
     ],
     "nigeria": [
@@ -381,58 +381,16 @@
         "date": "Mon, 21 Dec 2026 06:36:05 GMT"
       },
       {
-        "text": "Sanwo-Olu wishes Lagos residents peaceful Christmas, reflects on state’s development - Premium Times Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd0x2WkZXM0J1RU1lU1IzeHBwWDhkaFFFa1F2MUVsMmJQRy1GYmhQV2Fzamh2X2lFVG1ndGlFR2JwVEkxWUFhZmZEaXMydWFVMVJreHhwdW1PZDN1VUVHbGtQQUt4OEo0eGVUaVRVMEY2RkpZRWh2dFQ0dWJyRzFzUm82Wm5hdE1UaVNpN2tfRjRvRVNZX3l6ZmVEakN5TDhzYUVWVFlHbUF5bXUwX2h3VW1DeXlVVkI5azNYVmJKNXItUUhtMHRfNHdQbWp6THRpZVdidEozRm85QWZSdllR?oc=5",
-        "icon": "",
-        "date": "Fri, 25 Dec 2026 08:28:35 GMT"
-      },
-      {
         "text": "Christmas: Govs Call For Peace, Unity, Religious Tolerance Across Nigeria - Channels Television",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0htRFAwOWtxLXlkTUJ6ZVV3djY4OUVpNHZzNnZTdGJ2QkMxa1V0SDhKUTRWbkdCRzExOE1Rcm5JT1JUMDM4S3BWajBCSnRkUzVmcHpSYktIT3lrQ01GTGJ6LUFTSWs1cl85VDRSMGpOUFhxZFhhYlp3RnZXcGxTTEVoSml0UXRhYVkxa2ZOSVFvTldzZjRyQnVVdURjX1BzV3dfRlB3a0dfVkZra3c?oc=5",
         "icon": "",
         "date": "Fri, 25 Dec 2026 11:13:44 GMT"
       },
       {
-        "text": "Christmas: Nasarawa Governor Urges Promotion of Peace, Unity - Voice of Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUFdCSWVoUG5XdHRZWGlEYi1aRE5zOXhtYlVHZnJQR0pNU0ozZXF3dXBJYkp6NmNvd3hmaUZBbkx1V1RmZ1dONUVURm5KVXY3WlBrZGpuSHlLYTFiSkhrSGhab1ZsV2NBMXNrTUZFNGhSQWtxNmliODVXUVEtVTdoazh6cUE?oc=5",
+        "text": "Sanwo-Olu wishes Lagos residents peaceful Christmas, reflects on state’s development - Premium Times Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd0x2WkZXM0J1RU1lU1IzeHBwWDhkaFFFa1F2MUVsMmJQRy1GYmhQV2Fzamh2X2lFVG1ndGlFR2JwVEkxWUFhZmZEaXMydWFVMVJreHhwdW1PZDN1VUVHbGtQQUt4OEo0eGVUaVRVMEY2RkpZRWh2dFQ0dWJyRzFzUm82Wm5hdE1UaVNpN2tfRjRvRVNZX3l6ZmVEakN5TDhzYUVWVFlHbUF5bXUwX2h3VW1DeXlVVkI5azNYVmJKNXItUUhtMHRfNHdQbWp6THRpZVdidEozRm85QWZSdllR?oc=5",
         "icon": "",
-        "date": "Fri, 25 Dec 2026 10:34:53 GMT"
-      },
-      {
-        "text": "Nigeria needs government of national unity, competence – Makinde - Tribune Online",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQUlfYjBhVmR4Qnk4WHQyMjkzejB6U0pOc096TDJTUVN5VXNhSlJaSHpjSmxTOTkwTDU2WFQtcllvOVBUZ2JENEhLUkh0dHJPc1o2bWlTNlFPZ3NDMVBKbU8xTnV0aElJemxDNHJSTVJSX1NqZ29DY3k3SUFsU0NGZEhxdUt0alNJNmVKUmFwRk5vSmdX?oc=5",
-        "icon": "",
-        "date": "Fri, 25 Dec 2026 11:40:06 GMT"
-      },
-      {
-        "text": "Attack on Amaechi: Police begin investigation into violence for Rivers state involving ADC Vice Presidential candidate - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkV21MYzVFejRtUW1nemttSFNlRDFIcUVIUklZa1llWlNZU0FiekoxSjBBSkFqendCMk9OVzZ5NGtPUUJlODAwWFZ5ZktPX2N5YnR4Vm1laFBGdU1oVmfSAWNBVV95cUxQd1B6ODlWNng1SUtuSmZad0VXTjYwelBERUdEY0JDMjRoQ0JLcHhmVWhvMExNelZnX3VpN2dqQWduLXFpX0p2am9yZmRQMXo0OTVUTTlvckE5YzVIUXliMkFNWjg?oc=5",
-        "icon": "",
-        "date": "Fri, 25 Dec 2026 13:02:05 GMT"
-      },
-      {
-        "text": "Ajaokuta Steel Revival: Gov. Ododo Hails Tinubu’s Commitment, Says Nigeria Has Moved From Promises To Implementation - Federal Ministry of Information and National Orientation",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQnNTUWNwZlZQZGRocEZxLWNCazAxWFJ4eDhnSDAtTG9YOGdKR3dfeWRzMGhyMTJEVndsQnVYWlFoUUlSMzRUMzJkcThhYzVYTnp6a3B5bzVzVkJJWGk2Ny1UNWlHZEJhNno2NFYtMUQ3ZGVHY2R1SFZqTGN2MG5YQ2d1V1BhSzZTS3VSMTAxV190U1lLRVlEb0xjZFRNakhiUWZwdDIzY2g4ejBzOHlrbkhYU1VfenlGSlNla0xTTmlzWEhZQXZYZ2g4R1RqSGM?oc=5",
-        "icon": "",
-        "date": "Tue, 22 Dec 2026 15:10:00 GMT"
-      },
-      {
-        "text": "Christmas: Mbah Urges Nigerians To Prioritise Unity, Peace Ahead Of 2027 Elections - - TVC News",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSW9jTlktSFdLbi01UWtzTEVTZDMxTVM0Tm9DeHZLcnFxNF9ZWnI1NUt1RzZnQ2ZpNWF6SXpyT2d6N001YlFZc0ZzYVF0RElBYmNqSTBvT0U3bFVXWFg0NzVidlpmWDVVU2NWQ3RIYlhKOTUtZC1icEhtQjdVSGxDdUVlaU1pMm93Uk9rUWwzV3BZci1lajV3UDZHN2F3QTByYk5aVTBZbw?oc=5",
-        "icon": "",
-        "date": "Fri, 25 Dec 2026 10:15:00 GMT"
-      },
-      {
-        "text": "Kano court invasion: Lawyers demand immediate arrest of Kwankwaso’s son - PM News Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdUkzMW1IRjUtYmp0QTZQN2hJd1RzZExybGJuRTQ3bHA5bjdHajktUmxISXlDMFVwQUtKUnpvZ1pvek16dklqTE90NW1OTVdyaTdhNU52S3lsMndLbE1QSDlzTmtrTjVQYTBoNnF3aWNZWDBfUGhJRUhqcGw0NF9vcFZUSlZNVG9xb1plLWtJN19naWtnclo1dUJDRS1abjNWUGZHQ2M4enJvN2M?oc=5",
-        "icon": "",
-        "date": "Fri, 25 Dec 2026 16:18:13 GMT"
-      },
-      {
-        "text": "Christmas: Abiodun urges Nigerians to show love, compassion, rededicate to nation-building - The Guardian Nigeria News",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2s3SS1XTzFiMzBaZlladmF0MC1aWTBjcUNoRnhYTmZFTTR0WnI4MmFQWG1rNHRKWEVvWnp5ZnlmbDVDWHFXdUJtVG8wT3AzYXRkQlo4WXlTamk2MnRwSlB4V21QUjVkSXo2SENPUnhydFhkbURQY3ZPTkxUN1hCY1RVTENuM0ozY05QTG8yX0pPNWVkM1kyUEk0V2hRenl6cWM0eU9HMTBrR1YwVWl0ZU5ZUQ?oc=5",
-        "icon": "",
-        "date": "Fri, 25 Dec 2026 07:01:09 GMT"
+        "date": "Fri, 25 Dec 2026 08:28:35 GMT"
       },
       {
         "text": "Akwa Ibom Governor Reaffirms Commitment to Compassionate Governance - Voice of Nigeria",
@@ -441,22 +399,46 @@
         "date": "Fri, 25 Dec 2026 16:01:27 GMT"
       },
       {
-        "text": "Makinde@59: Vote beyond party loyalty, Lagos APM candidate tells Nigerians - Tribune Online",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2ptM2UydGU3NTloTEVrUko2TEVOMG1IVTZVNkkxX0wxYTlQN3E4QngzMjYtLVA4VjB6cDJsYWpHcU5VS3hwNENvRFgwd1ZXazJ3VU5hcVFncUM5YlgwcU14V0NXVjd0T2JuS3U1di1qOWdrUFRJb1FGaGJsRUVvdklSMGoyLWRmTUFiTzZVS2tyNFJXS0c3WmVlODVtZjVUOHc?oc=5",
+        "text": "Delta deputy governor commends residents for supporting APC - Peoples Gazette Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRzJFd01oTUdKNlBoVjJMaWp1dmVYVjNGM2NNZ0lCcldvSEVWSExBOS0yWUpyVkhTT3N6S0NrMFFQbUtwWXM5M2hQMnFVZmZJWXJtUGJKS0x1UkFTa2NmRWtnMzNtV09UVTJRS1RzR1VHVnhNYlRzNlR2Z1ZfOXhCNVRUQnRHYXpYUVdJ?oc=5",
         "icon": "",
-        "date": "Fri, 25 Dec 2026 01:57:00 GMT"
+        "date": "Fri, 25 Dec 2026 20:48:45 GMT"
       },
       {
-        "text": "PRESIDENT TINUBU SIGNS INTO LAW THE STATE POLICE BILL - The State House, Abuja",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMUc4YkxRZTB2bEpQSTRtbUk3cVh0ZEZsLXgwS2g2SW1YVDk4bnF5bHFJRF80NGhLb3h1U0ppRDVLTGd4cy1JOExpSmlHVUFIeHFlcFZtdlBKTG5sM0dvcmVpbThBTTM4QURiZnhCOVFJUkZPME5UTVUycVlHMWZLaFNwb1pjX1U?oc=5",
+        "text": "Nigeria needs government of national unity, competence – Makinde - Tribune Online",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQUlfYjBhVmR4Qnk4WHQyMjkzejB6U0pOc096TDJTUVN5VXNhSlJaSHpjSmxTOTkwTDU2WFQtcllvOVBUZ2JENEhLUkh0dHJPc1o2bWlTNlFPZ3NDMVBKbU8xTnV0aElJemxDNHJSTVJSX1NqZ29DY3k3SUFsU0NGZEhxdUt0alNJNmVKUmFwRk5vSmdX?oc=5",
         "icon": "",
-        "date": "Tue, 08 Dec 2026 08:00:00 GMT"
+        "date": "Fri, 25 Dec 2026 11:40:06 GMT"
       },
       {
-        "text": "Nigeria Needs Fundamental Reset, Return To True Federalism, Says Makinde - Channels Television",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGNkNHlWMEVzQkF1Mmotdk9KVklEVUlyaTdYeldfVGhlTTFyVjlpWGljS2ZEQUYzZFNUeTZXUS1RWk5lcTV5elhuV1V4UFU0TVFhSF9OcThjSDUwaHhRQ2ZMMWFqX1E1LUZySWVqaFU5OHlveFNkXzMwcW8tTGFNVG1jWDZoUV82OXJZb3hFNFlGS3gwTHdXaFNHLVQ3WUNSbDBzNFYwVnQ3SmVCZ1E?oc=5",
+        "text": "Nigeria’s strength lies in unity, not religious differences — Gombe gov - Punch Newspapers",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVdYcmJOU1E4QVplejE5azVMdHlDcDVHTDF1ZEhXOGViQmR3dGpna09QaG90TmxZcVBPQUQ2cUxvTTNCZDI3ZEJOcHU2RldFT1p4dGQxVHBES25fOVhmVFNab0hweGVYVzVKYWhUdlZsQUlreHk0ZjZBcWw2RkU1cXZXS3FLTWZvV0l4Y0V1bl9RQVZoMDJj?oc=5",
         "icon": "",
-        "date": "Tue, 22 Dec 2026 15:23:33 GMT"
+        "date": "Fri, 25 Dec 2026 21:22:30 GMT"
+      },
+      {
+        "text": "Mbah Urges Politicians, Supporters To Embrace Peace As Nigeria Enters Election Season - AIT LIVE",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVFZZM04wY2YzT21FNXA0SVhnOTQyeHhTZnh3dWFoZGVEcXUwUFdFVEo2MFM4WHFLczBQTnBIY2JPaUI5T183Wk5rR2hENkx0a292OW9QU3I4U2s2eHBTMWpsQXNWVGZvbENxMUEwUkdWZ0ttU2pibVUxRGFPUGRDcHIzemFSblJhWUs1OUl6MnlpNFpqUDIxUVd5T1pDMkV3TEZ1UA?oc=5",
+        "icon": "",
+        "date": "Fri, 25 Dec 2026 13:48:41 GMT"
+      },
+      {
+        "text": "Battle for Kano - The Nation Newspaper",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4a3VUelFyZ0xLUUdPaW1NVHYycXl2S1VOOTRqeFRHQXFyV3lQMy02STUzc3JWenRaS1NiVTF0anZLV1VLM3I3OEUxd1VRWjRZbXd2TjdNdGtYd9IBX0FVX3lxTE5EekFmdjFXQS1nc2kwLUJkQkJnSzZsekRaZGQ1bktjYkRtLVp1eXdhU1BBZXRfb0s2Q3RvcFlTeGIwazlQMk1HTVZxNWY2WVpnR3NtMGwyNkJCSXhyWXB3?oc=5",
+        "icon": "",
+        "date": "Sat, 26 Dec 2026 00:03:54 GMT"
+      },
+      {
+        "text": "Ajaokuta Steel Revival: Gov. Ododo Hails Tinubu’s Commitment, Says Nigeria Has Moved From Promises To Implementation - Federal Ministry of Information and National Orientation",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQnNTUWNwZlZQZGRocEZxLWNCazAxWFJ4eDhnSDAtTG9YOGdKR3dfeWRzMGhyMTJEVndsQnVYWlFoUUlSMzRUMzJkcThhYzVYTnp6a3B5bzVzVkJJWGk2Ny1UNWlHZEJhNno2NFYtMUQ3ZGVHY2R1SFZqTGN2MG5YQ2d1V1BhSzZTS3VSMTAxV190U1lLRVlEb0xjZFRNakhiUWZwdDIzY2g4ejBzOHlrbkhYU1VfenlGSlNla0xTTmlzWEhZQXZYZ2g4R1RqSGM?oc=5",
+        "icon": "",
+        "date": "Tue, 22 Dec 2026 15:10:00 GMT"
+      },
+      {
+        "text": "Attack on Amaechi: Police begin investigation into violence for Rivers state involving ADC Vice Presidential candidate - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkV21MYzVFejRtUW1nemttSFNlRDFIcUVIUklZa1llWlNZU0FiekoxSjBBSkFqendCMk9OVzZ5NGtPUUJlODAwWFZ5ZktPX2N5YnR4Vm1laFBGdU1oVmfSAWNBVV95cUxQd1B6ODlWNng1SUtuSmZad0VXTjYwelBERUdEY0JDMjRoQ0JLcHhmVWhvMExNelZnX3VpN2dqQWduLXFpX0p2am9yZmRQMXo0OTVUTTlvckE5YzVIUXliMkFNWjg?oc=5",
+        "icon": "",
+        "date": "Fri, 25 Dec 2026 13:02:05 GMT"
       },
       {
         "text": "Minister Hails Governor Eno’s Visionary Tourism Development Leadership - Voice of Nigeria",
@@ -465,10 +447,28 @@
         "date": "Fri, 25 Dec 2026 17:28:33 GMT"
       },
       {
+        "text": "Christmas: Lagos APC, PDP urge unity, peaceful coexistence for nation-building - Peoples Gazette Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR1Nac0w1bE5Wb2xBTldtaVZ1STRhSzdTMkdhcE95dVpOdW5MVjMzcU9JMUtjc1RHZDEwWFhGdERaWk9MTEYyR1BTOF96VEE5N2VBS0dKYi16czhleGZzSjU2LTdDT1E5ZWhuZF9hT1NxMndfbEhfVUZhQ19KZW5sYkF6S0FCbk5JWUpnMzl5QTBOM1RzVjdMQVE3NWExMXpn?oc=5",
+        "icon": "",
+        "date": "Fri, 25 Dec 2026 14:00:11 GMT"
+      },
+      {
+        "text": "Christmas: Nasarawa Governor Urges Promotion of Peace, Unity - Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUFdCSWVoUG5XdHRZWGlEYi1aRE5zOXhtYlVHZnJQR0pNU0ozZXF3dXBJYkp6NmNvd3hmaUZBbkx1V1RmZ1dONUVURm5KVXY3WlBrZGpuSHlLYTFiSkhrSGhab1ZsV2NBMXNrTUZFNGhSQWtxNmliODVXUVEtVTdoazh6cUE?oc=5",
+        "icon": "",
+        "date": "Fri, 25 Dec 2026 10:34:53 GMT"
+      },
+      {
         "text": "Rivers State governorship candidates for di 2027 election and wetin you need to know about dem - BBC",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FZ2w2RUFuVGR2UjlVM2MwNGhWeDc5NjNKNThYZUtSN2ozellkdFhkTDcwZjNSMFNBT1BDSTh3aWhxMGhzVWhtTGxVRWRxOHkwQng1OU11U3VPQ3NVTGfSAWNBVV95cUxOUGRZYXMtaVNwYW1ac0VlUk1nWXdmWEdRMW5TcEdneDNDZXpSb0NLTkYzZ2p0WktFR2hLaDNmanQ3MFlJU0xtdVcwMlFhU1dKZDlzLVF2VDBlM0NrWHl6SnZUV3M?oc=5",
         "icon": "",
         "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "text": "President Tinubu Lauds Ganduje’s Contributions to Nigeria’s National Development - Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEVhUVFkcHh0bExnQUM2bWpIc1VBUGhmLXBaTXc5NDRMdkFpa25rSFhMOTdpVGE0eENkWGNDVlI5S0lGclhyVnlvdGtZSTdBWVlxaHFGc28tSzN3bF95eVNfbDk1aHZwalRrUkg1VDNxT3dsX3FyTFJFZFZqWFZDQzA3VkYzZno3Z3V5QVVfOWxTYy12UW5jX3RNdUFFWDA?oc=5",
+        "icon": "",
+        "date": "Fri, 25 Dec 2026 19:48:37 GMT"
       },
       {
         "text": "Christmas: Governor Zulum Donates Food Items to Borno Christians - Voice of Nigeria",
@@ -483,10 +483,10 @@
         "date": "Fri, 25 Dec 2026 10:34:38 GMT"
       },
       {
-        "text": "President Tinubu Arrives in Lagos for Holidays - Voice of Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUzBqbXlzeGpzaHh6VWI1UzhFcF9NV3lWSjR3T1NOa3B1UjU5Q3M0bjdtZ1lVV1FOZTQzdHhwbUQ3SHFNU2dQbGhNaC03RFU5cnFNNmNxYnQ2Wkp6M1BTRVR4STdISHF6Nnc3cG1reVN6dzVKTlIwMjhiN2FTLURkdEdmM0FNdlRQ?oc=5",
+        "text": "Rivers Violence: Police Boss Orders Investigation, Warns Politicians - Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU2w5enAxaXJ6ZU1fZndrOVRfc3NwZW1UWko0NVROdGl3cG82MUJBUTlWejBYbDdab3ZPT0FtS0tmaTZySk16UmFQZ28taC1SUUhYSVVOOHozLVFoYzFTTmVnczRmVW1iQzM0RVF6U2hyQjdtcUZ2ZnBGYXVTSEs0Y0tZSXZRUHdaVGZ3cUhyNA?oc=5",
         "icon": "",
-        "date": "Wed, 23 Dec 2026 17:59:26 GMT"
+        "date": "Fri, 25 Dec 2026 14:08:41 GMT"
       }
     ],
     "sports": [
