@@ -1,12 +1,48 @@
 {
-  "updatedAt": "2026-12-31T21:11:13.875Z",
+  "updatedAt": "2027-01-01T05:12:09.469Z",
   "stacks": {
     "global": [
       {
-        "text": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-        "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-        "date": "Thu, 31 Dec 2026 17:53:40 GMT"
+        "text": "At least 60 dead after avalanche buries Kashmir village",
+        "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+        "date": "Fri, 01 Jan 2027 01:43:18 GMT"
+      },
+      {
+        "text": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+        "date": "Fri, 01 Jan 2027 04:10:27 GMT"
+      },
+      {
+        "text": "'The toughest year for Cubans' - BBC reports from Havana",
+        "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+        "date": "Thu, 31 Dec 2026 21:09:02 GMT"
+      },
+      {
+        "text": "Trump says US working to get stranded Americans out of Cuba",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+        "date": "Thu, 31 Dec 2026 21:46:27 GMT"
+      },
+      {
+        "text": "Tornado hits LA as powerful storm upends California New Year celebrations",
+        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+        "date": "Fri, 01 Jan 2027 02:52:11 GMT"
+      },
+      {
+        "text": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+        "date": "Fri, 01 Jan 2027 01:08:55 GMT"
+      },
+      {
+        "text": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+        "date": "Thu, 31 Dec 2026 20:15:31 GMT"
       },
       {
         "text": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -15,28 +51,16 @@
         "date": "Thu, 31 Dec 2026 12:33:17 GMT"
       },
       {
-        "text": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-        "date": "Thu, 31 Dec 2026 20:15:31 GMT"
-      },
-      {
-        "text": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
-        "date": "Thu, 31 Dec 2026 08:35:33 GMT"
+        "text": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
+        "date": "Thu, 31 Dec 2026 17:09:13 GMT"
       },
       {
         "text": "Trump signs legislation to ban Chinese cars from US market",
         "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
         "date": "Thu, 31 Dec 2026 07:20:23 GMT"
-      },
-      {
-        "text": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-        "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
-        "date": "Thu, 31 Dec 2026 17:09:13 GMT"
       },
       {
         "text": "Tour bus crashes in Turkey, killing 23 and injuring 25",
@@ -97,33 +121,15 @@
         "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
         "date": "Wed, 30 Dec 2026 16:12:12 GMT"
-      },
-      {
-        "text": "California's Rose Parade postponed for first time ever over relentless storm",
-        "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-        "date": "Thu, 31 Dec 2026 18:59:27 GMT"
-      },
-      {
-        "text": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-        "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
-        "date": "Wed, 30 Dec 2026 15:32:19 GMT"
-      },
-      {
-        "text": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-        "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg",
-        "date": "Wed, 30 Dec 2026 08:25:19 GMT"
-      },
-      {
-        "text": "Resident investigated after eight killed in German building collapse",
-        "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a385/live/abb62910-0430-11f2-867a-3f6d23f2a099.jpg",
-        "date": "Wed, 30 Dec 2026 11:30:30 GMT"
       }
     ],
     "africa": [
+      {
+        "text": "South Africans turn to drones to help tackle sky-high crime rate",
+        "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f29c/live/c94afea0-0440-11f2-b462-6bbda1ac84cb.jpg",
+        "date": "Fri, 01 Jan 2027 00:38:44 GMT"
+      },
       {
         "text": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
         "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
@@ -159,12 +165,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6da3/live/c9bdccd0-03c0-11f2-b462-6bbda1ac84cb.png",
         "date": "Wed, 30 Dec 2026 03:31:51 GMT"
-      },
-      {
-        "text": "How a South African teenager ended up playing with England's 1966 winners",
-        "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b5f/live/4a319540-02e0-11f2-93fb-ad5532332e86.jpg",
-        "date": "Wed, 30 Dec 2026 11:16:57 GMT"
       },
       {
         "text": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
@@ -215,6 +215,12 @@
         "date": "Fri, 18 Dec 2026 00:17:57 GMT"
       },
       {
+        "text": "How a South African teenager ended up playing with England's 1966 winners",
+        "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b5f/live/4a319540-02e0-11f2-93fb-ad5532332e86.jpg",
+        "date": "Wed, 30 Dec 2026 11:16:57 GMT"
+      },
+      {
         "text": "The athlete who made history 11 seconds too late",
         "url": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c67d/live/98e627f0-f499-11f1-95e4-7551c3b45a6e.jpg",
@@ -237,12 +243,6 @@
         "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8cc/live/6d5379f0-0216-11f2-bd56-651598cca0c5.jpg",
         "date": "Tue, 29 Dec 2026 15:11:28 GMT"
-      },
-      {
-        "text": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
-        "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10df/live/a8b50b60-febc-11f1-83aa-1be806eb3ef7.jpg",
-        "date": "Thu, 24 Dec 2026 08:40:13 GMT"
       }
     ],
     "nigeria": [
@@ -387,22 +387,22 @@
         "date": "Thu, 31 Dec 2026 13:36:41 GMT"
       },
       {
-        "text": "Bago urges Christian pilgrims to pray for Niger, Nigeria - Peoples Gazette Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeUtiR1FZbHdHbU1VcUN0NVhwWVZFaEwzNjdSUDlZOEtEcV9WX1FaYnNWQzZ5VjJNbzM1M2NrVERFd0tBMlBETldfQ19aMEp0U0lTUzZZeXZSa3g5dEVzTFI0QlRaa21NTXEwVUFURWRIdHA3T251VnRIRzhjWUtaNXhZNFZsQQ?oc=5",
-        "icon": "",
-        "date": "Thu, 31 Dec 2026 17:21:19 GMT"
-      },
-      {
         "text": "The State House, Abuja - The State House, Abuja",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMUxjY0tmeWp4NW9KZ1dHbjRsdjhwZ2p3cHoxSEcteVlReTI5S2dKb1dxSDZ1VXJWUm51OXlkcUlVcXBpbE1PLTY3dVpITzcwUFRyamZqN3F2YmJDaEdENVkyZ2F0Z3loaGQwcy1XOWg0Vy03OTJPS1N0T3BobW50Tjhvazdsb2w5RzNibVh0eXVfQmxmUkJqY1l0X1pDRTBISTkzcmM4bEZxY09TbjVtWlNQQmNYMjV3SGQwcFRIeEpMM0xJaUxFdFZfMA?oc=5",
         "icon": "",
         "date": "Tue, 29 Dec 2026 16:43:20 GMT"
       },
       {
-        "text": "Abiodun Rewards Nigeria’s Best Teacher with New Car, ₦2.5m Fuel Allowance - The News",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUFlXN2lOcDZpOXl6T0t3cjZLb1RzZjBzelZCLVUwSlZNZEFXUWwxSExnUE9IQ1Rta1dFTV9Pd21xa2tXdVhmVnVsSi1uWnUwc2dSSnl5LTkwVVdIc1ZaUTNIMUt1YUczTXhCdHhhMkJ1ZFFvUEFpZXNLUjJ1VHRtVE1kZmtMRjBPNUVFS29ONzhPYUVrQkpEdUxrMDZ3LS1McXh4RW5EM09uN1pEeWlkQkpNNExQN1p2aEhfZ2JR?oc=5",
+        "text": "Nigeria’s Lagos State establishes University of Medicine and Health Sciences to train 3,000 healthcare professionals annually - Tech Review Africa",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbk1kMU9xQTkwOTNtWUE4b1VBbXdodVpBZHZ6MENQVFRkT3ZtQzczdW1QNXlDMTlfSlcxbFRFREVyeXN3Nk1VOWFOUm5PNl9WMk11SGZyaTRXMHNlNW51eGVWeWYwYmp1eGZXWW03Zkc1RWdQOVJkcFMySmw1djd4QjVlNXhDMTRRUnlkZkoxUjFpM25nZmV0T0VBS3dKRDF0YjY2cXF3b3hiallGbFRnR1lfOVhTWlJZa2hxaFMzbU40ajJXblRscWs2by1Kclo1UWZtdnh3VkVWdjV4bkw1M0p4WGFfa3Q0akpfVHdRMnVjWmox?oc=5",
         "icon": "",
-        "date": "Thu, 31 Dec 2026 17:23:31 GMT"
+        "date": "Thu, 31 Dec 2026 23:07:31 GMT"
+      },
+      {
+        "text": "Kalu, governors, Mark, Yayi to Nigerians: have a prosperous 2027 - The Nation Newspaper",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdEE2WGg1dXRQOXhGdzhGTWJ1c3VvV2IwM3gxQmM2VmRGWTlSNUVpRHVxRTNrMlV5QVh3U0lnc0xPWDBCUElvWGxXekF2ZmdYaWctT0NlTURxclJwX1ZWa1BuUGUtaGJIOFNLc1hYbUk3SklqZ2JGSXpUYUZYam5KYVAtM3g5VExrTXo5TmRXdllGaHBtUWfSAZsBQVVfeXFMTWUzcHBlU1pJWVByemVDakVyT1ZsalFWSEN4SVkzTlJtcFZXZkdINUczZ1RNZngzbVZKNDhtcExWbWhyS3VtTVh5UTMzSGVHSU95ZnRXeFg2Xy0yYklzSzdaNWtZUXQ0dTYzU1lFYTNnd1ZLOVhvb2pQSGhlbkxtdi1zb0NNam5LTFQtYjExZW1zYmJmcVNONlZOWm8?oc=5",
+        "icon": "",
+        "date": "Fri, 01 Jan 2027 02:41:57 GMT"
       },
       {
         "text": "Lagos, Oyo, Rivers, others ranked Nigeria’s most financially viable states - Tribune Online",
@@ -411,10 +411,16 @@
         "date": "Wed, 30 Dec 2026 12:10:39 GMT"
       },
       {
-        "text": "2027: Sanwo-Olu seeks 70% voter turnout, urges peaceful elections - The Nation Newspaper",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPckNPUl9QM0hhYVR3a0dkNzR5STJvNnMtNERzR2ZabldjMUNsZlBQSTdkOG5nT3RzdGh3TGFLUU5VQzQ3YnFNRF94alQ5eUJEcGREaWl0Vk8tdG1tbXhJYTRlTmYxdXVaMGtwc3FCOHlCOVVwUWhzTnRpZ3pHaDFpX3R5Yk9WOWhFc3hNWGZ3RGZUSlZGNkJrM9IBngFBVV95cUxPdGFYWXpCdGpLaUV2SDUxanR2NWNWTjVBTFJSSW1HUTViRFlyVlkzVGFCbFdFMncyZ3VNZE5rcHl4SGZWTU9tenFseFpyWWxJRk9CU0pDNWl0VWRaUmhqNEhNSGZGMWZnNUJWakJjWjV5T3k2Y2hncUxpZFdSLU9GV2VJVzFJRWJzMTgyTmJiV3BoSHZoc2pBWDIyVjhLQQ?oc=5",
+        "text": "Bago urges Christian pilgrims to pray for Niger, Nigeria - Peoples Gazette Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeUtiR1FZbHdHbU1VcUN0NVhwWVZFaEwzNjdSUDlZOEtEcV9WX1FaYnNWQzZ5VjJNbzM1M2NrVERFd0tBMlBETldfQ19aMEp0U0lTUzZZeXZSa3g5dEVzTFI0QlRaa21NTXEwVUFURWRIdHA3T251VnRIRzhjWUtaNXhZNFZsQQ?oc=5",
         "icon": "",
-        "date": "Thu, 31 Dec 2026 17:09:48 GMT"
+        "date": "Thu, 31 Dec 2026 17:21:19 GMT"
+      },
+      {
+        "text": "2027: Makinde campaign urges Nigerians to back ‘Reset Nigeria’ agenda - Vanguard News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbHJ5ZFYwd2VPeHhtekdnTWxsWF9wYUZMMGJ2YTFvSGM5bHdtVkJMbFJOUzk0bUJYMzNkS1hLN0JES3lfNlFDVjhoN3RseTYwTmtRdjhKNWNydHhQckNJMnFkMm1yRThRTkVIX2ZXcV9lSlBFdlRrRXM3cDBMY0czVG5Zc3NyekRRdXFESHlsLWVLU0RvU1JFMm1wUG1BRER3eXFfZ1lR0gGrAUFVX3lxTE5qT2FQS0FYY2JyTGdvaG84MXdScFcyUG9XMEhVMmFNWW5IRDdBeUNqamxSaDFYb3ptYVdCODRFUHdLSmhLcHM3UHBIN3Q2akZGaXNQazU0UTdVeWRrSWhMTkhOQ1FNQmxSckZxU09IQkJuaDNsMjM3UThCZmJhSWRPUGhHd1d2Q215ODRNdDJpdDRQa0VyaHQ0ZGY4cGZ4X2tPdUpRQ0FLcFVTbw?oc=5",
+        "icon": "",
+        "date": "Thu, 31 Dec 2026 20:18:17 GMT"
       },
       {
         "text": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says - Reuters",
@@ -423,16 +429,10 @@
         "date": "Sat, 26 Dec 2026 21:27:11 GMT"
       },
       {
-        "text": "Sanwo-Olu signs law establishing Lagos University of Medicine - Daily Post Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFFUUW9DbFktbVp1enFFVGI1b1h2QS1OeV9GemxENHpBMkNUTnU2aXRkbGZyWEMwS2R3WHhRVkc1NnNmOE1kSS1IS2VUQ3h4UUdGeFQxU05paHVOYmlxUnBjOHhOTU42TmVFTzlZOG9HdU9UckV0N2tMTlZqVEJLNnp2UmVSSmlteDlrVkVLbG5LU3ZMMF9xR1ZR?oc=5",
+        "text": "Abiodun Rewards Nigeria’s Best Teacher with New Car, ₦2.5m Fuel Allowance - The News",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUFlXN2lOcDZpOXl6T0t3cjZLb1RzZjBzelZCLVUwSlZNZEFXUWwxSExnUE9IQ1Rta1dFTV9Pd21xa2tXdVhmVnVsSi1uWnUwc2dSSnl5LTkwVVdIc1ZaUTNIMUt1YUczTXhCdHhhMkJ1ZFFvUEFpZXNLUjJ1VHRtVE1kZmtMRjBPNUVFS29ONzhPYUVrQkpEdUxrMDZ3LS1McXh4RW5EM09uN1pEeWlkQkpNNExQN1p2aEhfZ2JR?oc=5",
         "icon": "",
-        "date": "Thu, 31 Dec 2026 12:15:48 GMT"
-      },
-      {
-        "text": "Equity, justice vital to Nigeria’s political stability – Ex-gov Babangida Aliyu - Vanguard News",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzFtTElUSWVaa3hmU0FDOWNhQ2FSajlndVh3QVo4ZjhmSmwtZjBBd24yU25tbllGYjJISU1uNWpnZ3ZZcTdLOE9CQ200LXozSnVRVTRLc2NzTWVmM0tsX3FtdlRTcUlLOGtzcXhXSlF1QV80MXRzSHRRdVlwSmtDMjRUZHhZS1JLUWxWVkV6U2JFT0xYVDBPRXl4RFFqNlFiQ0RZanpEblp2X3F6Q1htNTdR0gG3AUFVX3lxTE1wT21Za0FaQVR2SjBNdjNHMGhleThIQUUtUXVxSzBoYXJ5bHRTZmlCazQyLUJwT0pQbGNIWkZHNUxHR1ZtaFdUMW44MnJfZVVwSlpuZWpINVF1NzdtSXNxSnJidXBnYjd3ZE15U2FCT1VFVllKRndvT3BsbFo4MW43N2xyT2M1VE12eGxnYy11WmpSVkt0Y3J6aXE3bXJ4OGtjQnJ0T1Y5TFJiNDRpdmthRTBYUFVXZw?oc=5",
-        "icon": "",
-        "date": "Thu, 31 Dec 2026 10:00:11 GMT"
+        "date": "Thu, 31 Dec 2026 17:23:31 GMT"
       },
       {
         "text": "Lagos Signs Bill Establishing University of Medicine, Health Sciences - Voice of Nigeria",
@@ -441,10 +441,16 @@
         "date": "Thu, 31 Dec 2026 19:02:38 GMT"
       },
       {
-        "text": "Abia State Governor Alex Otti Urges Nigerians to Embrace Responsible Citizenship To Drive National Development, Vigilance As Nigeria Celebrates 66th Anniversary - Federal Ministry of Information and National Orientation",
-        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWWdXSTZVd1R6ZDZPV01NQWhFSlN6LUFfUHB6bVN1dHF3OG4yRS1HSGhwd0ducHg3YnVhazlrSm1Td2hyZ3VITXBfOE5GZ1doY2hGZFJqazd3aEVycHZyd2tCczNFYUs2aUt3eS11UkpiNkU1UnpHaXpWMG0tbXVkNzlFXzAwblhCS1pkbXZ0Mi1qb0puLUpGenIwSUxRZ1dHU0hMd2QyWHdkV1hXU1RlMkc1WmZvV0VBOG0xaTgyQnNZU3NPZTdOQmp0SGpQUWd1UjJ1cUkyT3pfZDh3cEtycERaR2lxS3hlWV9JU3RVLXp4d1FabG9Cd1lpR0hKaTJ1QmVmTlVvREF4SDk1MXc?oc=5",
+        "text": "Otti assures sustained collaboration with Nigerian Army - The Nation Newspaper",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR3FMS1NPTHBaS2VKSWlJX2VLUEZUUHdQTWtzTDhOSUlOb1FSdUd5ZnhULXEzS2tCSnE1b0VTdkhIbHNuYTJZWWxMZjdyTk9zQ09RbUIwdzg0d0hRNWVuRkFwRjZ4dnNuVVlPekdLNjJUNmdNcmVBVFFrYlF6WEhnbklnSlQ0T2tRdkgwZmt1d9IBlAFBVV95cUxQVTlRaHdlSmFEcEhpRVZ6UzdBNDNfM3R3VklGUGR5RVNfZUtHZzRYRDIyMFp6b2RzeVE1bDVzM3Y0UjQwVlFKaXFfZjV1ZE95M2YwblN5eElhVWlfZlhtNEJsWlpVNEhwc1paWWkxOW92d3VDSDZtWDZTX3gyWUNpa2VnbjlXTk1TbUtWQTNyaWN2Ymkz?oc=5",
         "icon": "",
-        "date": "Thu, 01 Oct 2026 07:00:00 GMT"
+        "date": "Thu, 31 Dec 2026 16:47:22 GMT"
+      },
+      {
+        "text": "Owerri plane crash: Nigerian co-pilot Benita Ndoms dies after Imo crash - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WSkRmMURxVVBMWTRSdko4UFY1ZTMyU2dybGpxakFyQlliRFhoOVMxb0pUVTNnakI5VUlFM2ZmS1I2OEI5dFU1a1N2OElncXYzR2RiVlFBNWdYNlU?oc=5",
+        "icon": "",
+        "date": "Wed, 30 Dec 2026 10:28:38 GMT"
       },
       {
         "text": "Anambra Governor Urges Diaspora to Invest in Homeland Development - Voice of Nigeria",
@@ -459,12 +465,6 @@
         "date": "Thu, 31 Dec 2026 08:30:38 GMT"
       },
       {
-        "text": "Kano New Police Commissioner Pledges Safer Communities - Voice of Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95ZXZuR19QQVpIOFVPdWRzekxuS2hvb3ROWGs1ZUtYMWIxMGpyMkZjMm9ybldlUFUxbE5xMXl5Z0N4V2lONnBDWlgtTTR3UEpzM05qQkloTzJnNGJzY1MzMzNVbDFxMmUxRzNaNkJPNk9JQkxiVTJXT2djTjBiUGs?oc=5",
-        "icon": "",
-        "date": "Thu, 31 Dec 2026 14:31:28 GMT"
-      },
-      {
         "text": "Sokoto Governor Declares End to Ballot Snatching - Voice of Nigeria",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zMWx6RjhKa2haNnBGY3lxa3BzS0VFaF9tZEZPeXE1am5OMzVPSF9NLS0wdThHMW04d3NrbXMtdFdpR21ONEx3RjhBWFZCdk9BUDVaTnIxMng5NzNnRXpZc20yTUtFV2drWVZlMlY4U2xWcGFUZExB?oc=5",
         "icon": "",
@@ -477,16 +477,16 @@
         "date": "Wed, 30 Dec 2026 17:00:05 GMT"
       },
       {
-        "text": "Kaduna State Governor Completes Road Project - Voice of Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VdTNoTm0xY0FpY2UxTFo0SWJpd1AzM3Q0YkFZT1FWQ09jUkxwdkpONnlMVW5VcmZlN0RiZGNiSnNjYnhxMVdkQndSZ29VN2xEWnpHYkRHTmxwbFJKdmgtb2hoUlRoSzJvVXRxdWZMVWpvdw?oc=5",
+        "text": "Sanwo-Olu signs law establishing Lagos University of Medicine - Daily Post Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFFUUW9DbFktbVp1enFFVGI1b1h2QS1OeV9GemxENHpBMkNUTnU2aXRkbGZyWEMwS2R3WHhRVkc1NnNmOE1kSS1IS2VUQ3h4UUdGeFQxU05paHVOYmlxUnBjOHhOTU42TmVFTzlZOG9HdU9UckV0N2tMTlZqVEJLNnp2UmVSSmlteDlrVkVLbG5LU3ZMMF9xR1ZR?oc=5",
         "icon": "",
-        "date": "Wed, 09 Dec 2026 08:00:00 GMT"
+        "date": "Thu, 31 Dec 2026 12:15:48 GMT"
       },
       {
-        "text": "Lagos Is a Battleground in Nigeria’s Presidential Election - Council on Foreign Relations",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4waE4zYkV6d01XZ2c5OVc1dmc2VEFpREJCMVdPV3l0a2cwUndldEEtMHlLa3pqeFFoYk04dHRLQ01xaFlFOGNueFdmZ21oZWlPaVVtR2lvU1dWOEE?oc=5",
+        "text": "Gov. Makinde’s APM wins all 33 chairmanship, 351 councillorship seats in Oyo - Premium Times Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObEZIbVoxcGRjN3pqTEdqZHhncVpxQW9xWWZuM3dKQnAtVlJ3LUVxZVNudDBVaXlidlA2OFdCNk1vRDJYX0lnNGVBQ01CSGNJcEdnUFhUYUpZSHhkSlJ5MlplV1ZwMEpvNVdNYnZUc1A0Tjh5cVYyQ0ZZa1R6dkFNMFh6aE5TQjJ3V3o1UUVCTnVIbDRBVHpPeldXRW5tS3hjdGhEc0pUQVhlOEljdHNhaW05MEg4OWRmT0tzM09MZzBMOTRpVjBhNGlB?oc=5",
         "icon": "",
-        "date": "Tue, 17 Nov 2026 08:00:00 GMT"
+        "date": "Wed, 30 Dec 2026 11:43:15 GMT"
       }
     ],
     "sports": [
@@ -599,10 +599,10 @@
         "date": "Wed, 30 Dec 2026 22:33:08 GMT"
       },
       {
-        "text": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-        "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2305/live/848ebaa0-0129-11f2-b23c-992667df8a33.png",
-        "date": "Thu, 31 Dec 2026 07:56:20 GMT"
+        "text": "Mackay brought belief back to Blackburn",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df5c/live/f4ddccf0-0517-11f2-8c99-63d4bb1b0bbe.jpg",
+        "date": "Thu, 31 Dec 2026 13:25:23 GMT"
       },
       {
         "text": "Maguire penalty award at Arsenal was incorrect - panel",
