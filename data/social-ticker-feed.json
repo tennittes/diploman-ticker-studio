@@ -1,18 +1,24 @@
 {
-  "updatedAt": "2027-01-02T04:42:46.836Z",
+  "updatedAt": "2027-01-02T12:57:52.728Z",
   "stacks": {
     "global": [
       {
-        "text": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-        "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
-        "date": "Fri, 01 Jan 2027 17:37:50 GMT"
+        "text": "What we know about US and Israel's latest strikes on Iran",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+        "date": "Sat, 02 Jan 2027 12:31:31 GMT"
       },
       {
-        "text": "Inside Havana shipyard targeted by US strikes",
-        "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
-        "date": "Fri, 01 Jan 2027 17:12:38 GMT"
+        "text": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+        "date": "Sat, 02 Jan 2027 03:28:53 GMT"
+      },
+      {
+        "text": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+        "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+        "date": "Sat, 02 Jan 2027 06:53:12 GMT"
       },
       {
         "text": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -27,28 +33,10 @@
         "date": "Fri, 01 Jan 2027 22:20:53 GMT"
       },
       {
-        "text": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-        "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
-        "date": "Fri, 01 Jan 2027 15:21:46 GMT"
-      },
-      {
-        "text": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
-        "date": "Fri, 01 Jan 2027 23:42:46 GMT"
-      },
-      {
-        "text": "In pictures: World rings in new year with spectacular celebrations",
-        "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
-        "date": "Fri, 01 Jan 2027 11:47:07 GMT"
-      },
-      {
-        "text": "Truck explosion in New York City injures eight people",
-        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
-        "date": "Fri, 01 Jan 2027 20:38:39 GMT"
+        "text": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg",
+        "date": "Sat, 02 Jan 2027 02:33:52 GMT"
       },
       {
         "text": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
@@ -57,22 +45,40 @@
         "date": "Fri, 01 Jan 2027 19:52:32 GMT"
       },
       {
-        "text": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-        "date": "Fri, 01 Jan 2027 04:10:27 GMT"
+        "text": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+        "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg",
+        "date": "Sat, 02 Jan 2027 06:01:22 GMT"
       },
       {
-        "text": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
-        "date": "Fri, 01 Jan 2027 01:08:55 GMT"
+        "text": "Truck explosion in New York City injures eight people",
+        "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+        "date": "Fri, 01 Jan 2027 20:38:39 GMT"
       },
       {
         "text": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
         "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
         "date": "Fri, 01 Jan 2027 21:48:47 GMT"
+      },
+      {
+        "text": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+        "date": "Fri, 01 Jan 2027 17:37:50 GMT"
+      },
+      {
+        "text": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+        "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
+        "date": "Fri, 01 Jan 2027 15:21:46 GMT"
+      },
+      {
+        "text": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+        "date": "Fri, 01 Jan 2027 01:08:55 GMT"
       },
       {
         "text": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
@@ -115,12 +121,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f63/live/00411a80-0517-11f2-b462-6bbda1ac84cb.jpg",
         "date": "Thu, 31 Dec 2026 10:11:44 GMT"
-      },
-      {
-        "text": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-        "date": "Thu, 31 Dec 2026 01:52:39 GMT"
       }
     ],
     "africa": [
@@ -291,16 +291,40 @@
         "date": "Wed, 30 Dec 2026 07:55:16 GMT"
       },
       {
-        "text": "President Tinubu Pledges Continued Support for Kaduna State Governor - Voice of Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFJ5RVpLeFNubFZCZUU3Vl9Cd0xnVVlUSU5uNDg3WFlubmhQTjg3bTBvZHo5QVJOdzFBVElhWDd1d281MlFlOWx6NDA2bVQyeWhEQ3FaZFJjWFp4aF9hZjU2dnUyYkxzd3BxT05Tc0ctd0NmTTBEekNSQVIwalk3N1dyQ24tR0lrQmtwb09oTEdIdw?oc=5",
+        "text": "Kano Governor Approves Recruitment Of 3,290 Health Workers - Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTXBKMk1GVEFiTHZJUWVpQzR0UXo4NFJNUldMeE00bWdVTnBEbEVpQm9UZXJ5cDU5dmU0a09SS0VkZEtRS0dYSktDRi1LLUpEaDFNZlZKRlRXanFWMGZFRmJ3MHlOcURyMDlvREVvdVlENzBFeTVKbVhZbmRtblR2dWp5RQ?oc=5",
         "icon": "",
-        "date": "Thu, 31 Dec 2026 08:48:10 GMT"
+        "date": "Sat, 02 Jan 2027 10:35:13 GMT"
       },
       {
-        "text": "The State House, Abuja - The State House, Abuja",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWkY5eUZzbk5ySTA2ZEI0YTYzajlJNjZ4TnlHaDE3ZUVFWHhxeDVvZTdiQUJ2ZkdtRFhET3h2SU9DcElHd1VqSnVJdjJISTAxbkt4Tl9NV1JoVFpodkVZend3N01MS09MbmplVmZfb2hIYnhyNk43WXFhSkI2YjNjdUQ3UUR0ZDl4aS12VzZ3emVDNVU5U0F5TGhoc29zTXo0d3FlRkJBM1I1OXA4R1F0d3JSYURfcUEtbFd6d0g4YS0yZ2tLSWJCbnZB?oc=5",
+        "text": "Ogun governor’s wife welcomes New Year babies, presents cash, baby items - Peoples Gazette Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX1ZhSHhMZ3JaQXhJckRRWDBWWVNnZzcxWGRWOU1NOVYwX2dZQ1FrNmdGdTZHS040Yk41RlIxTnUwSXViTHB2MXRSSG5pSVFvQVNqRWw4VGFGSEZPOTdoYV83NUdQT2FqMk1JUVQ5a2xGb293V3RlTi1VYXZ2UjJCRzQ2MDNaTFIxWG92ZjBKeW4yb2JlTk9JQQ?oc=5",
         "icon": "",
-        "date": "Wed, 30 Dec 2026 16:55:46 GMT"
+        "date": "Sat, 02 Jan 2027 09:28:34 GMT"
+      },
+      {
+        "text": "Kebbi Governor Seeks Prayers For Peaceful 2027 Elections - LEADERSHIP Newspapers",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX1FvVWhVZTZOc3diM2w0OVFJREExUmI0bWZuTVRZOXFvZ3JLOXhCMDFKMDMwZVdWLVBVUTlVTFhOa0RTTkRhQWtEa05IMFJPLW9tbG5WZHZselZDZHVYRkNZR1MtWjZrUkxocU5QN2xfX0NGcUVwNFpiZ3FHR3ZtQWtFYmh6UQ?oc=5",
+        "icon": "",
+        "date": "Sat, 02 Jan 2027 06:29:15 GMT"
+      },
+      {
+        "text": "Peter Obi engages Cross River communities on residents’ concerns - Tribune Online",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZG1KREpkQXdKb3NGNzdqQ0VhQjdiYzF5S2VSODdvRVotcURCR2ZqWU5FN09EVU9vN2Z5WmtHRzNwcWNjb0JLbGJXSmhZSURLWTV2blF4NHdibnk5YVZ5N1VaX3JWQjFINkNkYWtCa2hjSEJodTVONXRsX0RIZWQzTktFR1F0bjliY3I0bEZaT21WU29rSm5r?oc=5",
+        "icon": "",
+        "date": "Sat, 02 Jan 2027 10:31:03 GMT"
+      },
+      {
+        "text": "Tycoon Deji Adeleke's jets flew Osun governor on ₦1bn trips - Billionaires.Africa",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQUdFUlFsSjVkMVVXVHJjRUhnWjBHM1BkSU16NmlKQW9NemRnYUdXLWxnUUpyUHY1Mm9TNU1Cc1FCc1lweDlSU2lKQ0pRSVgzQ0VLdHllWm96ak5NQzAzWXFWdG50Y1Yxb3NjdlRnNzl5Qi1JU2FtSWI5bE5WWXJ1WU1JY01fQ0ZlWnd5Q0RrN2EtM2dOaEVFQjUtRFRfMFBJazNNOTFkcmxJQTF5LUkyb21qOWJqWGFQYTBlN1hWa095bWtGbVVoc0VR?oc=5",
+        "icon": "",
+        "date": "Sat, 02 Jan 2027 12:47:22 GMT"
+      },
+      {
+        "text": "Governor Yusuf approves over N700m to revitalize state-owned newspaper - PM News Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcmdIWEdBeGt2dXJwdXRiWVNtVDllXzVmTjZQOW1kbDY5R2VSd0VTaUhrLVFQS2VETkZPa1pReUREam4xYVQ4U0xrRTNMWUJESHRvNkVwNlZsSHBLVFFRa2gxQ2RXWmVhczdpMkVra1JybkJSUHktU2hfbmNMekNOT0w4RmVMZ0JZUU56TWFyeFowQ3ZvYkk1S0c3NGZRQXo3QkJ4N3RNS0gwUUpm?oc=5",
+        "icon": "",
+        "date": "Sat, 02 Jan 2027 06:58:46 GMT"
       },
       {
         "text": "APC Chieftain Claims Kano Victory Is Assured, Dismisses Opposition Threat Ahead 2027 Polls - TVC News",
@@ -315,34 +339,22 @@
         "date": "Fri, 01 Jan 2027 09:51:53 GMT"
       },
       {
-        "text": "Lagos Hails Pernod Ricard’s Bottle Recycling Initiative - THISDAYLIVE",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTURqanJHNkJtQkUzQ0pFX3ZUdGdsZXpZbEdXWmpra1hTNGNOT1JjWDVfSjQzM2w3Rk5xQmUweGpub1p3ZFRCZkVwNUdKWVoweUQ3a3F3ZnJxbWw1d3pfUWw3TmJlWHV6enBoc0piWFJueTBTZmNiSXZaZlVrdWxQNHpjOHRoVENLOXY5bmxZSVZoc1BwcmRlYjlR?oc=5",
-        "icon": "",
-        "date": "Sat, 02 Jan 2027 00:32:03 GMT"
-      },
-      {
-        "text": "‘Let unity, peace guide us in 2027,’ Gov Idris tells Nigerians - Vanguard News",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM05ONWE3ekhBak55Tmd4QjhGUGhNUmJIVUdIbGlMWGh4eGhuTlJPYVdhSExhbnYwVFhwTjRsUWs5cFpOSW8zR0VyOTg2dFhNX3RaOVJqOGFsLWw0bzVvSVNVWkszOERTQ1BOUVhpd1FLclFzX3JJX3hTcXpPeG1LcWFieDk4N0ZsT2hvSnA2VnZkWEZabG92cVpkNNIBoAFBVV95cUxPVmxUbXdnckJXc29EUnFOb1hzVE5LLWNyVHRkUWhlams1OGthcTJENW1FdHFVTnNVR0NvSC1LM1dmM1R1U3IzcDFtb0d1WEZERnpNUGpRSzk2OTM0UDc2TnJPdVAtakpNcTlXRkFIcEJQcVhRNUdEeDFnSUVUQV94aGVRNzh0VF9WeERZMmtCc3VacnVXRmpZdEFXdjdpUDI0?oc=5",
-        "icon": "",
-        "date": "Fri, 01 Jan 2027 09:07:31 GMT"
-      },
-      {
-        "text": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
-        "icon": "",
-        "date": "Sat, 26 Dec 2026 21:27:11 GMT"
-      },
-      {
-        "text": "Kano governor’s aide resigns - Daily Post Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5McVVBNUZweGdISGl1Rk96MGZYZXZheE1xV25qN2JrRjMyY2QxWGVMYmtKclNiRWxxcmlkWWZhM0EzSUxieXc2V2lhbk96UFVtWWtNeFpzRS03ZnA2UjJPbi1LMWhWb0ttUVVScw?oc=5",
-        "icon": "",
-        "date": "Fri, 01 Jan 2027 16:10:16 GMT"
-      },
-      {
         "text": "Lagos state governorship candidates: Contenders for di 2027 elections - BBC",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EWE13WHd4Wk1ocDY5dWdjbUladEdZWGVvZ2dnd0JybzUtSWtEU2dvYnZnMVI0cTZwUG5ZdVBxbUMtSlZFbTg3UVlnMjFvdWJLQWk3eHcwMmlubjdGLVHSAWNBVV95cUxNdnBYSjJTMHFtc0JhbnRhQjF4d2Z3VFpLUTU0TDNMTEMyZ2RhX2ZIV3E5SDlQdi1UeHMzNHNQVmVmMUVPUU8tamRPX2IwR1VIaTRWY0RJU0xyblNNOVI3NEpqMTA?oc=5",
         "icon": "",
         "date": "Mon, 21 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "text": "President Tinubu Pledges Continued Support for Kaduna State Governor - Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFJ5RVpLeFNubFZCZUU3Vl9Cd0xnVVlUSU5uNDg3WFlubmhQTjg3bTBvZHo5QVJOdzFBVElhWDd1d281MlFlOWx6NDA2bVQyeWhEQ3FaZFJjWFp4aF9hZjU2dnUyYkxzd3BxT05Tc0ctd0NmTTBEekNSQVIwalk3N1dyQ24tR0lrQmtwb09oTEdIdw?oc=5",
+        "icon": "",
+        "date": "Thu, 31 Dec 2026 08:48:10 GMT"
+      },
+      {
+        "text": "Kaduna Governor’s Clemency Initiative Benefits Over 600 Inmates - Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQTNJdlJ5am0yOXVQRFRFVHBtRHJ1VlZWWmowOVQ0Yjd1Y19wQnZFSFI2cjJ3VnFFdWE5WHhLV2NQbjhfbmNOREc0OUpnaXV5RE5zNnota214U2FrVzQzclVYRTZka3M5aVdQYWtXWnMwMzRaM3djd2JlVTVhLUZnWVEwY0JXbThLa2c?oc=5",
+        "icon": "",
+        "date": "Sat, 02 Jan 2027 07:22:14 GMT"
       },
       {
         "text": "Cross River Governor Unveils 2027 Development Priorities - Voice of Nigeria",
@@ -351,16 +363,22 @@
         "date": "Fri, 01 Jan 2027 14:19:44 GMT"
       },
       {
-        "text": "Shettima Calls Atiku ‘Northern Calamity’, Says He Cannot Lead Nigeria - - TVC News",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNGRCbnB6aG81SjhhUHZ2VGpXYkdJNE1fWTZUcmtSUjZFemlBUUNtb1dSdjdjNXBUOFFhTk9rdHdBVVBxblRBUkg4MnB2UFRJUDdYN1c4Y1RpcFQxSDZUei1rd3k5Znd6eHhTYUtSRkI4RVlGbnphZ3I2dGZZNDh5YVk5eTdLOHZPdHExOEdwMm9Mc3J0?oc=5",
-        "icon": "",
-        "date": "Fri, 01 Jan 2027 16:24:00 GMT"
-      },
-      {
         "text": "2027: Kano Governor Pledges More Projects, Youth Empowerment - Voice of Nigeria",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM0dyYU5SdlYwTUVoQV9FQUtZamY0SVhzeUpBdXdITFJLQTZiWkRyS2M2c3VPNU81Ri1yQUpjSTh4ZlprTHFGdHRFMW0xaWRLMzJiUmlGZFVUdWtfRnY1ZllJVFhCYjNKTmtTR2pkX3VsbzNGRFVpOGdlZUstR3RtUWwwZ1c?oc=5",
         "icon": "",
         "date": "Fri, 01 Jan 2027 08:22:20 GMT"
+      },
+      {
+        "text": "Group Defends Kano Government’s Intervention In BUK Land Dispute - Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVkZhcURSNl9uNG1sTVluSVBIZ2dBTVJ5aEVQYThxR3Jad3M4ek9kTjZjLWZBQ3Zjcks1S0hTYUROdnZ0YnhHN1lNVHBwbDhuLXA2Q2ZsVlMtbDZBV21JR3A2Nm5sVFNzX3cwazJwOFVSX1ZLNUp0MDBBMTlJTVhFSWxGZFFqam9kenow?oc=5",
+        "icon": "",
+        "date": "Fri, 01 Jan 2027 17:03:21 GMT"
+      },
+      {
+        "text": "Anambra Governor Calls for Unity Ahead of 2027 Elections - Voice of Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkZLbWNmVXRfSlRCaGpPMjdrTlZoOWJ4VkFFc0JEbFJ6Q1VJLWNaVzNmYjZ5SldBWkJMSmlWQVh4LXBYLVgzbGJROURrOE1JMnBsaHQwdTFyZVpZcFNiRERsSjNxbVhHN2g1TndKb3lIdXlWY2d2NWs5MmVsLWQxOVJWdWp6cDBMZjE4MzZmbkJRalNVSDltMC1XRGc?oc=5",
+        "icon": "",
+        "date": "Fri, 01 Jan 2027 08:31:08 GMT"
       },
       {
         "text": "Gombe Governor Urges Unity, Renewed Hope in 2027 - Voice of Nigeria",
@@ -375,37 +393,25 @@
         "date": "Fri, 01 Jan 2027 11:46:57 GMT"
       },
       {
-        "text": "Group Defends Kano Government’s Intervention In BUK Land Dispute - Voice of Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVkZhcURSNl9uNG1sTVluSVBIZ2dBTVJ5aEVQYThxR3Jad3M4ek9kTjZjLWZBQ3Zjcks1S0hTYUROdnZ0YnhHN1lNVHBwbDhuLXA2Q2ZsVlMtbDZBV21JR3A2Nm5sVFNzX3cwazJwOFVSX1ZLNUp0MDBBMTlJTVhFSWxGZFFqam9kenow?oc=5",
-        "icon": "",
-        "date": "Fri, 01 Jan 2027 17:03:21 GMT"
-      },
-      {
         "text": "Kwara Governor Tasks APC Stakeholders on Grassroots Mobilisation - Voice of Nigeria",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ2xVeUxfMlVGcTBfQkJWNlptRDk1cDA2Yy0tb21yM2ZiTGJjWVRGNnVwd3BvdTQyNnNMQk81SDV4QTFsQmVSVWtZOWhINGpIUm9vOXpENDVzenJEVnBRaHd0djBNTlBiVXZ2dG9YNjBfNFRfZk16R0xvQkUwQk1CbVJxZjh6ZExPVWhNbw?oc=5",
         "icon": "",
         "date": "Fri, 01 Jan 2027 13:27:45 GMT"
       },
       {
-        "text": "Anambra Governor Calls for Unity Ahead of 2027 Elections - Voice of Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkZLbWNmVXRfSlRCaGpPMjdrTlZoOWJ4VkFFc0JEbFJ6Q1VJLWNaVzNmYjZ5SldBWkJMSmlWQVh4LXBYLVgzbGJROURrOE1JMnBsaHQwdTFyZVpZcFNiRERsSjNxbVhHN2g1TndKb3lIdXlWY2d2NWs5MmVsLWQxOVJWdWp6cDBMZjE4MzZmbkJRalNVSDltMC1XRGc?oc=5",
-        "icon": "",
-        "date": "Fri, 01 Jan 2027 08:31:08 GMT"
-      },
-      {
         "text": "Benue Governor, PDP Call for Peace, Unity in 2027 - Voice of Nigeria",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6cF9BdGVWYnhNVEljbFJ2RDZsaVBrcmdGbVRMQ2hjRms1OXdWQjlKSWZVdEhMY2szMHJPekhZczBXei01ZjJqaDkyNWJhcmg5S3Z1ZXFYdUtYZUJ4cGdpVEpLOWRGTHZBaUZfZmRpYzJidWZWOFE?oc=5",
         "icon": "",
         "date": "Fri, 01 Jan 2027 11:15:35 GMT"
-      },
-      {
-        "text": "Cuba remarks: Nigerian govt disowns Jimoh Ibrahim, recalls envoy to Abuja - Daily Nigerian",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGRDLVRQZURvUERSYnBIalIydlMxUnU5SWcwRHNXTXI0TlFsVmNfZ1R6eUZhM2RtYUZsem52WVhTYkpENi1kM3BQRi1sdDJZd0p5ZDRIbW1JdU0tRzhqTlY5Zk5Vb3VnNkprc0pRYWdzT2kzMTA1T2VhWW5oNFcxMmxWZjdVSDZwTFhGV0ZQaVBOZ1ZKaWdndnN3LVZ4cFE?oc=5",
-        "icon": "",
-        "date": "Thu, 31 Dec 2026 20:16:19 GMT"
       }
     ],
     "sports": [
+      {
+        "text": "Benitez appointed as Ipswich boss",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3756/live/f5434560-069f-11f2-b95c-3b742ce37f43.jpg",
+        "date": "Sat, 02 Jan 2027 12:48:39 GMT"
+      },
       {
         "text": "Moyes 'knows Everton DNA' - but can he stop their slump?",
         "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
@@ -419,52 +425,40 @@
         "date": "Fri, 01 Jan 2027 23:00:55 GMT"
       },
       {
+        "text": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5abd/live/9def4000-0494-11f2-8bf9-a13e02a7407b.jpg",
+        "date": "Sat, 02 Jan 2027 09:26:07 GMT"
+      },
+      {
+        "text": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg",
+        "date": "Sat, 02 Jan 2027 06:33:31 GMT"
+      },
+      {
         "text": "Leeds beat struggling Everton to jump into top four",
         "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg",
         "date": "Fri, 01 Jan 2027 22:39:12 GMT"
       },
       {
+        "text": "Fleetwood fired Neal for 'discriminatory behaviour'",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33c/live/c3613e80-06a4-11f2-b95c-3b742ce37f43.jpg",
+        "date": "Sat, 02 Jan 2027 12:29:50 GMT"
+      },
+      {
+        "text": "Ipswich reject Forest's bid for defender Davis",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e68/live/b15d6e80-0699-11f2-b95c-3b742ce37f43.jpg",
+        "date": "Sat, 02 Jan 2027 11:11:40 GMT"
+      },
+      {
         "text": "Brazilian striker Sales, 24, dies after suffering head injury in training",
         "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
         "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
         "date": "Fri, 01 Jan 2027 19:08:26 GMT"
-      },
-      {
-        "text": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
-        "date": "Fri, 01 Jan 2027 15:44:39 GMT"
-      },
-      {
-        "text": "Key man Rice is Arsenal's 'thermostat', says Arteta",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
-        "date": "Fri, 01 Jan 2027 23:17:56 GMT"
-      },
-      {
-        "text": "Eyeing top six & facing relegation at same time - the Premiership paradox",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg",
-        "date": "Fri, 01 Jan 2027 16:52:59 GMT"
-      },
-      {
-        "text": "We discussed following legends - Maresca on Moyes chat",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
-        "date": "Fri, 01 Jan 2027 12:50:54 GMT"
-      },
-      {
-        "text": "Man Utd's Quansah interest dismissed - Saturday's gossip",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
-        "date": "Fri, 01 Jan 2027 20:17:58 GMT"
-      },
-      {
-        "text": "The surprise contenders in Europe's top leagues",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg",
-        "date": "Fri, 01 Jan 2027 09:50:10 GMT"
       },
       {
         "text": "Everton have been in more difficult positions before - Moyes",
@@ -497,34 +491,40 @@
         "date": "Wed, 30 Dec 2026 23:08:07 GMT"
       },
       {
-        "text": "The men's footballers who could be on the move in January",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
-        "date": "Thu, 31 Dec 2026 19:07:30 GMT"
+        "text": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
+        "date": "Fri, 01 Jan 2027 20:17:58 GMT"
       },
       {
-        "text": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png",
-        "date": "Thu, 31 Dec 2026 15:32:45 GMT"
+        "text": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
+        "date": "Fri, 01 Jan 2027 23:17:56 GMT"
       },
       {
-        "text": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
-        "date": "Thu, 31 Dec 2026 16:28:02 GMT"
+        "text": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg",
+        "date": "Fri, 01 Jan 2027 16:52:59 GMT"
       },
       {
-        "text": "Everton to open talks with Espanyol striker Fernandez",
-        "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
-        "date": "Thu, 31 Dec 2026 20:03:49 GMT"
+        "text": "Who am I? Plus today's other quizzes",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+        "date": "Sat, 02 Jan 2027 06:37:08 GMT"
       },
       {
-        "text": "Charlton sign former Brighton winger March",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
-        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cd/live/423a66c0-05e5-11f2-a858-81abf425c28e.jpg",
-        "date": "Fri, 01 Jan 2027 13:16:30 GMT"
+        "text": "We discussed following legends - Maresca on Moyes chat",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
+        "date": "Fri, 01 Jan 2027 12:50:54 GMT"
+      },
+      {
+        "text": "The surprise contenders in Europe's top leagues",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
+        "icon": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg",
+        "date": "Fri, 01 Jan 2027 09:50:10 GMT"
       }
     ]
   }
